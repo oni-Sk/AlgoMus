@@ -6,13 +6,14 @@ import random
 # Stockage dans un dictionnaire
 
 nomFichierGraphe = "Hypercube4"
-nomFichierSequence = "HappyBirthday"
+nomFichierSequence = "AuClairdelaLune"
 grapheFile = open("/home/sonny/Documents/Stage-AlgoMus/app/data/graphes/" + nomFichierGraphe, "rt")
 
 nbSommets = int(grapheFile.readline())
 nbArcs = int(grapheFile.readline())
 
 graphe = {}
+graphePrec = {}
 
 for ligne in grapheFile.read().splitlines():
     # fichier format ligne : idSommet, nbSuccesseurs, idSucc1, idSucc2, ...
@@ -20,8 +21,10 @@ for ligne in grapheFile.read().splitlines():
     graphe[tmp[0]] = set()
     for i in range(2, 2 + int(tmp[1])):
         graphe[tmp[0]].add(tmp[i])
+        if tmp[i] not in graphePrec:
+            graphePrec[tmp[i]] = set()
+        graphePrec[tmp[i]].add(tmp[0])
 
-pprint(graphe)
 grapheFile.close()
 
 
@@ -36,7 +39,6 @@ grapheFile.close()
 sequenceFile = open("/home/sonny/Documents/Stage-AlgoMus/app/data/sequences/" + nomFichierSequence, "rt")
 
 sequence = sequenceFile.readline().split(',')
-print(sequence)
 sequenceFile.close()
 
 conditionsSeq = {}
@@ -53,7 +55,6 @@ for i in range(0, len(sequence)):
         conditionsSeq[sequence[i - 1]]["s"].add(sequence[i])
 
 
-
 # graphe, sequence, conditionsSeq exploitables
 # graphe et conditinosSeq sont les deux variables nécessaires à la coloration
 
@@ -62,12 +63,6 @@ for i in range(0, len(sequence)):
 
 for obj in conditionsSeq:
     conditionsSeq[obj]["n"] *= (nbArcs / len(sequence))
-
-# Problème : obtient-on des meilleurs solutions avec des valeurs flottantes
-# ou bien si l'on arrondit à des valeurs entières (tout en gardant égalité au nb arcs)
-
-pprint(conditionsSeq)
-
 
 
 # Résolution heuristique du problème de coloration
@@ -99,13 +94,86 @@ def max_value(dict):
 
 
 coloration = {}
+degTmp = degreSortant.copy()
 for i in range(len(graphe)):
-    tmp1 = max_value(degreSortant)
+    tmp1 = max_value(degTmp)
     tmp2 = max_value(nCouleurs)
     coloration[tmp1] = tmp2
-    nCouleurs[tmp2] -= degreSortant[tmp1]
-    degreSortant[tmp1] = -1
+    nCouleurs[tmp2] -= degTmp[tmp1]
+    degTmp[tmp1] = -1
 
+# Calcul des métriques
+# Métrique du respect du nombre d'apparition
+sommeN = 0
+for couleur in nCouleurs:
+    sommeN += abs(nCouleurs[couleur])
+
+# Métrique du respect des successeurs dans la séquence
+sommeS = 0
+
+for sommet in graphe:
+    for successeur in graphe[sommet]:
+        if coloration[successeur] not in conditionsSeq[coloration[sommet]]["s"]:
+            sommeS += 1
+
+print(sommeN)
+print(sommeS)
+
+# Méthode de voisinage
+# coloration : dict sommet -> couleur (element musical)
+# degreSortant : dict sommet -> degre sortant
+
+# On swap éléments de même degré et on vérifie la 2e métrique
+# Parcours de tous les couples de sommets
+# Swap symétrique donc prendre que la moitié : à implem
+modif = True
+while modif:
+    best = 0
+    modif = False
+    for s1 in graphe:
+        for s2 in graphe[s1]:
+
+            # On construit l'ensemble des arcs impactés par l'échange
+            # Successeurs et prédécesseurs des deux sommets
+            if len(graphe[s1]) == len(graphe[s2]):
+                ens = set()
+                for i in graphe[s1]:
+                    ens.add((s1, i))
+
+                for i in graphePrec[s1]:
+                    ens.add((i, s1))
+
+                for i in graphe[s2]:
+                    ens.add((s2,i))
+
+                for i in graphePrec[s2]:
+                    ens.add((i, s2))
+
+                sommeSancien = 0
+                sommeSnouveau = 0
+
+                colTmp = coloration.copy()
+                colTmp[s1], colTmp[s2] = colTmp[s2], colTmp[s1]
+                for arc in ens:
+                    if coloration[arc[0]] not in conditionsSeq[coloration[arc[1]]]["s"]:
+                        sommeSancien += 1
+
+                    if colTmp[arc[0]] not in conditionsSeq[colTmp[arc[1]]]["s"]:
+                        sommeSnouveau += 1
+
+                if sommeSnouveau - sommeSancien < best:
+                    best = sommeSnouveau - sommeSancien
+                    s1Best = s1
+                    s2Best = s2
+                    modif = True
+
+    if modif:
+        coloration[s1Best], coloration[s2Best] = coloration[s2Best], coloration[s1Best]
+        sommeS += best
+        print(s1Best)
+        print(s2Best)
+        print(sommeS)
+        print("#")
 
 
 # Circuit eulérien et création d'une séquence
@@ -131,13 +199,17 @@ def recherche_arc_euler(graphe, marquage):
 res = recherche_arc_euler(graphe, marquageSommets)
 while res:
     antiArborescence[res[0]] = set([res[1]])
-    print(marquageSommets)
     marquageSommets.add(res[0])
     res = recherche_arc_euler(graphe, marquageSommets)
 
-# Anti-arborescence par Parcours
+# Anti-arborescence par Parcours, non utilisé, bug, on utilise le code au-dessus
 def parcours(graphe):
+    """
+    À corriger
 
+    :param graphe:
+    :return:
+    """
     aTraiter = deque()
     traites = []
 
@@ -160,8 +232,6 @@ def parcours(graphe):
 
     pprint(antiArborescence)
 
-pprint(antiArborescence)
-parcours(graphe)
 
 # Parcours des arcs en priorité arcs non inclus dans l'anti-arborescence
 circuit = [coloration[racine]]
@@ -176,27 +246,6 @@ for i in range(nbArcs):
         new = graphe[tmp].pop()
         circuit.append(coloration[new])
     tmp = new
-
-print(circuit)
-
-
-
-# Calcul des métriques
-
-# Métrique du respect du nombre d'apparition
-sommeN = 0
-for couleur in nCouleurs:
-    sommeN += abs(nCouleurs[couleur])
-
-# Métrique du respect des succésseurs dans la séquence
-sommeS = 0
-for i in range(1, len(circuit)):
-    if circuit[i] not in conditionsSeq[circuit[i - 1]]["s"]:
-        sommeS += 1
-
-print(sommeN)
-print(sommeS)
-
 
 
 # Passage au plugin Generation MuseScore

@@ -67,7 +67,7 @@ class Digraph:
         k2 = Digraph(
             {'0': list('1'), '1': list('0')},
             {'0': list('1'), '1': list('0')},
-            2, 1
+            2, 2
         )
 
         i = 1
@@ -77,6 +77,67 @@ class Digraph:
             i += 1
 
         return somme
+
+    @staticmethod
+    def lineDigraph(digraph, getNom=(lambda x,y: x + '.' + y)):
+        """
+        Construction du Line Digraph (graphe représentatif des arcs) :
+
+        Les arcs du graphe d'origine sont les sommets du line digraph
+        On ajoute un arc entre deux sommets line digraph si les arcs qu'ils représentent se suivent dans le graphe d'origine.
+
+        :param digraph:
+        :param getNom: fonction pour étiquetter les arcs à partir des étiquettes sur les sommets
+        :return:
+        """
+        # On incrémente le nombre d'arcs au fur et à mesure qu'on les ajoute au line digraph
+        lineDg = Digraph({}, {}, digraph.nbArcs, 0)
+
+        for s1 in digraph.suiv:
+            for s2 in digraph.suiv[s1]:
+                lineDg.suiv[getNom(s1, s2)] = list()
+                lineDg.prec[getNom(s1, s2)] = list()
+
+        for s1 in digraph.suiv:
+            for s2 in digraph.suiv[s1]:
+                for s3 in digraph.suiv[s2]:
+                    lineDg.suiv[getNom(s1, s2)].append(getNom(s2, s3))
+                    lineDg.prec[getNom(s2, s3)].append(getNom(s1, s2))
+                    lineDg.nbArcs += 1
+
+        return lineDg
+
+
+    @staticmethod
+    def makeDeBruijn(k=1, n=1):
+        """
+        Alphabet A : {0, 1, ... , k-1}
+
+        Les sommets sont étiquetés de mots dans A* de taille n
+        Il existe un arc entre deux mots si le suffixe de taille n-1 du premier est égal au préfixe de taille n-1 du second.
+
+        B(k,1) = Graphe orienté complet avec boucles
+        B(k, n+1) = LineDigraph( B(k, n) )
+
+        :param k: Taille de l'alphabet
+        :param n: Taille des mots
+        :return:
+        """
+
+        # B(k, 1)
+        deBruijn = Digraph({}, {}, k, k*k)
+
+        for sommet in map(lambda x: str(x), range(k)):
+            deBruijn.suiv[sommet] = list(map(lambda x: str(x), range(k)))
+            deBruijn.prec[sommet] = list(map(lambda x: str(x), range(k)))
+
+        # Itération de line digraph
+        for i in range(1, n):
+            deBruijn = Digraph.lineDigraph(deBruijn, lambda x,y: x[:1] + y)
+
+        pprint(deBruijn.suiv)
+
+        return 0
 
     def __init__(self, suiv={}, prec={}, nbSommets=0, nbArcs=0):
         """
@@ -104,7 +165,7 @@ class Digraph:
         """
         self.__init__()
 
-        digraphFile = open(fichier, "rt")
+        digraphFile = open(nomFichier, "rt")
 
         self.nbSommets = int(digraphFile.readline())
         self.nbArcs = int(digraphFile.readline())
@@ -126,18 +187,27 @@ class Digraph:
                 else:
                     self.prec[tmp[i]].append(tmp[0])
 
-    def exporter(self, fichier):
+    def exporter(self, nomFichier):
         """
         Sauvegarde du graphe dans un fichier
 
         :param fichier: Nom du fichier
         :return: void
         """
-        pass
+        digraphFile = open(nomFichier, "wt")
+        digraphFile.write(str(self.nbSommets) + "\n")
+        digraphFile.write(str(self.nbArcs) + "\n")
+
+        for sommet in self.suiv:
+            ligne = sommet
+            ligne += " " + str(len(self.suiv[sommet]))
+            for successeur in self.suiv[sommet]:
+                ligne += " " + successeur
+            digraphFile.write(ligne + "\n")
 
 
 if __name__ == '__main__':
 
-    g = Digraph.makeHypercube(5)
-    pprint(g.suiv)
+    g = Digraph.makeDeBruijn(2, 4)
+    #g.exporter("/home/sonny/Documents/Stage-AlgoMus/app/data/graphes/" + "Hypercube" + str(i))
 
