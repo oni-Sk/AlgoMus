@@ -18,14 +18,14 @@ MuseScore {
       
     onRun: {
     
-        var nomFichierGraphe = "Hypercube4"
-        var nomFichierSequence = "AuClairdelaLune"
+        var nomFichierGraphe = "Test"
+        var nomFichierSequence = "Megalovania"
         sequenceFile.setSource(sequenceFile.source + nomFichierGraphe + "-" + nomFichierSequence)
         
         var sequenceText = sequenceFile.read()
         var sequence = sequenceText.split(',')
-
-        var nbMesures = sequence.length / 4
+        
+        var nbMesures = 50
         var score = newScore(nomFichierGraphe + "-" + nomFichierSequence, "piano", nbMesures);
         var numerator = 4;
         var denominator = 4;
@@ -41,13 +41,28 @@ MuseScore {
         cursor.add(ts);
 
         cursor.rewind(0);
-
+          
         for(var i = 0; i < sequence.length; i++) {
-        console.log(sequence[i])
             var elts = sequence[i].split('-');
             var duration = elts[1].split('/');
+            console.log( elts[0] + "-" + duration[0] + "/" + duration[1])
+
+           
+            if(i != 0) {
+                  cursor.next()
+            }
+            
             cursor.setDuration(duration[0], duration[1]);
-            cursor.addNote(elts[0], cursor);
+            if(elts[0] == "s") {
+                var silence = newElement(Ms.ElementType.REST)
+                cursor.add(silence)
+                console.log("silence : " + cursor.tick)
+            }
+            else {
+                cursor.addNote(elts[0])
+                console.log("note : " + cursor.tick)
+            }
+            //console.log(cursor.element.name)
         }
 
         Qt.quit();

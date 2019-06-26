@@ -1,4 +1,5 @@
 from pprint import pprint
+from random import random
 
 
 class Sommet:
@@ -111,6 +112,7 @@ class Digraph:
     @staticmethod
     def makeDeBruijn(k=1, n=1):
         """
+        Bug si k >= 10 car on dépasse deux caractères par lettre de l'alphabet
         Alphabet A : {0, 1, ... , k-1}
 
         Les sommets sont étiquetés de mots dans A* de taille n
@@ -135,9 +137,60 @@ class Digraph:
         for i in range(1, n):
             deBruijn = Digraph.lineDigraph(deBruijn, lambda x,y: x[:1] + y)
 
-        pprint(deBruijn.suiv)
+        return deBruijn
 
-        return 0
+    @staticmethod
+    def makeRandomOnOff(nbSommets, degre1, degre2, p, q):
+        """
+        Génération aléatoire d'un graphe sur le principe d'un modèle On/Off.
+
+        Le modèle On/Off est une chaîne de Markov a deux états :
+        L'état 1 a une probabilité p de boucler et 1 - p de passer à l'état 2.
+        L'état 2 a une probabilité q de boucler et 1 - q de passer à l'état 1.
+
+        La méthode génère un graphe de nbSommets  dont les sommets sont étiquetés de 0 à nbSommets - 1 :
+        Pour le premier sommet on démarre dans l'état 1.
+        1) Pour chaque sommet du graphe on crée un arc avec la probabilité (degre1 / nbSommets)
+            Ainsi, le degré sortant moyen d'un sommet dans l'état 1 est degre1
+        2) On tire une valeur aléatoire uniformément dans [0, 1]
+        3) Si elle est inférieure à p on reste dans l'état 1 sinon on bascule dans l'état 2
+        4) On réitère pour le sommet suivant (étape 1) dans le nouvel état
+
+        Même principe pour l'état 2 avec degre2 et probabilité q pour le changement d'état.
+
+        :param nbSommets: Nombre de sommets du graphe généré
+        :param degre1: espérance degre1 pour le degré sortant du sommet dont on génère les transitions
+        :param degre2: espérance degre2 pour le degré sortant du sommet dont on génère les transitions
+        :param p:
+        :param q:
+        :return:
+        """
+
+        graphe = Digraph({}, {}, nbSommets, 0)
+        probaDegre = [degre1 / nbSommets, degre2 / nbSommets]
+        probaEtat = [p, q]
+        etat = 0
+
+        for i in range(nbSommets):
+            graphe.suiv[str(i)] = list()
+            graphe.prec[str(i)] = list()
+
+        for i in range(nbSommets):
+
+            # Génération transitions du sommet i
+            for j in range(nbSommets):
+                test = random()
+                if test <= probaDegre[etat]:
+                    graphe.suiv[str(i)].append(str(j))
+                    graphe.prec[str(j)].append(str(i))
+                    graphe.nbArcs += 1
+
+            # Changement d'état
+            test = random()
+            if test > probaEtat[etat]:
+                etat = 1 - etat
+
+        return graphe
 
     def __init__(self, suiv={}, prec={}, nbSommets=0, nbArcs=0):
         """
@@ -205,9 +258,22 @@ class Digraph:
                 ligne += " " + successeur
             digraphFile.write(ligne + "\n")
 
+    def distributionDegres(self):
+        """
+        Calcule la distribution des degrés sortants des sommets.
+
+        :return:
+        """
+        distrib = [0] * self.nbSommets
+
+        for sommet in self.suiv:
+            distrib[len(self.suiv[sommet])] += 1
+
+        return distrib
+
 
 if __name__ == '__main__':
 
-    g = Digraph.makeDeBruijn(2, 4)
-    #g.exporter("/home/sonny/Documents/Stage-AlgoMus/app/data/graphes/" + "Hypercube" + str(i))
+    g = Digraph.makeRandomOnOff(30, 3, 10, 0.9, 0.1)
+    print(g.distributionDegres())
 

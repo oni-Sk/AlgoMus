@@ -13,10 +13,6 @@ MuseScore {
         onError: console.log("Erreur Fichier")
        }
        
-       QProcess {
-        id: proc
-      }
-      
       // Génère une liste d'objets
       function sequence() {
             
@@ -25,22 +21,32 @@ MuseScore {
             var liste = []
             var i = 0
 
-            cursor.rewind(0)
+            cursor.voice    = 0;
+            cursor.staffIdx = 0;
+            cursor.rewind(Cursor.SCORE_START)
             
             //cursor.element === Element.CHORD donc on peut aller voir les notes
             //On veut 3 durées : < noire (court) / noire (standard) / > noire (long)
-            while(fichierNonFini && cursor.element.notes) {
-            
-                  liste[i] = cursor.element.notes[0].pitch + "-" + cursor.element.duration.str 
-                  fichierNonFini = cursor.next()
-                  i++
+            while(cursor.segment) {
+                  
+                  var e = cursor.element
+                  if(e.type === Ms.ElementType.CHORD) {
+                        liste[i] = e.notes[0].pitch + "-" + e.duration.str
+                        cursor.next()
+                        i++
+                  }
+                  else if(e.type === Ms.ElementType.REST) {
+                        liste[i] = "s-" + e.duration.str
+                        cursor.next()
+                        i++
+                  }
             }
             return liste;
       }
       
       function rapport(seq) {
 
-            var nomFichierSequence = "HappyBirthday"
+            var nomFichierSequence = "CristoVai"
             sequenceFile.setSource(sequenceFile.source + nomFichierSequence)
 
             sequenceFile.write(seq);
@@ -59,8 +65,6 @@ MuseScore {
       
             var seq = sequence()
             rapport(seq)
-            
-            pythonScript()
             
             Qt.quit()
       }

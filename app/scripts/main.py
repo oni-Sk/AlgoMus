@@ -5,8 +5,8 @@ import random
 # Lecture d'un fichier "graphe"
 # Stockage dans un dictionnaire
 
-nomFichierGraphe = "Hypercube4"
-nomFichierSequence = "AuClairdelaLune"
+nomFichierGraphe = "DeBruijn-3-5"
+nomFichierSequence = "Megalovania"
 grapheFile = open("/home/sonny/Documents/Stage-AlgoMus/app/data/graphes/" + nomFichierGraphe, "rt")
 
 nbSommets = int(grapheFile.readline())
@@ -93,6 +93,8 @@ def max_value(dict):
     return max
 
 
+pprint(conditionsSeq)
+
 coloration = {}
 degTmp = degreSortant.copy()
 for i in range(len(graphe)):
@@ -170,10 +172,6 @@ while modif:
     if modif:
         coloration[s1Best], coloration[s2Best] = coloration[s2Best], coloration[s1Best]
         sommeS += best
-        print(s1Best)
-        print(s2Best)
-        print(sommeS)
-        print("#")
 
 
 # Circuit eulérien et création d'une séquence
