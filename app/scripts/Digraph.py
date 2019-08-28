@@ -192,6 +192,29 @@ class Digraph:
 
         return graphe
 
+
+    @staticmethod
+    def makeChemin(nbSommets):
+        """
+        Génération d'un chemin.
+
+        :param nbSommets:
+        :return:
+        """
+
+        graphe = Digraph({}, {}, nbSommets, nbSommets - 1)
+
+        for i in range(nbSommets):
+            graphe.suiv[str(i)] = list()
+            graphe.prec[str(i)] = list()
+
+        for i in range(nbSommets - 1):
+            graphe.suiv[str(i)].append(str(i + 1))
+            graphe.prec[str(i + 1)].append(str(i))
+
+        return graphe
+
+
     def __init__(self, suiv={}, prec={}, nbSommets=0, nbArcs=0):
         """
         Pour les perfs mémoire : contrôler si l'on utilise que suiv ou que prec
@@ -208,7 +231,7 @@ class Digraph:
         self.nbSommets = nbSommets
         self.nbArcs = nbArcs
 
-    def importer(self, fichier):
+    def importer(self, nomFichier):
         """
         Réinitialisation à partir d'un fichier.
         Format du fichier à décrire.
@@ -274,6 +297,7 @@ class Digraph:
 
 if __name__ == '__main__':
 
-    g = Digraph.makeRandomOnOff(30, 3, 10, 0.9, 0.1)
-    print(g.distributionDegres())
+    i = 243
 
+    g2 = Digraph.makeChemin(i)
+    g2.exporter("/home/sonny/Documents/Stage-AlgoMus/app/data/graphes/" + "Chemin" + str(i))

@@ -21,6 +21,7 @@ MuseScore {
         var nomFichierGraphe = "Test"
         var nomFichierSequence = "Megalovania"
         sequenceFile.setSource(sequenceFile.source + nomFichierGraphe + "-" + nomFichierSequence)
+        //sequenceFile.setSource("/home/sonny/Documents/Stage-AlgoMus/app/data/sequences/Invention1")
         
         var sequenceText = sequenceFile.read()
         var sequence = sequenceText.split(',')
@@ -46,11 +47,6 @@ MuseScore {
             var elts = sequence[i].split('-');
             var duration = elts[1].split('/');
             console.log( elts[0] + "-" + duration[0] + "/" + duration[1])
-
-           
-            if(i != 0) {
-                  cursor.next()
-            }
             
             cursor.setDuration(duration[0], duration[1]);
             if(elts[0] == "s") {

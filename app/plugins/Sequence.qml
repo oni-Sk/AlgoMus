@@ -32,33 +32,19 @@ MuseScore {
                   var e = cursor.element
                   if(e.type === Ms.ElementType.CHORD) {
                         liste[i] = e.notes[0].pitch + "-" + e.duration.str
-                        cursor.next()
                         i++
                   }
-                  else if(e.type === Ms.ElementType.REST) {
-                        liste[i] = "s-" + e.duration.str
-                        cursor.next()
-                        i++
-                  }
+                  cursor.next()
             }
             return liste;
       }
       
       function rapport(seq) {
 
-            var nomFichierSequence = "CristoVai"
+            var nomFichierSequence = "Invention1"
             sequenceFile.setSource(sequenceFile.source + nomFichierSequence)
 
             sequenceFile.write(seq);
-      }
-      
-      function pythonScript() {
-            proc.start("python3 /home/sonny/Documents/StageAlgoMus/app/scripts/main.py")
-            var val = proc.waitForFinshed(30000);
-            
-            if(val) {
-                  console.log(proc.readAllStandardOutput());
-            }
       }
 
       onRun: {

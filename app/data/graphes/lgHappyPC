@@ -1,0 +1,16 @@
+14
+32
+do,re 2 re,do re,sib
+do,fa 3 fa,do fa,mi fa,sol
+do,sol 1 sol,fa
+do,la 1 la,fa
+re,do 4 do,re do,fa do,sol do,la
+re,sib 1 sib,la
+mi,do 4 do,re do,fa do,sol do,la
+mi,re 2 re,do re,sib
+fa,do 4 do,re do,fa do,sol do,la
+fa,mi 2 mi,do mi,re
+fa,sol 1 sol,fa
+sol,fa 3 fa,do fa,mi fa,sol
+la,fa 3 fa,do fa,mi fa,sol
+sib,la 1 la,fa
