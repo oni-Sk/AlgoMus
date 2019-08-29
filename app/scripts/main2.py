@@ -167,28 +167,122 @@ while modif:
                 sommeSancien = 0
                 sommeSnouveau = 0
 
+
+                #On compte combien d'arcs sont violés avant et après
                 colTmp = coloration.copy()
                 colTmp[s1], colTmp[s2] = colTmp[s2], colTmp[s1]
                 for arc in ens:
-                    if coloration[arc[0]] not in conditionsSeq[coloration[arc[1]]]["s"]:
+                    if coloration[arc[1]] not in conditionsSeq[coloration[arc[0]]]["s"]:
                         sommeSancien += 1
 
-                    if colTmp[arc[0]] not in conditionsSeq[colTmp[arc[1]]]["s"]:
+                    if colTmp[arc[1]] not in conditionsSeq[colTmp[arc[0]]]["s"]:
                         sommeSnouveau += 1
 
+                #On garde la solution qui en viole le moins
                 if sommeSnouveau - sommeSancien < best:
                     best = sommeSnouveau - sommeSancien
                     s1Best = s1
                     s2Best = s2
                     modif = True
 
+    # On fait le SWAP pour le couple de sommets qui minimise le critère 2
     if modif:
         coloration[s1Best], coloration[s2Best] = coloration[s2Best], coloration[s1Best]
         sommeS += best
         print(sommeS)
 
+
 cheminFile = open(
     "/home/sonny/Documents/Stage-AlgoMus/app/data/chemins/" + nomFichierSequence + "-c1c2",
+    "wt")
+for i in range(len(sequence) - 1):
+    cheminFile.write(coloration[str(i)] + ',')
+cheminFile.write(coloration[str(len(sequence) - 1)])
+
+
+
+# Bicritère : c1 = sommeN on recalcule c2 avec un voisinnage
+# Sur les graphes irréguliers on va pouvoir autoriser une dégradation de c1, epsilon
+# Le but est d'approcher le nouveau c2 en fonction du nouveau c1
+
+c1 = sommeN
+epsilon = 0.1
+
+
+
+for x in range(1, 100):
+    print(str(sommeN + x * epsilon * sommeN) + "\t" + str(c1) + "\t" + str(sommeS))
+    modif = True
+    degradationC1 = x * epsilon * sommeN
+    while modif:
+        best = 0
+        modif = False
+        for s1 in graphe:
+            for s2 in graphe[s1]:
+
+            # Echange s1, s2, calcul si améliore les critères
+
+                #Arcs impactés par un potentiel SWAP
+                ens = set()
+                for i in graphe[s1]:
+                    ens.add((s1, i))
+
+                for i in graphePrec[s1]:
+                    ens.add((i, s1))
+
+                for i in graphe[s2]:
+                    ens.add((s2,i))
+
+                for i in graphePrec[s2]:
+                    ens.add((i, s2))
+
+                c1_tmp = c1
+                prop = abs(len(graphe[s1]) - len(graphe[s2])) / nbArcs
+                if len(graphe[s1]) > len(graphe[s2]):
+                #coloration[s1] gagne prop en proportion pour le critère 1
+                #coloration[s2] perd prop
+                    c1_tmp += abs(nCouleurs[coloration[s1]] - prop) - abs(nCouleurs[coloration[s1]])
+                    c1_tmp += abs(nCouleurs[coloration[s2]] + prop) - abs(nCouleurs[coloration[s2]])
+                elif len(graphe[s1]) < len(graphe[s2]):
+                    c1_tmp += abs(nCouleurs[coloration[s2]] - prop) - abs(nCouleurs[coloration[s2]])
+                    c1_tmp += abs(nCouleurs[coloration[s1]] + prop) - abs(nCouleurs[coloration[s1]])
+
+                sommeSancien = 0
+                sommeSnouveau = 0
+
+                colTmp = coloration.copy()
+                colTmp[s1], colTmp[s2] = colTmp[s2], colTmp[s1]
+                for arc in ens:
+                    if coloration[arc[1]] not in conditionsSeq[coloration[arc[0]]]["s"]:
+                        sommeSancien += 1
+
+                    if colTmp[arc[1]] not in conditionsSeq[colTmp[arc[0]]]["s"]:
+                        sommeSnouveau += 1
+
+                if c1_tmp - c1 < degradationC1 and sommeSnouveau - sommeSancien < best:
+                    best = sommeSnouveau - sommeSancien
+                    c1_new = c1_tmp
+                    s1Best = s1
+                    s2Best = s2
+                    modif = True
+
+        if modif:
+            coloration[s1Best], coloration[s2Best] = coloration[s2Best], coloration[s1Best]
+            degradationC1 -= c1_new - c1
+
+            prop = abs(len(graphe[s1Best]) - len(graphe[s2Best])) / nbArcs
+            if len(graphe[s1Best]) > len(graphe[s2Best]):
+                nCouleurs[coloration[s1Best]] -= prop
+                nCouleurs[coloration[s2Best]] += prop
+            else:
+                nCouleurs[coloration[s2]] -= prop
+                nCouleurs[coloration[s1]] += prop
+
+            c1 = c1_new
+            sommeS += best
+
+cheminFile = open(
+    "/home/sonny/Documents/Stage-AlgoMus/app/data/chemins/" + nomFichierSequence + "-epsi",
     "wt")
 for i in range(len(sequence) - 1):
     cheminFile.write(coloration[str(i)] + ',')

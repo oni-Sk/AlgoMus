@@ -1,6 +1,5 @@
 from pprint import pprint
-from random import random
-
+from random import random, choice
 
 class Sommet:
     """
@@ -18,6 +17,7 @@ class Sommet:
 
 class Digraph:
     """Graphe orienté"""
+
 
     @staticmethod
     def sommeCartesienne(digraph1, digraph2, sep='.'):
@@ -52,6 +52,7 @@ class Digraph:
 
         return somme
 
+
     @staticmethod
     def makeHypercube(dim=1):
         """
@@ -78,6 +79,7 @@ class Digraph:
             i += 1
 
         return somme
+
 
     @staticmethod
     def lineDigraph(digraph, getNom=(lambda x,y: x + '.' + y)):
@@ -139,6 +141,7 @@ class Digraph:
 
         return deBruijn
 
+
     @staticmethod
     def makeRandomOnOff(nbSommets, degre1, degre2, p, q):
         """
@@ -157,6 +160,8 @@ class Digraph:
         4) On réitère pour le sommet suivant (étape 1) dans le nouvel état
 
         Même principe pour l'état 2 avec degre2 et probabilité q pour le changement d'état.
+
+        5) On contrôle la forte connexité, on crée un circuit entre les composantes fortement connexes
 
         :param nbSommets: Nombre de sommets du graphe généré
         :param degre1: espérance degre1 pour le degré sortant du sommet dont on génère les transitions
@@ -294,10 +299,70 @@ class Digraph:
 
         return distrib
 
+    def parcoursProfondeurSuffixe(self):
+        """
+        Retourne la liste des sommets dans l'ordre suffixe.
+
+        -1 est une valeur interdite pour les sommets
+        :return:
+        """
+        marquage = []
+        suffixe = []
+
+        def explorer(graphe, sommet):
+            marquage.append(sommet)
+            for successeur in self.suiv[sommet]:
+                if successeur not in marquage:
+                    explorer(graphe, successeur)
+            suffixe.append(sommet)
+
+        for sommet in self.suiv:
+            if sommet not in marquage:
+                explorer(self, sommet)
+
+        return suffixe
+
+    def forteConnexite(self):
+        """
+        Variante Algo de Kosaraju
+
+        On ajoute un arc entre chaque compo fortement connexe pour créer un circuit
+        Le graphe devient fortement connexe
+
+        :return:
+        """
+        ordreSuffixe = self.parcoursProfondeurSuffixe()
+
+        marquage = []
+
+        def explorer(graphe, sommet):
+            marquage.append(sommet)
+            for successeur in self.prec[sommet]:
+                if successeur not in marquage:
+                    explorer(graphe, successeur)
+
+        i = 0
+        nouveauxArcs = []
+        for sommet in reversed(ordreSuffixe):
+
+            if sommet not in marquage:
+                if i == 0:
+                    premierSommet = sommet
+                else:
+                    nouveauxArcs.append([ancienneCompo, sommet])
+                ancienneCompo = sommet
+                explorer(self, sommet)
+            i += 1
+
+        if i > 1:
+            nouveauxArcs.append([ancienneCompo, premierSommet])
+            for arc in nouveauxArcs:
+                self.suiv[arc[0]].append(arc[1])
+                self.prec[arc[1]].append(arc[0])
+
 
 if __name__ == '__main__':
 
-    i = 243
-
-    g2 = Digraph.makeChemin(i)
-    g2.exporter("/home/sonny/Documents/Stage-AlgoMus/app/data/graphes/" + "Chemin" + str(i))
+    g = Digraph.makeRandomOnOff(50, 3, 8, 0.5, 0.5)
+    g.forteConnexite()
+    g.exporter("/home/sonny/Documents/Stage-AlgoMus/app/data/graphes/OnOff50")

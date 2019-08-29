@@ -7,7 +7,7 @@ import FileIO 3.0
 MuseScore {
     version:  "1.0"
     description: "Génération d'une partition à partir d'une séquence."
-    menuPath: "Plugins.Generation"
+    menuPath: "Plugins.Chemins"
     requiresScore: false
 
     FileIO {
@@ -18,7 +18,7 @@ MuseScore {
       
     onRun: {
     
-        var nomFichierSequence = "Invention1"
+        var nomFichierSequence = "AuClairdelaLune-epsi"
         sequenceFile.setSource(sequenceFile.source +  nomFichierSequence)
         
         var sequenceText = sequenceFile.read()
