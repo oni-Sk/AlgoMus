@@ -5,8 +5,8 @@ import random
 # Lecture d'un fichier "graphe"
 # Stockage dans un dictionnaire
 
-nomFichierGraphe = "OnOff50"
-nomFichierSequence = "AuClairdelaLune"
+nomFichierGraphe = "OnOff250"
+nomFichierSequence = "Invention1"
 grapheFile = open("/home/sonny/Documents/Stage-AlgoMus/app/data/graphes/" + nomFichierGraphe, "rt")
 
 nbSommets = int(grapheFile.readline())
@@ -179,7 +179,7 @@ while modif:
 # Le but est d'approcher le nouveau c2 en fonction du nouveau c1
 
 c1 = sommeN
-epsilon = 0.01
+epsilon = 0.05
 
 for x in range(1, 50):
     modif = True
@@ -208,7 +208,7 @@ for x in range(1, 50):
                     ens.add((i, s2))
 
                 c1_tmp = c1
-                prop = abs(len(graphe[s1]) - len(graphe[s2])) / nbArcs
+                prop = abs(len(graphe[s1]) - len(graphe[s2]))# / nbArcs
                 if len(graphe[s1]) > len(graphe[s2]):
                 #coloration[s1] perp prop en proportion pour le critère 1 car il aura moins d'arcs sortants
                 #coloration[s2] gagne prop
@@ -239,11 +239,10 @@ for x in range(1, 50):
                     modif = True
 
         if modif:
-            print("Here", c1, c1_new)
             coloration[s1Best], coloration[s2Best] = coloration[s2Best], coloration[s1Best]
             degradationC1 -= c1_new - c1
 
-            prop = abs(len(graphe[s1Best]) - len(graphe[s2Best])) / nbArcs
+            prop = abs(len(graphe[s1Best]) - len(graphe[s2Best]))# / nbArcs
             if len(graphe[s1Best]) > len(graphe[s2Best]):
                 nCouleurs[coloration[s1Best]] -= prop
                 nCouleurs[coloration[s2Best]] += prop
@@ -258,6 +257,7 @@ for x in range(1, 50):
 # Circuit eulérien et création d'une séquence
 # On sait qu'un tel circuit existe car on traite des graphes orientés symétriques
 # Les valeurs de la séquence sont les couleurs des sommets parcourus
+
 
 racine = random.choice(list(graphe.keys()))
 marquageSommets = set([racine])

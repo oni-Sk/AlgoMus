@@ -363,6 +363,6 @@ class Digraph:
 
 if __name__ == '__main__':
 
-    g = Digraph.makeRandomOnOff(50, 3, 8, 0.5, 0.5)
+    g = Digraph.makeRandomOnOff(300, 5, 15, 0.8, 0.2)
     g.forteConnexite()
-    g.exporter("/home/sonny/Documents/Stage-AlgoMus/app/data/graphes/OnOff50")
+    g.exporter("/home/sonny/Documents/Stage-AlgoMus/app/data/graphes/OnOff300")
