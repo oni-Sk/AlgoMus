@@ -1,5 +1,5 @@
-from pprint import pprint
 from random import random, choice
+import graphviz
 
 class Sommet:
     """
@@ -31,6 +31,8 @@ class Digraph:
             ainsi les ID des sommets seront 'idSommetGraphe1' + sep + 'idSommetGraphe2'
         - On lie deux sommets de deux copies différentes ssi :
             Même idSommetGraphe1 ET les idSommetsGraphe2 sont liés dans digraph2
+
+        Attention liste prédécesseurs des sommets non construites
 
         :param digraph1:
         :param digraph2:
@@ -236,6 +238,31 @@ class Digraph:
         self.nbSommets = nbSommets
         self.nbArcs = nbArcs
 
+    def listeSommets(self):
+        """
+        Retourne la liste des sommets du graphe
+
+        :return: type list, liste des sommets
+        """
+        return self.suiv.keys()
+
+    def ensembleArcsIncidents(self, sommet):
+        """
+        Retourne l'ensemble des voisins de sommet.
+
+        :param sommet: nom du sommet
+        :return: type set, ensemble des voisins de sommet
+        """
+        ens = set()
+
+        for succ in  self.suiv[sommet]:
+            ens.add((sommet, succ))
+
+        for pred in self.prec[sommet]:
+            ens.add((pred, sommet))
+
+        return ens
+
     def importer(self, nomFichier):
         """
         Réinitialisation à partir d'un fichier.
@@ -268,6 +295,8 @@ class Digraph:
                 else:
                     self.prec[tmp[i]].append(tmp[0])
 
+        digraphFile.close()
+
     def exporter(self, nomFichier):
         """
         Sauvegarde du graphe dans un fichier
@@ -285,6 +314,26 @@ class Digraph:
             for successeur in self.suiv[sommet]:
                 ligne += " " + successeur
             digraphFile.write(ligne + "\n")
+
+        digraphFile.close()
+
+    def render(self):
+        """
+        Affichage du graphe avec la librairie graphviz
+
+        :return:
+        """
+        dot = graphviz.Digraph(engine='sfdp')
+        dot.attr('graph', overlap="scale")
+
+        for sommet in self.listeSommets():
+            dot.node(sommet)
+
+        for sommet in self.listeSommets():
+            for suivant in self.suiv[sommet]:
+                dot.edge(sommet, suivant)
+
+        dot.render(filename='OnOff100', directory='/home/sonny/Documents/Stage-AlgoMus/app/data/viz/', format='png')
 
     def distributionDegres(self):
         """
@@ -363,6 +412,8 @@ class Digraph:
 
 if __name__ == '__main__':
 
-    g = Digraph.makeRandomOnOff(300, 5, 15, 0.8, 0.2)
+    g = Digraph.makeRandomOnOff(100, 2, 12, 0.95, 0.05)
     g.forteConnexite()
-    g.exporter("/home/sonny/Documents/Stage-AlgoMus/app/data/graphes/OnOff300")
+    g.render()
+    print(g.distributionDegres())
+    g.exporter("/home/sonny/Documents/Stage-AlgoMus/app/data/graphes/OnOff100")

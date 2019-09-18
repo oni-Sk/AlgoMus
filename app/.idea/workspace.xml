@@ -3,10 +3,23 @@
   <component name="ChangeListManager">
     <list default="true" id="4e02c5fa-58ee-45a2-bd62-4486be2b8851" name="Default Changelist" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/graphes/OnOff50" beforeDir="false" afterPath="$PROJECT_DIR$/data/graphes/OnOff50" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/scripts/Digraph.py" beforeDir="false" afterPath="$PROJECT_DIR$/scripts/Digraph.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/scripts/Util.py" beforeDir="false" afterPath="$PROJECT_DIR$/scripts/Util.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/circuitsEuleriens/DeBruijn-2-3-AuClairdelaLune" beforeDir="false" afterPath="$PROJECT_DIR$/data/parcours/DeBruijn-2-3-AuClairdelaLune" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/circuitsEuleriens/DeBruijn-2-5-Megalovania" beforeDir="false" afterPath="$PROJECT_DIR$/data/parcours/DeBruijn-2-5-Megalovania" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/circuitsEuleriens/DeBruijn-3-5-Megalovania" beforeDir="false" afterPath="$PROJECT_DIR$/data/parcours/DeBruijn-3-5-Megalovania" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/circuitsEuleriens/Hypercube4-AuClairdelaLune" beforeDir="false" afterPath="$PROJECT_DIR$/data/parcours/Hypercube4-AuClairdelaLune" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/circuitsEuleriens/Hypercube4-HappyBirthday" beforeDir="false" afterPath="$PROJECT_DIR$/data/parcours/Hypercube4-HappyBirthday" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/circuitsEuleriens/Hypercube5-AuClairdelaLune" beforeDir="false" afterPath="$PROJECT_DIR$/data/parcours/Hypercube5-AuClairdelaLune" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/circuitsEuleriens/Test-AuClairdelaLune" beforeDir="false" afterPath="$PROJECT_DIR$/data/parcours/Test-AuClairdelaLune" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/circuitsEuleriens/Test-CristoVai" beforeDir="false" afterPath="$PROJECT_DIR$/data/parcours/Test-CristoVai" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/circuitsEuleriens/Test-Megalovania" beforeDir="false" afterPath="$PROJECT_DIR$/data/parcours/Test-Megalovania" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/graphes/OnOff300" beforeDir="false" afterPath="$PROJECT_DIR$/data/graphes/OnOff300" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/plugins/Generation.qml" beforeDir="false" afterPath="$PROJECT_DIR$/plugins/Generation.qml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/Digraph.py" beforeDir="false" afterPath="$PROJECT_DIR$/scripts/digraph.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/Melodie.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/Util.py" beforeDir="false" afterPath="$PROJECT_DIR$/scripts/ioMelodie.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/scripts/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/scripts/main.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/main2.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/main3.py" beforeDir="false" />
     </list>
     <option name="EXCLUDED_CONVERTED_TO_IGNORED" value="true" />
     <option name="SHOW_DIALOG" value="false" />
@@ -17,57 +30,45 @@
   <component name="FileEditorManager">
     <leaf SIDE_TABS_SIZE_LIMIT_KEY="300">
       <file pinned="false" current-in-tab="false">
-        <entry file="file://$PROJECT_DIR$/scripts/Digraph.py">
+        <entry file="file://$PROJECT_DIR$/scripts/resolution.py">
           <provider selected="true" editor-type-id="text-editor">
-            <state relative-caret-position="662">
-              <caret line="364" lean-forward="true" selection-start-line="364" selection-end-line="364" />
-              <folding>
-                <element signature="e#0#25#0" expanded="true" />
-              </folding>
-            </state>
-          </provider>
-        </entry>
-      </file>
-      <file pinned="false" current-in-tab="false">
-        <entry file="file://$PROJECT_DIR$/scripts/Melodie.py">
-          <provider selected="true" editor-type-id="text-editor">
-            <state relative-caret-position="44">
-              <caret line="2" column="45" lean-forward="true" selection-start-line="2" selection-start-column="45" selection-end-line="2" selection-end-column="45" />
-            </state>
-          </provider>
-        </entry>
-      </file>
-      <file pinned="false" current-in-tab="false">
-        <entry file="file://$PROJECT_DIR$/scripts/main2.py">
-          <provider selected="true" editor-type-id="text-editor">
-            <state relative-caret-position="66">
-              <caret line="5" column="31" selection-start-line="5" selection-start-column="31" selection-end-line="5" selection-end-column="31" />
-              <folding>
-                <element signature="e#0#25#0" expanded="true" />
-              </folding>
-            </state>
-          </provider>
-        </entry>
-      </file>
-      <file pinned="false" current-in-tab="false">
-        <entry file="file://$PROJECT_DIR$/scripts/main.py">
-          <provider selected="true" editor-type-id="text-editor">
-            <state>
-              <caret selection-end-line="255" />
-              <folding>
-                <element signature="e#0#25#0" expanded="true" />
-              </folding>
+            <state relative-caret-position="2398">
+              <caret line="109" selection-start-line="109" selection-end-line="109" />
             </state>
           </provider>
         </entry>
       </file>
       <file pinned="false" current-in-tab="true">
-        <entry file="file://$PROJECT_DIR$/scripts/main3.py">
+        <entry file="file://$PROJECT_DIR$/scripts/main.py">
           <provider selected="true" editor-type-id="text-editor">
-            <state relative-caret-position="459">
-              <caret line="237" column="91" selection-start-line="237" selection-start-column="91" selection-end-line="237" selection-end-column="91" />
+            <state relative-caret-position="194">
+              <caret line="30" column="57" selection-start-line="30" selection-start-column="57" selection-end-line="30" selection-end-column="57" />
               <folding>
-                <element signature="e#0#25#0" expanded="true" />
+                <element signature="e#0#13#0" expanded="true" />
+              </folding>
+            </state>
+          </provider>
+        </entry>
+      </file>
+      <file pinned="false" current-in-tab="false">
+        <entry file="file://$PROJECT_DIR$/scripts/ioMelodie.py">
+          <provider selected="true" editor-type-id="text-editor">
+            <state relative-caret-position="458">
+              <caret line="38" lean-forward="true" selection-start-line="38" selection-end-line="38" />
+              <folding>
+                <element signature="e#0#21#0" expanded="true" />
+              </folding>
+            </state>
+          </provider>
+        </entry>
+      </file>
+      <file pinned="false" current-in-tab="false">
+        <entry file="file://$PROJECT_DIR$/scripts/digraph.py">
+          <provider selected="true" editor-type-id="text-editor">
+            <state relative-caret-position="632">
+              <caret line="413" selection-start-line="413" selection-end-line="413" />
+              <folding>
+                <element signature="e#0#33#0" expanded="true" />
               </folding>
             </state>
           </provider>
@@ -86,6 +87,7 @@
     <findStrings>
       <find>random</find>
       <find>print</find>
+      <find>couleur</find>
     </findStrings>
   </component>
   <component name="Git.Settings">
@@ -102,14 +104,21 @@
         <option value="$PROJECT_DIR$/scripts/Melodie.py" />
         <option value="$PROJECT_DIR$/scripts/main2.py" />
         <option value="$PROJECT_DIR$/ppp" />
-        <option value="$PROJECT_DIR$/scripts/Util.py" />
-        <option value="$PROJECT_DIR$/scripts/main.py" />
-        <option value="$PROJECT_DIR$/scripts/Digraph.py" />
         <option value="$PROJECT_DIR$/scripts/main3.py" />
+        <option value="$PROJECT_DIR$/scripts/marcheAlea.py" />
+        <option value="$PROJECT_DIR$/scripts/heuristique.py" />
+        <option value="$PROJECT_DIR$/scripts/Digraph.py" />
+        <option value="$PROJECT_DIR$/scripts/criteres.py" />
+        <option value="$PROJECT_DIR$/scripts/resolution.py" />
+        <option value="$PROJECT_DIR$/scripts/parcours.py" />
+        <option value="$PROJECT_DIR$/scripts/main.py" />
+        <option value="$PROJECT_DIR$/scripts/digraph.py" />
+        <option value="$PROJECT_DIR$/scripts/Util.py" />
+        <option value="$PROJECT_DIR$/scripts/ioMelodie.py" />
       </list>
     </option>
   </component>
-  <component name="ProjectFrameBounds" extendedState="7">
+  <component name="ProjectFrameBounds" extendedState="6">
     <option name="x" value="260" />
     <option name="y" value="20" />
     <option name="width" value="1400" />
@@ -121,22 +130,6 @@
       <foldersAlwaysOnTop value="true" />
     </navigator>
     <panes>
-      <pane id="ProjectPane">
-        <subPane>
-          <expand>
-            <path>
-              <item name="app" type="b2602c69:ProjectViewProjectNode" />
-              <item name="Scratches and Consoles" type="1a2a3e82:ScratchProjectViewPane$MyProjectNode" />
-            </path>
-            <path>
-              <item name="app" type="b2602c69:ProjectViewProjectNode" />
-              <item name="Scratches and Consoles" type="1a2a3e82:ScratchProjectViewPane$MyProjectNode" />
-              <item name="Scratches" type="d62648e6:ScratchProjectViewPane$MyRootNode" />
-            </path>
-          </expand>
-          <select />
-        </subPane>
-      </pane>
       <pane id="Scope">
         <subPane subId="Scope 'Project Files'; set:Project Files; class com.intellij.psi.search.scope.ProjectFilesScope">
           <expand>
@@ -153,12 +146,34 @@
               <item name="app" type="3d21c010:ScopeViewTreeModel$ProjectNode" />
               <item name="~/Documents/Stage-AlgoMus/app" type="442cc68d:ScopeViewTreeModel$RootNode" />
               <item name="data" type="9f88c78c:ScopeViewTreeModel$FileNode" />
-              <item name="graphes" type="9f88c78c:ScopeViewTreeModel$FileNode" />
+              <item name="parcours" type="9f88c78c:ScopeViewTreeModel$FileNode" />
+            </path>
+            <path>
+              <item name="app" type="3d21c010:ScopeViewTreeModel$ProjectNode" />
+              <item name="~/Documents/Stage-AlgoMus/app" type="442cc68d:ScopeViewTreeModel$RootNode" />
+              <item name="data" type="9f88c78c:ScopeViewTreeModel$FileNode" />
+              <item name="viz" type="9f88c78c:ScopeViewTreeModel$FileNode" />
             </path>
             <path>
               <item name="app" type="3d21c010:ScopeViewTreeModel$ProjectNode" />
               <item name="~/Documents/Stage-AlgoMus/app" type="442cc68d:ScopeViewTreeModel$RootNode" />
               <item name="scripts" type="9f88c78c:ScopeViewTreeModel$FileNode" />
+            </path>
+          </expand>
+          <select />
+        </subPane>
+      </pane>
+      <pane id="ProjectPane">
+        <subPane>
+          <expand>
+            <path>
+              <item name="app" type="b2602c69:ProjectViewProjectNode" />
+              <item name="Scratches and Consoles" type="1a2a3e82:ScratchProjectViewPane$MyProjectNode" />
+            </path>
+            <path>
+              <item name="app" type="b2602c69:ProjectViewProjectNode" />
+              <item name="Scratches and Consoles" type="1a2a3e82:ScratchProjectViewPane$MyProjectNode" />
+              <item name="Scratches" type="d62648e6:ScratchProjectViewPane$MyRootNode" />
             </path>
           </expand>
           <select />
@@ -173,11 +188,13 @@
     <property name="settings.editor.selected.configurable" value="editor.preferences.fonts.default" />
   </component>
   <component name="RecentsManager">
-    <key name="MoveFile.RECENT_KEYS">
-      <recent name="$PROJECT_DIR$/data" />
-    </key>
     <key name="CopyFile.RECENT_KEYS">
       <recent name="$PROJECT_DIR$/data/circuitsEuleriens" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/melodie" />
+      <recent name="$PROJECT_DIR$" />
+      <recent name="$PROJECT_DIR$/data" />
     </key>
   </component>
   <component name="RunDashboard">
@@ -192,7 +209,7 @@
       </list>
     </option>
   </component>
-  <component name="RunManager" selected="Python.main3">
+  <component name="RunManager" selected="Python.main">
     <configuration name="Digraph" type="PythonConfigurationType" factoryName="Python" temporary="true">
       <module name="app" />
       <option name="INTERPRETER_OPTIONS" value="" />
@@ -205,28 +222,7 @@
       <option name="IS_MODULE_SDK" value="true" />
       <option name="ADD_CONTENT_ROOTS" value="true" />
       <option name="ADD_SOURCE_ROOTS" value="true" />
-      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/scripts/Digraph.py" />
-      <option name="PARAMETERS" value="" />
-      <option name="SHOW_COMMAND_LINE" value="false" />
-      <option name="EMULATE_TERMINAL" value="false" />
-      <option name="MODULE_MODE" value="false" />
-      <option name="REDIRECT_INPUT" value="false" />
-      <option name="INPUT_FILE" value="" />
-      <method v="2" />
-    </configuration>
-    <configuration name="Melodie" type="PythonConfigurationType" factoryName="Python" temporary="true">
-      <module name="app" />
-      <option name="INTERPRETER_OPTIONS" value="" />
-      <option name="PARENT_ENVS" value="true" />
-      <envs>
-        <env name="PYTHONUNBUFFERED" value="1" />
-      </envs>
-      <option name="SDK_HOME" value="" />
-      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/scripts" />
-      <option name="IS_MODULE_SDK" value="true" />
-      <option name="ADD_CONTENT_ROOTS" value="true" />
-      <option name="ADD_SOURCE_ROOTS" value="true" />
-      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/scripts/Melodie.py" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/scripts/digraph.py" />
       <option name="PARAMETERS" value="" />
       <option name="SHOW_COMMAND_LINE" value="false" />
       <option name="EMULATE_TERMINAL" value="false" />
@@ -247,7 +243,7 @@
       <option name="IS_MODULE_SDK" value="true" />
       <option name="ADD_CONTENT_ROOTS" value="true" />
       <option name="ADD_SOURCE_ROOTS" value="true" />
-      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/scripts/Util.py" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/scripts/ioMelodie.py" />
       <option name="PARAMETERS" value="" />
       <option name="SHOW_COMMAND_LINE" value="false" />
       <option name="EMULATE_TERMINAL" value="false" />
@@ -289,7 +285,28 @@
       <option name="IS_MODULE_SDK" value="true" />
       <option name="ADD_CONTENT_ROOTS" value="true" />
       <option name="ADD_SOURCE_ROOTS" value="true" />
-      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/scripts/main3.py" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/scripts/main.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="resolution" type="PythonConfigurationType" factoryName="Python" temporary="true">
+      <module name="app" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/scripts" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/scripts/resolution.py" />
       <option name="PARAMETERS" value="" />
       <option name="SHOW_COMMAND_LINE" value="false" />
       <option name="EMULATE_TERMINAL" value="false" />
@@ -300,10 +317,10 @@
     </configuration>
     <recent_temporary>
       <list>
-        <item itemvalue="Python.main3" />
-        <item itemvalue="Python.Digraph" />
-        <item itemvalue="Python.Melodie" />
         <item itemvalue="Python.main" />
+        <item itemvalue="Python.Digraph" />
+        <item itemvalue="Python.resolution" />
+        <item itemvalue="Python.main3" />
         <item itemvalue="Python.Util" />
       </list>
     </recent_temporary>
@@ -323,71 +340,54 @@
   </component>
   <component name="ToolWindowManager">
     <frame x="0" y="-1" width="1920" height="1040" extended-state="6" />
-    <editor active="true" />
     <layout>
-      <window_info content_ui="combo" id="Project" order="0" visible="true" weight="0.13471779" />
-      <window_info id="Structure" order="1" side_tool="true" weight="0.25" />
-      <window_info id="Favorites" order="2" side_tool="true" />
+      <window_info id="Structure" order="0" side_tool="true" weight="0.25" />
+      <window_info id="Favorites" order="1" side_tool="true" />
+      <window_info content_ui="combo" id="Project" order="2" visible="true" weight="0.122470714" />
       <window_info anchor="bottom" id="Message" order="0" />
       <window_info anchor="bottom" id="Find" order="1" weight="0.32899022" />
-      <window_info anchor="bottom" id="Debug" order="2" weight="0.3984799" />
+      <window_info anchor="bottom" id="Debug" order="2" weight="0.2519001" />
       <window_info anchor="bottom" id="Cvs" order="3" weight="0.25" />
       <window_info anchor="bottom" id="Inspection" order="4" weight="0.4" />
       <window_info anchor="bottom" id="TODO" order="5" />
       <window_info anchor="bottom" id="Version Control" order="6" />
       <window_info anchor="bottom" id="Terminal" order="7" weight="0.32899022" />
       <window_info anchor="bottom" id="Event Log" order="8" side_tool="true" weight="0.32899022" />
-      <window_info anchor="bottom" id="Python Console" order="9" weight="0.35070574" />
+      <window_info active="true" anchor="bottom" id="Python Console" order="9" visible="true" weight="0.3083605" />
       <window_info anchor="right" id="Commander" internal_type="SLIDING" order="0" type="SLIDING" weight="0.4" />
       <window_info anchor="right" id="Ant Build" order="1" weight="0.25" />
       <window_info anchor="right" content_ui="combo" id="Hierarchy" order="2" weight="0.25" />
       <window_info anchor="right" id="R Graphics" order="3" />
       <window_info anchor="right" id="R Packages" order="4" />
-      <window_info active="true" anchor="right" id="Run" order="5" visible="true" weight="0.38391906" />
+      <window_info anchor="right" id="Run" order="5" weight="0.33333334" />
     </layout>
     <layout-to-restore>
-      <window_info content_ui="combo" id="Project" order="0" visible="true" weight="0.11980831" />
-      <window_info id="Structure" order="1" side_tool="true" weight="0.25" />
-      <window_info id="Favorites" order="2" side_tool="true" />
+      <window_info id="Structure" order="0" side_tool="true" weight="0.25" />
+      <window_info id="Favorites" order="1" side_tool="true" />
+      <window_info active="true" content_ui="combo" id="Project" order="2" visible="true" weight="0.12140575" />
       <window_info anchor="bottom" id="Message" order="0" />
-      <window_info anchor="bottom" id="Find" order="1" />
-      <window_info anchor="bottom" id="Debug" order="2" weight="0.3991228" />
+      <window_info anchor="bottom" id="Find" order="1" weight="0.32899022" />
+      <window_info anchor="bottom" id="Debug" order="2" weight="0.2519001" />
       <window_info anchor="bottom" id="Cvs" order="3" weight="0.25" />
       <window_info anchor="bottom" id="Inspection" order="4" weight="0.4" />
       <window_info anchor="bottom" id="TODO" order="5" />
       <window_info anchor="bottom" id="Version Control" order="6" />
       <window_info anchor="bottom" id="Terminal" order="7" weight="0.32899022" />
-      <window_info anchor="bottom" id="Event Log" order="8" side_tool="true" />
-      <window_info anchor="bottom" id="Python Console" order="9" weight="0.32899022" />
+      <window_info anchor="bottom" id="Event Log" order="8" side_tool="true" weight="0.32899022" />
+      <window_info anchor="bottom" id="Python Console" order="9" weight="0.3083605" />
       <window_info anchor="right" id="Commander" internal_type="SLIDING" order="0" type="SLIDING" weight="0.4" />
       <window_info anchor="right" id="Ant Build" order="1" weight="0.25" />
       <window_info anchor="right" content_ui="combo" id="Hierarchy" order="2" weight="0.25" />
       <window_info anchor="right" id="R Graphics" order="3" />
       <window_info anchor="right" id="R Packages" order="4" />
-      <window_info active="true" anchor="right" id="Run" order="5" visible="true" weight="0.2800852" />
+      <window_info anchor="right" id="Run" order="5" visible="true" weight="0.33333334" />
     </layout-to-restore>
   </component>
   <component name="editorHistoryManager">
-    <entry file="file://$APPLICATION_CONFIG_DIR$/scratches/scratch.py">
-      <provider selected="true" editor-type-id="text-editor" />
-    </entry>
-    <entry file="file://$PROJECT_DIR$/data/CircuitsEuleriens/Hypercube3" />
-    <entry file="file://$PROJECT_DIR$/data/graphes/Hypercube4">
-      <provider selected="true" editor-type-id="text-editor" />
-    </entry>
-    <entry file="file://$PROJECT_DIR$/data/graphes/Hypercube5">
-      <provider selected="true" editor-type-id="text-editor" />
-    </entry>
-    <entry file="file://$PROJECT_DIR$/data/graphes/Hypercube6">
-      <provider selected="true" editor-type-id="text-editor" />
-    </entry>
-    <entry file="file://$PROJECT_DIR$/data/graphes/Hypercube7">
-      <provider selected="true" editor-type-id="text-editor" />
-    </entry>
     <entry file="file://$PROJECT_DIR$/data/graphes/Hypercube8">
       <provider selected="true" editor-type-id="text-editor" />
     </entry>
-    <entry file="file://$PROJECT_DIR$/data/circuitsEuleriens/Hypercube5-AuClairdelaLune">
+    <entry file="file://$PROJECT_DIR$/data/parcours/Hypercube5-AuClairdelaLune">
       <provider selected="true" editor-type-id="text-editor" />
     </entry>
     <entry file="file://$PROJECT_DIR$/data/graphes/Hypercube3">
@@ -409,7 +409,7 @@
       <provider selected="true" editor-type-id="text-editor" />
     </entry>
     <entry file="file://$PROJECT_DIR$/data/sequences/sequence.txt" />
-    <entry file="file://$PROJECT_DIR$/data/circuitsEuleriens/DeBruijn-2-3-AuClairdelaLune">
+    <entry file="file://$PROJECT_DIR$/data/parcours/DeBruijn-2-3-AuClairdelaLune">
       <provider selected="true" editor-type-id="text-editor">
         <state>
           <caret column="10" lean-forward="true" selection-start-column="10" selection-end-column="10" />
@@ -417,23 +417,23 @@
       </provider>
     </entry>
     <entry file="file://$PROJECT_DIR$/data/sequences/DeBruijn-3-5-Megalovania" />
-    <entry file="file://$PROJECT_DIR$/data/circuitsEuleriens/DeBruijn-3-5-Megalovania">
+    <entry file="file://$PROJECT_DIR$/data/parcours/DeBruijn-3-5-Megalovania">
       <provider selected="true" editor-type-id="text-editor">
         <state>
           <caret column="68" selection-start-column="68" selection-end-column="68" />
         </state>
       </provider>
     </entry>
-    <entry file="file://$PROJECT_DIR$/data/circuitsEuleriens/Hypercube4-AuClairdelaLune">
+    <entry file="file://$PROJECT_DIR$/data/parcours/Hypercube4-AuClairdelaLune">
       <provider selected="true" editor-type-id="text-editor" />
     </entry>
-    <entry file="file://$PROJECT_DIR$/data/circuitsEuleriens/Test-CristoVai">
+    <entry file="file://$PROJECT_DIR$/data/parcours/Test-CristoVai">
       <provider selected="true" editor-type-id="text-editor" />
     </entry>
-    <entry file="file://$PROJECT_DIR$/data/circuitsEuleriens/Test-Megalovania">
+    <entry file="file://$PROJECT_DIR$/data/parcours/Test-Megalovania">
       <provider selected="true" editor-type-id="text-editor" />
     </entry>
-    <entry file="file://$PROJECT_DIR$/data/circuitsEuleriens/Test-AuClairdelaLune">
+    <entry file="file://$PROJECT_DIR$/data/parcours/Test-AuClairdelaLune">
       <provider selected="true" editor-type-id="text-editor" />
     </entry>
     <entry file="file://$PROJECT_DIR$/plugins/Generation.qml">
@@ -521,69 +521,89 @@
     <entry file="file://$PROJECT_DIR$/data/graphes/OnOff50">
       <provider selected="true" editor-type-id="text-editor" />
     </entry>
-    <entry file="file://$PROJECT_DIR$/ppp">
-      <provider selected="true" editor-type-id="text-editor">
-        <state relative-caret-position="110">
-          <caret line="5" column="48" selection-start-line="5" selection-end-line="5" selection-end-column="48" />
-        </state>
-      </provider>
-    </entry>
-    <entry file="file://$PROJECT_DIR$/scripts/Util.py">
+    <entry file="file://$PROJECT_DIR$/ppp" />
+    <entry file="file://$PROJECT_DIR$/scripts/main2.py" />
+    <entry file="file://$APPLICATION_HOME_DIR$/helpers/pydev/_pydev_imps/_pydev_execfile.py">
       <provider selected="true" editor-type-id="text-editor">
         <state relative-caret-position="374">
-          <caret line="17" column="18" lean-forward="true" selection-start-line="17" selection-start-column="18" selection-end-line="17" selection-end-column="18" />
-          <folding>
-            <element signature="e#0#21#0" expanded="true" />
-          </folding>
+          <caret line="17" selection-start-line="17" selection-end-line="17" />
         </state>
       </provider>
     </entry>
     <entry file="file://$PROJECT_DIR$/data/sequences/Invention1">
       <provider selected="true" editor-type-id="text-editor" />
     </entry>
-    <entry file="file://$PROJECT_DIR$/scripts/main2.py">
+    <entry file="file://$PROJECT_DIR$/melodie/Melodie.py" />
+    <entry file="file://$PROJECT_DIR$/data/viz/OnOff100">
+      <provider selected="true" editor-type-id="text-editor" />
+    </entry>
+    <entry file="file://$PROJECT_DIR$/scripts/parcours.py">
       <provider selected="true" editor-type-id="text-editor">
-        <state relative-caret-position="66">
-          <caret line="5" column="31" selection-start-line="5" selection-start-column="31" selection-end-line="5" selection-end-column="31" />
+        <state relative-caret-position="242">
+          <caret line="11" column="7" lean-forward="true" selection-start-line="11" selection-start-column="7" selection-end-line="11" selection-end-column="7" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/data/parcours/OnOff400-Invention1-2">
+      <provider selected="true" editor-type-id="text-editor" />
+    </entry>
+    <entry file="file://$PROJECT_DIR$/data/parcours/OnOff400-Invention1-1">
+      <provider selected="true" editor-type-id="text-editor" />
+    </entry>
+    <entry file="file://$PROJECT_DIR$/scripts/criteres.py">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="764">
+          <caret line="55" selection-start-line="55" selection-end-line="55" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$USER_HOME$/.local/lib/python3.6/site-packages/graphviz/dot.py">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="221">
+          <caret line="62" selection-start-line="62" selection-end-line="62" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/data/viz/DeBruijn-2-3.png">
+      <provider selected="true" editor-type-id="images" />
+    </entry>
+    <entry file="file://$PROJECT_DIR$/scripts/Digraph.gv" />
+    <entry file="file://$PROJECT_DIR$/data/viz/OnOff100.png">
+      <provider selected="true" editor-type-id="images" />
+    </entry>
+    <entry file="file://$PROJECT_DIR$/scripts/resolution.py">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="2398">
+          <caret line="109" selection-start-line="109" selection-end-line="109" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/scripts/digraph.py">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="632">
+          <caret line="413" selection-start-line="413" selection-end-line="413" />
           <folding>
-            <element signature="e#0#25#0" expanded="true" />
+            <element signature="e#0#33#0" expanded="true" />
           </folding>
         </state>
       </provider>
     </entry>
-    <entry file="file://$PROJECT_DIR$/scripts/Digraph.py">
+    <entry file="file://$PROJECT_DIR$/scripts/ioMelodie.py">
       <provider selected="true" editor-type-id="text-editor">
-        <state relative-caret-position="662">
-          <caret line="364" lean-forward="true" selection-start-line="364" selection-end-line="364" />
+        <state relative-caret-position="458">
+          <caret line="38" lean-forward="true" selection-start-line="38" selection-end-line="38" />
           <folding>
-            <element signature="e#0#25#0" expanded="true" />
+            <element signature="e#0#21#0" expanded="true" />
           </folding>
-        </state>
-      </provider>
-    </entry>
-    <entry file="file://$PROJECT_DIR$/scripts/Melodie.py">
-      <provider selected="true" editor-type-id="text-editor">
-        <state relative-caret-position="44">
-          <caret line="2" column="45" lean-forward="true" selection-start-line="2" selection-start-column="45" selection-end-line="2" selection-end-column="45" />
         </state>
       </provider>
     </entry>
     <entry file="file://$PROJECT_DIR$/scripts/main.py">
       <provider selected="true" editor-type-id="text-editor">
-        <state>
-          <caret selection-end-line="255" />
+        <state relative-caret-position="194">
+          <caret line="30" column="57" selection-start-line="30" selection-start-column="57" selection-end-line="30" selection-end-column="57" />
           <folding>
-            <element signature="e#0#25#0" expanded="true" />
-          </folding>
-        </state>
-      </provider>
-    </entry>
-    <entry file="file://$PROJECT_DIR$/scripts/main3.py">
-      <provider selected="true" editor-type-id="text-editor">
-        <state relative-caret-position="459">
-          <caret line="237" column="91" selection-start-line="237" selection-start-column="91" selection-end-line="237" selection-end-column="91" />
-          <folding>
-            <element signature="e#0#25#0" expanded="true" />
+            <element signature="e#0#13#0" expanded="true" />
           </folding>
         </state>
       </provider>

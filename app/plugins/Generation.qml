@@ -12,14 +12,14 @@ MuseScore {
 
     FileIO {
       id: sequenceFile
-      source: "/home/sonny/Documents/Stage-AlgoMus/app/data/circuitsEuleriens/"
+      source: "/home/sonny/Documents/Stage-AlgoMus/app/data/parcours/"
       onError: console.log("Erreur Fichier")
     }
       
     onRun: {
     
-        var nomFichierGraphe = "Test"
-        var nomFichierSequence = "Megalovania"
+        var nomFichierGraphe = "OnOff100"
+        var nomFichierSequence = "Invention1-2"
         sequenceFile.setSource(sequenceFile.source + nomFichierGraphe + "-" + nomFichierSequence)
         //sequenceFile.setSource("/home/sonny/Documents/Stage-AlgoMus/app/data/sequences/Invention1")
         
