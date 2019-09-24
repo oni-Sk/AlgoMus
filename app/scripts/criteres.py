@@ -35,12 +35,17 @@ def generer(nomMelodie):
 
     return proportions, transitions
 
-def metriques(graphe, etiquetage, ecartProportions, transitions):
+def metriques(graphe, etiquetage, proportions, transitions):
     """
 
     :return:
     """
+    ecartProportions = proportions.copy()
+
     c1 = 0
+    for sommet in graphe.listeSommets():
+        ecartProportions[etiquetage[sommet]] -= (len(graphe.suiv[sommet]) / graphe.nbArcs)
+
     for objet in ecartProportions:
         c1 += abs(ecartProportions[objet])
 

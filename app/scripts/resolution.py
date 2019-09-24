@@ -1,3 +1,4 @@
+import criteres
 
 def max_value(dict):
     """
@@ -27,20 +28,20 @@ def heuristiqueProportion(graphe, proportions):
     """
 
     degreSortant = {}
-    for noeud in graphe.listeSommets():
-        degreSortant[noeud] = len(graphe.suiv[noeud])
+    for sommet in graphe.listeSommets():
+        degreSortant[sommet] = len(graphe.suiv[sommet])
 
-    ecartProportions = {}
-    for objet in proportions:
-        ecartProportions[objet] = proportions[objet]
+    ecartProportions = proportions.copy()
 
     etiquetage = {}
     for i in range(graphe.nbSommets):
-        tmp1 = max_value(degreSortant)
-        tmp2 = max_value(ecartProportions)
-        etiquetage[tmp1] = tmp2
-        ecartProportions[tmp2] -= (degreSortant[tmp1] / graphe.nbArcs)
-        degreSortant[tmp1] = -1
+
+        sommet_tmp = max_value(degreSortant)
+        etiq_tmp = max_value(ecartProportions)
+
+        etiquetage[sommet_tmp] = etiq_tmp
+        ecartProportions[etiq_tmp] -= (degreSortant[sommet_tmp] / graphe.nbArcs)
+        degreSortant[sommet_tmp] = -1
 
     return etiquetage, ecartProportions
 
@@ -95,11 +96,12 @@ def descente1(graphe, etiquetage, transitions, c2):
 
     return c2
 
-def descente2_iteration(graphe, etiquetage, c1, c2, seuil, ecartProportions, transitions):
+def descente2_swap(graphe, etiquetage, c1, c2, seuil, ecartProportions, transitions):
     """
     Descente avec amélioration du critère Transition
     Le critère Proportion ne descend pas sous la valeur seuil
 
+    Voisinage : permutation d'étiquettes de deux sommets
     :return:
     """
     modif = True
@@ -119,11 +121,12 @@ def descente2_iteration(graphe, etiquetage, c1, c2, seuil, ecartProportions, tra
                 etiquetageTmp[s1], etiquetageTmp[s2] = etiquetageTmp[s2], etiquetageTmp[s1]
 
                 # Calcul c1 après permutation
-                # si d-(s1) != d-(s2) alors les étiquettes de s1 et s2 vont gagner et perdre dans les ecarts de proportion
+                # prop > 0 => moins de etiq(s1) dans graphe apres le swap
+                # => ecartProp(etiq(s1)) augmente de prop
                 prop = (len(graphe.suiv[s1]) - len(graphe.suiv[s2])) / graphe.nbArcs
 
-                ecartPropS1 = ecartProportions[etiquetage[s1]] - prop
-                ecartPropS2 = ecartProportions[etiquetage[s2]] + prop
+                ecartPropS1 = ecartProportions[etiquetage[s1]] + prop
+                ecartPropS2 = ecartProportions[etiquetage[s2]] - prop
 
                 c1_nouveau = c1
                 c1_nouveau += abs(ecartPropS1) - abs(ecartProportions[etiquetage[s1]])
@@ -145,11 +148,78 @@ def descente2_iteration(graphe, etiquetage, c1, c2, seuil, ecartProportions, tra
                     modif = True
 
         if modif:
+            prop = (len(graphe.suiv[s1Best]) - len(graphe.suiv[s2Best])) / graphe.nbArcs
+            ecartProportions[etiquetage[s1Best]] += prop
+            ecartProportions[etiquetage[s2Best]] -= prop
+
             etiquetage[s1Best], etiquetage[s2Best] = etiquetage[s2Best], etiquetage[s1Best]
 
-            prop = (len(graphe.suiv[s1]) - len(graphe.suiv[s2])) / graphe.nbArcs
-            ecartProportions[etiquetage[s1Best]] -= prop
-            ecartProportions[etiquetage[s2Best]] += prop
+            c1 = c1_best
+            c2 += best
+
+    return c1, c2
+
+def descente2_proj(graphe, etiquetage, c1, c2, seuil, ecartProportions, transitions):
+    """
+    Descente avec amélioration du critère Transition
+    Le critère Proportion ne descend pas sous la valeur seuil
+
+    Voisinage : Un sommet projette une étiquette parmi "transitions" sur un des ses successeurs.
+    :return:
+    """
+    modif = True
+    while modif:
+
+        best = 0
+        modif = False
+
+        # Changement de l'étiquette de "suivant" en fonction des transitions de l'étiquette de "sommet"
+        for sommet in graphe.listeSommets():
+            for suivant in graphe.suiv[sommet]:
+                for nouvel_etiq_suivant in transitions[etiquetage[sommet]]:
+
+                    arcsImpactes = graphe.ensembleArcsIncidents(suivant)
+
+                    # Changement de l'étiquette
+                    etiquetageTmp = etiquetage.copy()
+                    etiquetageTmp[suivant] = nouvel_etiq_suivant
+
+                    # Calcul des nouvelles proportions en degré sortant
+                    prop = len(graphe.suiv[suivant]) / graphe.nbArcs
+
+                    # ecartProp = propMelodie - propGraphe pour chaque etiquette
+                    # si on retire proportion prop dans le graphe d'une etiquette
+                    # alors l'ecart prop augmente
+                    ecartPropApres1 = ecartProportions[etiquetage[suivant]] + prop
+                    ecartPropApres2 = ecartProportions[nouvel_etiq_suivant] - prop
+
+                    c1_nouveau = c1
+                    c1_nouveau += abs(ecartPropApres1) - abs(ecartProportions[etiquetage[suivant]])
+                    c1_nouveau += abs(ecartPropApres2) - abs(ecartProportions[nouvel_etiq_suivant])
+
+                    # Calcul c2 après permutation
+                    c2_ancien, c2_nouveau = 0, 0
+                    for arc in arcsImpactes:
+                        if etiquetage[arc[1]] not in transitions[etiquetage[arc[0]]]:
+                            c2_ancien += 1
+
+                        if etiquetageTmp[arc[1]] not in transitions[etiquetageTmp[arc[0]]]:
+                            c2_nouveau += 1
+
+                    if c1_nouveau <= seuil and c2_nouveau - c2_ancien < best:
+                        best = c2_nouveau - c2_ancien
+                        suivant_best, etiquetage_best = suivant, nouvel_etiq_suivant
+                        c1_best = c1_nouveau
+                        modif = True
+
+        if modif:
+            prop = len(graphe.suiv[suivant_best]) / graphe.nbArcs
+
+            etiquetage_ancien = etiquetage[suivant_best]
+            etiquetage[suivant_best] = etiquetage_best
+
+            ecartProportions[etiquetage_ancien] += prop
+            ecartProportions[etiquetage_best] -= prop
 
             c1 = c1_best
             c2 += best
@@ -159,7 +229,6 @@ def descente2_iteration(graphe, etiquetage, c1, c2, seuil, ecartProportions, tra
 def descente2(nbEtapes, graphe, etiquetage, c1, c2, ecartProportions, transitions):
     """
     Solution initiale : fournie par descente1 (approx pareto optimale et bonne pour Proportion
-    Voisinage : permutation d'étiquettes de deux sommets
     Critère Proportion : dégradation limitée par un seuil
     Critère Transition : amélioration par une méthode de descente
 
@@ -183,8 +252,8 @@ def descente2(nbEtapes, graphe, etiquetage, c1, c2, ecartProportions, transition
 
     for i in range(init, nbEtapes + 1):
 
-        c1, c2 = descente2_iteration(graphe, etiquetage, c1, c2, i * seuil, ecartProportions, transitions)
-        frontiere.append((c1, c2))
+        #c1, c2 = descente2_swap(graphe, etiquetage, c1, c2, i * seuil, ecartProportions, transitions)
+        c1, c2 = descente2_proj(graphe, etiquetage, c1, c2, i * seuil, ecartProportions, transitions)
         print(str(c1)[0:5] + "\t" + str(c2 / graphe.nbArcs)[0:5])
-
+        frontiere.append((c1, c2))
     return frontiere

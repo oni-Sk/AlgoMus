@@ -291,13 +291,13 @@ class Digraph:
 
                 # tmp[0] prédécesseur de tmp[i]
                 if tmp[i] not in self.prec:
-                    self.prec[tmp[i]] = list(tmp[0])
-                else:
-                    self.prec[tmp[i]].append(tmp[0])
+                    self.prec[tmp[i]] = list()
+
+                self.prec[tmp[i]].append(tmp[0])
 
         digraphFile.close()
 
-    def exporter(self, nomFichier):
+    def exporter_suiv(self, nomFichier):
         """
         Sauvegarde du graphe dans un fichier
 
@@ -317,7 +317,7 @@ class Digraph:
 
         digraphFile.close()
 
-    def render(self):
+    def render(self, nomGraphe):
         """
         Affichage du graphe avec la librairie graphviz
 
@@ -333,9 +333,9 @@ class Digraph:
             for suivant in self.suiv[sommet]:
                 dot.edge(sommet, suivant)
 
-        dot.render(filename='OnOff100', directory='/home/sonny/Documents/Stage-AlgoMus/app/data/viz/', format='png')
+        dot.render(filename=nomGraphe, directory='/home/sonny/Documents/Stage-AlgoMus/app/data/viz/', format='png')
 
-    def distributionDegres(self):
+    def distributionDegreSortant(self):
         """
         Calcule la distribution des degrés sortants des sommets.
 
@@ -406,14 +406,17 @@ class Digraph:
         if i > 1:
             nouveauxArcs.append([ancienneCompo, premierSommet])
             for arc in nouveauxArcs:
-                self.suiv[arc[0]].append(arc[1])
-                self.prec[arc[1]].append(arc[0])
+                if arc[1] not in self.suiv[arc[0]]:
+                    self.suiv[arc[0]].append(arc[1])
+                    self.prec[arc[1]].append(arc[0])
+                    self.nbArcs += 1
 
 
 if __name__ == '__main__':
 
-    g = Digraph.makeRandomOnOff(100, 2, 12, 0.95, 0.05)
+    g = Digraph.makeRandomOnOff(75, 2, 10, 0.95, 0.05)
     g.forteConnexite()
-    g.render()
-    print(g.distributionDegres())
-    g.exporter("/home/sonny/Documents/Stage-AlgoMus/app/data/graphes/OnOff100")
+    print(g.nbArcs, g.distributionDegreSortant())
+    g.render("OnOff75")
+
+    g.exporter_suiv("/home/sonny/Documents/Stage-AlgoMus/app/data/graphes/OnOff75")

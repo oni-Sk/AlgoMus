@@ -3,23 +3,17 @@
   <component name="ChangeListManager">
     <list default="true" id="4e02c5fa-58ee-45a2-bd62-4486be2b8851" name="Default Changelist" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/circuitsEuleriens/DeBruijn-2-3-AuClairdelaLune" beforeDir="false" afterPath="$PROJECT_DIR$/data/parcours/DeBruijn-2-3-AuClairdelaLune" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/circuitsEuleriens/DeBruijn-2-5-Megalovania" beforeDir="false" afterPath="$PROJECT_DIR$/data/parcours/DeBruijn-2-5-Megalovania" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/circuitsEuleriens/DeBruijn-3-5-Megalovania" beforeDir="false" afterPath="$PROJECT_DIR$/data/parcours/DeBruijn-3-5-Megalovania" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/circuitsEuleriens/Hypercube4-AuClairdelaLune" beforeDir="false" afterPath="$PROJECT_DIR$/data/parcours/Hypercube4-AuClairdelaLune" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/circuitsEuleriens/Hypercube4-HappyBirthday" beforeDir="false" afterPath="$PROJECT_DIR$/data/parcours/Hypercube4-HappyBirthday" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/circuitsEuleriens/Hypercube5-AuClairdelaLune" beforeDir="false" afterPath="$PROJECT_DIR$/data/parcours/Hypercube5-AuClairdelaLune" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/circuitsEuleriens/Test-AuClairdelaLune" beforeDir="false" afterPath="$PROJECT_DIR$/data/parcours/Test-AuClairdelaLune" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/circuitsEuleriens/Test-CristoVai" beforeDir="false" afterPath="$PROJECT_DIR$/data/parcours/Test-CristoVai" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/circuitsEuleriens/Test-Megalovania" beforeDir="false" afterPath="$PROJECT_DIR$/data/parcours/Test-Megalovania" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/graphes/OnOff300" beforeDir="false" afterPath="$PROJECT_DIR$/data/graphes/OnOff300" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/graphes/OnOff100" beforeDir="false" afterPath="$PROJECT_DIR$/data/graphes/OnOff100" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/parcours/OnOff100-Invention1-1" beforeDir="false" afterPath="$PROJECT_DIR$/data/parcours/OnOff100-Invention1-1" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/parcours/OnOff100-Invention1-2" beforeDir="false" afterPath="$PROJECT_DIR$/data/parcours/OnOff100-Invention1-2" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/viz/OnOff100" beforeDir="false" afterPath="$PROJECT_DIR$/data/viz/OnOff100" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/viz/OnOff100.png" beforeDir="false" afterPath="$PROJECT_DIR$/data/viz/OnOff100.png" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/plugins/Generation.qml" beforeDir="false" afterPath="$PROJECT_DIR$/plugins/Generation.qml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/scripts/Digraph.py" beforeDir="false" afterPath="$PROJECT_DIR$/scripts/digraph.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/scripts/Melodie.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/scripts/Util.py" beforeDir="false" afterPath="$PROJECT_DIR$/scripts/ioMelodie.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/plugins/Sequence.qml" beforeDir="false" afterPath="$PROJECT_DIR$/plugins/Sequence.qml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/criteres.py" beforeDir="false" afterPath="$PROJECT_DIR$/scripts/criteres.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/digraph.py" beforeDir="false" afterPath="$PROJECT_DIR$/scripts/digraph.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/scripts/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/scripts/main.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/scripts/main2.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/scripts/main3.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/resolution.py" beforeDir="false" afterPath="$PROJECT_DIR$/scripts/resolution.py" afterDir="false" />
     </list>
     <option name="EXCLUDED_CONVERTED_TO_IGNORED" value="true" />
     <option name="SHOW_DIALOG" value="false" />
@@ -29,20 +23,11 @@
   </component>
   <component name="FileEditorManager">
     <leaf SIDE_TABS_SIZE_LIMIT_KEY="300">
-      <file pinned="false" current-in-tab="false">
-        <entry file="file://$PROJECT_DIR$/scripts/resolution.py">
-          <provider selected="true" editor-type-id="text-editor">
-            <state relative-caret-position="2398">
-              <caret line="109" selection-start-line="109" selection-end-line="109" />
-            </state>
-          </provider>
-        </entry>
-      </file>
       <file pinned="false" current-in-tab="true">
         <entry file="file://$PROJECT_DIR$/scripts/main.py">
           <provider selected="true" editor-type-id="text-editor">
-            <state relative-caret-position="194">
-              <caret line="30" column="57" selection-start-line="30" selection-start-column="57" selection-end-line="30" selection-end-column="57" />
+            <state relative-caret-position="258">
+              <caret line="25" column="77" selection-start-line="25" selection-start-column="77" selection-end-line="25" selection-end-column="77" />
               <folding>
                 <element signature="e#0#13#0" expanded="true" />
               </folding>
@@ -51,25 +36,31 @@
         </entry>
       </file>
       <file pinned="false" current-in-tab="false">
-        <entry file="file://$PROJECT_DIR$/scripts/ioMelodie.py">
+        <entry file="file://$PROJECT_DIR$/scripts/digraph.py">
           <provider selected="true" editor-type-id="text-editor">
-            <state relative-caret-position="458">
-              <caret line="38" lean-forward="true" selection-start-line="38" selection-end-line="38" />
+            <state relative-caret-position="720">
+              <caret line="420" lean-forward="true" selection-start-line="420" selection-end-line="420" />
               <folding>
-                <element signature="e#0#21#0" expanded="true" />
+                <element signature="e#0#33#0" expanded="true" />
               </folding>
             </state>
           </provider>
         </entry>
       </file>
       <file pinned="false" current-in-tab="false">
-        <entry file="file://$PROJECT_DIR$/scripts/digraph.py">
+        <entry file="file://$PROJECT_DIR$/scripts/resolution.py">
           <provider selected="true" editor-type-id="text-editor">
-            <state relative-caret-position="632">
-              <caret line="413" selection-start-line="413" selection-end-line="413" />
-              <folding>
-                <element signature="e#0#33#0" expanded="true" />
-              </folding>
+            <state relative-caret-position="-3922">
+              <caret line="47" column="14" selection-start-line="47" selection-start-column="14" selection-end-line="47" selection-end-column="14" />
+            </state>
+          </provider>
+        </entry>
+      </file>
+      <file pinned="false" current-in-tab="false">
+        <entry file="file://$PROJECT_DIR$/scripts/criteres.py">
+          <provider selected="true" editor-type-id="text-editor">
+            <state relative-caret-position="198">
+              <caret line="9" column="49" selection-start-line="9" selection-start-column="49" selection-end-line="9" selection-end-column="49" />
             </state>
           </provider>
         </entry>
@@ -108,13 +99,13 @@
         <option value="$PROJECT_DIR$/scripts/marcheAlea.py" />
         <option value="$PROJECT_DIR$/scripts/heuristique.py" />
         <option value="$PROJECT_DIR$/scripts/Digraph.py" />
-        <option value="$PROJECT_DIR$/scripts/criteres.py" />
-        <option value="$PROJECT_DIR$/scripts/resolution.py" />
         <option value="$PROJECT_DIR$/scripts/parcours.py" />
-        <option value="$PROJECT_DIR$/scripts/main.py" />
-        <option value="$PROJECT_DIR$/scripts/digraph.py" />
         <option value="$PROJECT_DIR$/scripts/Util.py" />
         <option value="$PROJECT_DIR$/scripts/ioMelodie.py" />
+        <option value="$PROJECT_DIR$/scripts/digraph.py" />
+        <option value="$PROJECT_DIR$/scripts/criteres.py" />
+        <option value="$PROJECT_DIR$/scripts/resolution.py" />
+        <option value="$PROJECT_DIR$/scripts/main.py" />
       </list>
     </option>
   </component>
@@ -130,6 +121,22 @@
       <foldersAlwaysOnTop value="true" />
     </navigator>
     <panes>
+      <pane id="ProjectPane">
+        <subPane>
+          <expand>
+            <path>
+              <item name="app" type="b2602c69:ProjectViewProjectNode" />
+              <item name="Scratches and Consoles" type="1a2a3e82:ScratchProjectViewPane$MyProjectNode" />
+            </path>
+            <path>
+              <item name="app" type="b2602c69:ProjectViewProjectNode" />
+              <item name="Scratches and Consoles" type="1a2a3e82:ScratchProjectViewPane$MyProjectNode" />
+              <item name="Scratches" type="d62648e6:ScratchProjectViewPane$MyRootNode" />
+            </path>
+          </expand>
+          <select />
+        </subPane>
+      </pane>
       <pane id="Scope">
         <subPane subId="Scope 'Project Files'; set:Project Files; class com.intellij.psi.search.scope.ProjectFilesScope">
           <expand>
@@ -146,34 +153,12 @@
               <item name="app" type="3d21c010:ScopeViewTreeModel$ProjectNode" />
               <item name="~/Documents/Stage-AlgoMus/app" type="442cc68d:ScopeViewTreeModel$RootNode" />
               <item name="data" type="9f88c78c:ScopeViewTreeModel$FileNode" />
-              <item name="parcours" type="9f88c78c:ScopeViewTreeModel$FileNode" />
-            </path>
-            <path>
-              <item name="app" type="3d21c010:ScopeViewTreeModel$ProjectNode" />
-              <item name="~/Documents/Stage-AlgoMus/app" type="442cc68d:ScopeViewTreeModel$RootNode" />
-              <item name="data" type="9f88c78c:ScopeViewTreeModel$FileNode" />
-              <item name="viz" type="9f88c78c:ScopeViewTreeModel$FileNode" />
+              <item name="sequences" type="9f88c78c:ScopeViewTreeModel$FileNode" />
             </path>
             <path>
               <item name="app" type="3d21c010:ScopeViewTreeModel$ProjectNode" />
               <item name="~/Documents/Stage-AlgoMus/app" type="442cc68d:ScopeViewTreeModel$RootNode" />
               <item name="scripts" type="9f88c78c:ScopeViewTreeModel$FileNode" />
-            </path>
-          </expand>
-          <select />
-        </subPane>
-      </pane>
-      <pane id="ProjectPane">
-        <subPane>
-          <expand>
-            <path>
-              <item name="app" type="b2602c69:ProjectViewProjectNode" />
-              <item name="Scratches and Consoles" type="1a2a3e82:ScratchProjectViewPane$MyProjectNode" />
-            </path>
-            <path>
-              <item name="app" type="b2602c69:ProjectViewProjectNode" />
-              <item name="Scratches and Consoles" type="1a2a3e82:ScratchProjectViewPane$MyProjectNode" />
-              <item name="Scratches" type="d62648e6:ScratchProjectViewPane$MyRootNode" />
             </path>
           </expand>
           <select />
@@ -231,7 +216,7 @@
       <option name="INPUT_FILE" value="" />
       <method v="2" />
     </configuration>
-    <configuration name="Util" type="PythonConfigurationType" factoryName="Python" temporary="true">
+    <configuration name="criteres" type="PythonConfigurationType" factoryName="Python" temporary="true">
       <module name="app" />
       <option name="INTERPRETER_OPTIONS" value="" />
       <option name="PARENT_ENVS" value="true" />
@@ -243,7 +228,7 @@
       <option name="IS_MODULE_SDK" value="true" />
       <option name="ADD_CONTENT_ROOTS" value="true" />
       <option name="ADD_SOURCE_ROOTS" value="true" />
-      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/scripts/ioMelodie.py" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/scripts/criteres.py" />
       <option name="PARAMETERS" value="" />
       <option name="SHOW_COMMAND_LINE" value="false" />
       <option name="EMULATE_TERMINAL" value="false" />
@@ -319,9 +304,9 @@
       <list>
         <item itemvalue="Python.main" />
         <item itemvalue="Python.Digraph" />
+        <item itemvalue="Python.criteres" />
         <item itemvalue="Python.resolution" />
         <item itemvalue="Python.main3" />
-        <item itemvalue="Python.Util" />
       </list>
     </recent_temporary>
   </component>
@@ -343,7 +328,7 @@
     <layout>
       <window_info id="Structure" order="0" side_tool="true" weight="0.25" />
       <window_info id="Favorites" order="1" side_tool="true" />
-      <window_info content_ui="combo" id="Project" order="2" visible="true" weight="0.122470714" />
+      <window_info active="true" content_ui="combo" id="Project" order="2" visible="true" weight="0.1256656" />
       <window_info anchor="bottom" id="Message" order="0" />
       <window_info anchor="bottom" id="Find" order="1" weight="0.32899022" />
       <window_info anchor="bottom" id="Debug" order="2" weight="0.2519001" />
@@ -353,13 +338,13 @@
       <window_info anchor="bottom" id="Version Control" order="6" />
       <window_info anchor="bottom" id="Terminal" order="7" weight="0.32899022" />
       <window_info anchor="bottom" id="Event Log" order="8" side_tool="true" weight="0.32899022" />
-      <window_info active="true" anchor="bottom" id="Python Console" order="9" visible="true" weight="0.3083605" />
+      <window_info anchor="bottom" id="Python Console" order="9" weight="0.3083605" />
       <window_info anchor="right" id="Commander" internal_type="SLIDING" order="0" type="SLIDING" weight="0.4" />
       <window_info anchor="right" id="Ant Build" order="1" weight="0.25" />
       <window_info anchor="right" content_ui="combo" id="Hierarchy" order="2" weight="0.25" />
       <window_info anchor="right" id="R Graphics" order="3" />
       <window_info anchor="right" id="R Packages" order="4" />
-      <window_info anchor="right" id="Run" order="5" weight="0.33333334" />
+      <window_info anchor="right" id="Run" order="5" weight="0.17358893" />
     </layout>
     <layout-to-restore>
       <window_info id="Structure" order="0" side_tool="true" weight="0.25" />
@@ -384,52 +369,6 @@
     </layout-to-restore>
   </component>
   <component name="editorHistoryManager">
-    <entry file="file://$PROJECT_DIR$/data/graphes/Hypercube8">
-      <provider selected="true" editor-type-id="text-editor" />
-    </entry>
-    <entry file="file://$PROJECT_DIR$/data/parcours/Hypercube5-AuClairdelaLune">
-      <provider selected="true" editor-type-id="text-editor" />
-    </entry>
-    <entry file="file://$PROJECT_DIR$/data/graphes/Hypercube3">
-      <provider selected="true" editor-type-id="text-editor" />
-    </entry>
-    <entry file="file://$PROJECT_DIR$/data/graphes/Hypercube2">
-      <provider selected="true" editor-type-id="text-editor" />
-    </entry>
-    <entry file="file://$PROJECT_DIR$/data/graphes/Hypercube1">
-      <provider selected="true" editor-type-id="text-editor" />
-    </entry>
-    <entry file="file://$PROJECT_DIR$/data/graphes/DeBruijn-3-3">
-      <provider selected="true" editor-type-id="text-editor" />
-    </entry>
-    <entry file="file://$PROJECT_DIR$/data/graphes/DeBruijn-3-2">
-      <provider selected="true" editor-type-id="text-editor" />
-    </entry>
-    <entry file="file://$PROJECT_DIR$/data/graphes/DeBruijn-3-6">
-      <provider selected="true" editor-type-id="text-editor" />
-    </entry>
-    <entry file="file://$PROJECT_DIR$/data/sequences/sequence.txt" />
-    <entry file="file://$PROJECT_DIR$/data/parcours/DeBruijn-2-3-AuClairdelaLune">
-      <provider selected="true" editor-type-id="text-editor">
-        <state>
-          <caret column="10" lean-forward="true" selection-start-column="10" selection-end-column="10" />
-        </state>
-      </provider>
-    </entry>
-    <entry file="file://$PROJECT_DIR$/data/sequences/DeBruijn-3-5-Megalovania" />
-    <entry file="file://$PROJECT_DIR$/data/parcours/DeBruijn-3-5-Megalovania">
-      <provider selected="true" editor-type-id="text-editor">
-        <state>
-          <caret column="68" selection-start-column="68" selection-end-column="68" />
-        </state>
-      </provider>
-    </entry>
-    <entry file="file://$PROJECT_DIR$/data/parcours/Hypercube4-AuClairdelaLune">
-      <provider selected="true" editor-type-id="text-editor" />
-    </entry>
-    <entry file="file://$PROJECT_DIR$/data/parcours/Test-CristoVai">
-      <provider selected="true" editor-type-id="text-editor" />
-    </entry>
     <entry file="file://$PROJECT_DIR$/data/parcours/Test-Megalovania">
       <provider selected="true" editor-type-id="text-editor" />
     </entry>
@@ -501,12 +440,6 @@
         </state>
       </provider>
     </entry>
-    <entry file="file://$PROJECT_DIR$/data/graphes/DeBruijn-2-4">
-      <provider selected="true" editor-type-id="text-editor" />
-    </entry>
-    <entry file="file://$PROJECT_DIR$/data/graphes/DeBruijn-2-3">
-      <provider selected="true" editor-type-id="text-editor" />
-    </entry>
     <entry file="file://$PROJECT_DIR$/data/graphes/DeBruijn-2-2">
       <provider selected="true" editor-type-id="text-editor" />
     </entry>
@@ -517,9 +450,6 @@
           <caret column="303" selection-start-column="301" selection-end-column="303" />
         </state>
       </provider>
-    </entry>
-    <entry file="file://$PROJECT_DIR$/data/graphes/OnOff50">
-      <provider selected="true" editor-type-id="text-editor" />
     </entry>
     <entry file="file://$PROJECT_DIR$/ppp" />
     <entry file="file://$PROJECT_DIR$/scripts/main2.py" />
@@ -534,9 +464,6 @@
       <provider selected="true" editor-type-id="text-editor" />
     </entry>
     <entry file="file://$PROJECT_DIR$/melodie/Melodie.py" />
-    <entry file="file://$PROJECT_DIR$/data/viz/OnOff100">
-      <provider selected="true" editor-type-id="text-editor" />
-    </entry>
     <entry file="file://$PROJECT_DIR$/scripts/parcours.py">
       <provider selected="true" editor-type-id="text-editor">
         <state relative-caret-position="242">
@@ -550,13 +477,6 @@
     <entry file="file://$PROJECT_DIR$/data/parcours/OnOff400-Invention1-1">
       <provider selected="true" editor-type-id="text-editor" />
     </entry>
-    <entry file="file://$PROJECT_DIR$/scripts/criteres.py">
-      <provider selected="true" editor-type-id="text-editor">
-        <state relative-caret-position="764">
-          <caret line="55" selection-start-line="55" selection-end-line="55" />
-        </state>
-      </provider>
-    </entry>
     <entry file="file://$USER_HOME$/.local/lib/python3.6/site-packages/graphviz/dot.py">
       <provider selected="true" editor-type-id="text-editor">
         <state relative-caret-position="221">
@@ -564,44 +484,105 @@
         </state>
       </provider>
     </entry>
+    <entry file="file://$PROJECT_DIR$/scripts/Digraph.gv" />
     <entry file="file://$PROJECT_DIR$/data/viz/DeBruijn-2-3.png">
       <provider selected="true" editor-type-id="images" />
     </entry>
-    <entry file="file://$PROJECT_DIR$/scripts/Digraph.gv" />
+    <entry file="file://$PROJECT_DIR$/data/viz/OnOff100">
+      <provider selected="true" editor-type-id="text-editor" />
+    </entry>
+    <entry file="file://$PROJECT_DIR$/data/viz/DeBruijn-2-3">
+      <provider selected="true" editor-type-id="text-editor" />
+    </entry>
+    <entry file="file://$PROJECT_DIR$/data/graphes/DeBruijn-2-3">
+      <provider selected="true" editor-type-id="text-editor" />
+    </entry>
+    <entry file="file://$PROJECT_DIR$/data/graphes/DeBruijn-2-4">
+      <provider selected="true" editor-type-id="text-editor" />
+    </entry>
+    <entry file="file://$PROJECT_DIR$/data/graphes/DeBruijn-4-9">
+      <provider selected="true" editor-type-id="text-editor" />
+    </entry>
+    <entry file="file://$PROJECT_DIR$/data/graphes/DeBruijn-2-8">
+      <provider selected="true" editor-type-id="text-editor" />
+    </entry>
+    <entry file="file://$PROJECT_DIR$/data/graphes/DeBruijn-2-5">
+      <provider selected="true" editor-type-id="text-editor" />
+    </entry>
+    <entry file="file://$PROJECT_DIR$/data/graphes/DeBruijn-2-7">
+      <provider selected="true" editor-type-id="text-editor" />
+    </entry>
+    <entry file="file://$PROJECT_DIR$/data/graphes/OnOff250">
+      <provider selected="true" editor-type-id="text-editor" />
+    </entry>
+    <entry file="file://$PROJECT_DIR$/data/graphes/OnOff50">
+      <provider selected="true" editor-type-id="text-editor" />
+    </entry>
     <entry file="file://$PROJECT_DIR$/data/viz/OnOff100.png">
       <provider selected="true" editor-type-id="images" />
     </entry>
-    <entry file="file://$PROJECT_DIR$/scripts/resolution.py">
-      <provider selected="true" editor-type-id="text-editor">
-        <state relative-caret-position="2398">
-          <caret line="109" selection-start-line="109" selection-end-line="109" />
-        </state>
-      </provider>
+    <entry file="file://$PROJECT_DIR$/data/graphes/Hypercube4">
+      <provider selected="true" editor-type-id="text-editor" />
     </entry>
-    <entry file="file://$PROJECT_DIR$/scripts/digraph.py">
-      <provider selected="true" editor-type-id="text-editor">
-        <state relative-caret-position="632">
-          <caret line="413" selection-start-line="413" selection-end-line="413" />
-          <folding>
-            <element signature="e#0#33#0" expanded="true" />
-          </folding>
-        </state>
-      </provider>
+    <entry file="file://$PROJECT_DIR$/data/graphes/Hypercube3">
+      <provider selected="true" editor-type-id="text-editor" />
     </entry>
     <entry file="file://$PROJECT_DIR$/scripts/ioMelodie.py">
       <provider selected="true" editor-type-id="text-editor">
-        <state relative-caret-position="458">
-          <caret line="38" lean-forward="true" selection-start-line="38" selection-end-line="38" />
+        <state relative-caret-position="814">
+          <caret line="37" selection-start-line="37" selection-end-line="37" />
           <folding>
             <element signature="e#0#21#0" expanded="true" />
           </folding>
         </state>
       </provider>
     </entry>
+    <entry file="file://$PROJECT_DIR$/data/graphes/DeBruijn-3-3">
+      <provider selected="true" editor-type-id="text-editor" />
+    </entry>
+    <entry file="file://$PROJECT_DIR$/data/graphes/DeBruijn-3-5">
+      <provider selected="true" editor-type-id="text-editor" />
+    </entry>
+    <entry file="file://$PROJECT_DIR$/data/graphes/DeBruijn-3-4">
+      <provider selected="true" editor-type-id="text-editor" />
+    </entry>
+    <entry file="file://$PROJECT_DIR$/data/sequences/Invention13">
+      <provider selected="true" editor-type-id="text-editor" />
+    </entry>
+    <entry file="file://$PROJECT_DIR$/scripts/digraph.py">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="720">
+          <caret line="420" lean-forward="true" selection-start-line="420" selection-end-line="420" />
+          <folding>
+            <element signature="e#0#33#0" expanded="true" />
+          </folding>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/scripts/criteres.py">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="198">
+          <caret line="9" column="49" selection-start-line="9" selection-start-column="49" selection-end-line="9" selection-end-column="49" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/scripts/resolution.py">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="-3922">
+          <caret line="47" column="14" selection-start-line="47" selection-start-column="14" selection-end-line="47" selection-end-column="14" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/data/graphes/Hypercube5">
+      <provider selected="true" editor-type-id="text-editor" />
+    </entry>
+    <entry file="file://$PROJECT_DIR$/data/graphes/DeBruijn-2-6">
+      <provider selected="true" editor-type-id="text-editor" />
+    </entry>
     <entry file="file://$PROJECT_DIR$/scripts/main.py">
       <provider selected="true" editor-type-id="text-editor">
-        <state relative-caret-position="194">
-          <caret line="30" column="57" selection-start-line="30" selection-start-column="57" selection-end-line="30" selection-end-column="57" />
+        <state relative-caret-position="258">
+          <caret line="25" column="77" selection-start-line="25" selection-start-column="77" selection-end-line="25" selection-end-column="77" />
           <folding>
             <element signature="e#0#13#0" expanded="true" />
           </folding>

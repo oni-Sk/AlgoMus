@@ -41,7 +41,7 @@ MuseScore {
       
       function rapport(seq) {
 
-            var nomFichierSequence = "Invention1"
+            var nomFichierSequence = "Invention13"
             sequenceFile.setSource(sequenceFile.source + nomFichierSequence)
 
             sequenceFile.write(seq);

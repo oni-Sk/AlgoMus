@@ -18,8 +18,8 @@ MuseScore {
       
     onRun: {
     
-        var nomFichierGraphe = "OnOff100"
-        var nomFichierSequence = "Invention1-2"
+        var nomFichierGraphe = "DeBruijn-2-8"
+        var nomFichierSequence = "Invention13-2"
         sequenceFile.setSource(sequenceFile.source + nomFichierGraphe + "-" + nomFichierSequence)
         //sequenceFile.setSource("/home/sonny/Documents/Stage-AlgoMus/app/data/sequences/Invention1")
         
