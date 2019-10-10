@@ -226,7 +226,7 @@ def descente2_proj(graphe, etiquetage, c1, c2, seuil, ecartProportions, transiti
 
     return c1, c2
 
-def descente2(nbEtapes, graphe, etiquetage, c1, c2, ecartProportions, transitions):
+def descente2(nbEtapes, graphe, proportions, transitions):
     """
     Solution initiale : fournie par descente1 (approx pareto optimale et bonne pour Proportion
     Critère Proportion : dégradation limitée par un seuil
@@ -239,7 +239,12 @@ def descente2(nbEtapes, graphe, etiquetage, c1, c2, ecartProportions, transition
 
     :return:
     """
+    # Première solution de la frontière (bonne pour proportion mauvaise pour transition)
+    etiquetage, ecart_proportions = heuristiqueProportion(graphe, proportions)
+    c1, c2 = criteres.metriques(graphe, etiquetage, proportions, transitions)
+    c2 = descente1(graphe, etiquetage, transitions, c2)
 
+    # Suite de la frontière
     # On dégrade c1 => on saute les intervalles plus petits que c1
     init = 1
     seuil = 1 / nbEtapes
@@ -250,10 +255,17 @@ def descente2(nbEtapes, graphe, etiquetage, c1, c2, ecartProportions, transition
     # une itération = approximation d'une solution de la frontière
     frontiere = [(c1, c2)]
 
-    for i in range(init, nbEtapes + 1):
+    etiquetages = list()
+    etiquetages.append(etiquetage.copy())
 
-        #c1, c2 = descente2_swap(graphe, etiquetage, c1, c2, i * seuil, ecartProportions, transitions)
-        c1, c2 = descente2_proj(graphe, etiquetage, c1, c2, i * seuil, ecartProportions, transitions)
-        print(str(c1)[0:5] + "\t" + str(c2 / graphe.nbArcs)[0:5])
-        frontiere.append((c1, c2))
-    return frontiere
+    for i in range(init, nbEtapes + 1):
+        c1_0, c2_0 = c1, c2
+
+        #c1, c2 = descente2_swap(graphe, etiquetage, c1, c2, i * seuil, ecart_proportions, transitions)
+        c1, c2 = descente2_proj(graphe, etiquetage, c1, c2, i * seuil, ecart_proportions, transitions)
+
+        if c1 != c1_0 or c2 != c2_0:
+            frontiere.append((c1, c2))
+            etiquetages.append(etiquetage.copy())
+
+    return frontiere, etiquetages

@@ -1,4 +1,5 @@
 from random import random, choice
+import shutil
 import graphviz
 
 class Sommet:
@@ -238,6 +239,22 @@ class Digraph:
         self.nbSommets = nbSommets
         self.nbArcs = nbArcs
 
+    def reset(self):
+        """
+
+        :return:
+        """
+        for sommet in list(self.suiv):
+            del self.suiv[sommet]
+        del self.suiv
+
+        for sommet in list(self.prec):
+            del self.prec[sommet]
+        del self.prec
+
+        del self.nbArcs
+        del self.nbSommets
+
     def listeSommets(self):
         """
         Retourne la liste des sommets du graphe
@@ -271,6 +288,7 @@ class Digraph:
         :param fichier: Nom du fichier
         :return: void
         """
+        self.reset()
         self.__init__()
 
         digraphFile = open(nomFichier, "rt")
@@ -410,13 +428,3 @@ class Digraph:
                     self.suiv[arc[0]].append(arc[1])
                     self.prec[arc[1]].append(arc[0])
                     self.nbArcs += 1
-
-
-if __name__ == '__main__':
-
-    g = Digraph.makeRandomOnOff(75, 2, 10, 0.95, 0.05)
-    g.forteConnexite()
-    print(g.nbArcs, g.distributionDegreSortant())
-    g.render("OnOff75")
-
-    g.exporter_suiv("/home/sonny/Documents/Stage-AlgoMus/app/data/graphes/OnOff75")

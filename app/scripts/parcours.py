@@ -1,6 +1,6 @@
 import random
 
-def marcheAleatoire(graphe, etiquetage, nbPas):
+def marcheAleatoire(graphe, nbPas):
     """
     Sommet de départ de la marche choisi équiprobablement parmi l'ensemble des sommets du graphe.
 
@@ -11,12 +11,12 @@ def marcheAleatoire(graphe, etiquetage, nbPas):
     :return:
     """
     racine = random.choice(list(graphe.suiv.keys()))
-    parcours = [etiquetage[racine]]
+    parcours = [racine]
 
     tmp = racine
     for i in range(nbPas):
         new = random.choice(list(graphe.suiv[tmp]))
-        parcours.append(etiquetage[new])
+        parcours.append(new)
         tmp = new
 
     return parcours

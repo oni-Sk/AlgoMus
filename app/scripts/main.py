@@ -1,5 +1,5 @@
 import random
-
+from pprint import pprint
 import parcours
 import resolution
 import criteres
@@ -16,6 +16,7 @@ graphe = digraph.Digraph()
 graphe.importer(nomFichierGraphe)
 proportions, transitions = criteres.generer(nomFichierSequence)
 
+pprint(transitions)
 # Résolution heuristique du problème d'étiquetage mono-critère (Proportion)
 # etiquetage : pour chaque sommet, l'objet qui l'étiquette
 # ecartProportions : pour chaque objet, (proportion visée - proportion degré sortant dans l'étiquetage)

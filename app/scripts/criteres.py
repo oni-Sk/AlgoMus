@@ -20,7 +20,7 @@ def generer(nomMelodie):
             transitions[sequence[i]] = set()
         else:
             proportions[sequence[i]] += 1
-            transitions[sequence[i]].add(sequence[i + 1])
+        transitions[sequence[i]].add(sequence[i + 1])
 
     # Traitement du dernier objet
     if sequence[len(sequence) - 1] not in proportions:
