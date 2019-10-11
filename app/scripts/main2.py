@@ -2,6 +2,7 @@ import os, shutil
 import music21
 
 import matplotlib.pyplot as plt
+import json
 
 from pprint import pprint
 
@@ -83,7 +84,11 @@ if __name__ == '__main__':
 
                     nom_solution = "Proportion : " + str(frontiere[i_solution][0])[0:5] + ", Transition : " + str(frontiere[i_solution][1] / graphe.nbArcs)[0:5]
                     solution_path = os.path.join(voix_path, "solution" + str(i_solution) + ".musicxml")
+                    etiquetage_path = os.path.join(voix_path, "etiquetage" + str(i_solution))
+                    etiquetage_file = open(etiquetage_path, "w")
                     ioMelodie.generationMelodie(metadonnees, nom_solution, solution_path, sequence_sommets, etiquetages[i_solution])
+                    json.dump(etiquetages[i_solution], etiquetage_file)
+                    etiquetage_file.close()
 
                 # Avancement de l'algorithme
                 nb_traites += 1
