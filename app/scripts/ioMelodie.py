@@ -1,8 +1,5 @@
 from music21 import *
 from fractions import Fraction
-from pprint import pprint
-
-import os
 
 def note_to_text(n):
     """
@@ -48,6 +45,32 @@ def text_to_note(note_str):
 
     return n
 
+def sequence(partition, portee):
+    """
+
+    :param nom_fichier:
+    :return:
+    """
+    res = list()
+
+    listeNotes = partition.parts[portee].recurse().notes
+
+    for i_note in listeNotes:
+
+        if i_note.tie:
+
+            if i_note.tie.type == "start":
+                tie_note = i_note
+            elif i_note.tie.type == "continue":
+                tie_note.quarterLength += i_note.quarterLength
+            else:
+                tie_note.quarterLength += i_note.quarterLength
+                res.append(note_to_text(tie_note))
+
+        else:
+            res.append(note_to_text(i_note))
+
+    return res
 
 def proportions_transitions(partition, portee):
     """
@@ -58,32 +81,28 @@ def proportions_transitions(partition, portee):
     proportions = {}
     transitions = {}
 
-    # Accès aux notes de la portée
-    listeNotes = partition.parts[portee].recurse().notes
-    for i in range(len(listeNotes) - 1):
+    seq = sequence(partition, portee)
+    for i in range(len(seq) - 1):
 
-        note_str_i = note_to_text(listeNotes[i])
-        note_str_suiv = note_to_text(listeNotes[i + 1])
         # Nouvel objet rencontré
-        if note_str_i not in proportions:
-            proportions[note_str_i] = 1
-            transitions[note_str_i] = set()
+        if seq[i] not in proportions:
+            proportions[seq[i]] = 1
+            transitions[seq[i]] = set()
         else:
-            proportions[note_str_i] += 1
+            proportions[seq[i]] += 1
 
-        transitions[note_str_i].add(note_str_suiv)
+        transitions[seq[i]].add(seq[i + 1])
 
     # Traitement du dernier objet
-    note_str_fin = note_to_text(listeNotes[len(listeNotes) - 1])
-    if note_str_fin not in proportions:
-        proportions[note_str_fin] = 1
-        transitions[note_str_fin] = set()
+    if seq[-1] not in proportions:
+        proportions[seq[-1]] = 1
+        transitions[seq[-1]] = set()
     else:
-        proportions[note_str_fin] += 1
+        proportions[seq[-1]] += 1
 
     # Proportions entre 0 et 1
     for objet in proportions.keys():
-        proportions[objet] = proportions[objet] / len(listeNotes)
+        proportions[objet] = proportions[objet] / len(seq)
 
     return proportions, transitions
 
@@ -129,15 +148,3 @@ def generationMelodie(metadonnees, nom_musique, chemin_fichier, sequence_sommets
         melodie.append(n)
 
     melodie.write("musicxml", chemin_fichier)
-
-if __name__ == '__main__':
-
-    invention = converter.parse("/home/sonny/Bureau/Depot/output2-Fire/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix1/solution27.musicxml")
-
-    count = 0
-    trouves = []
-    for n in invention.parts[0].flat.notes:
-        if note_to_text(n) not in trouves:
-            count += 1
-            trouves.append(note_to_text(n))
-    print(count)

@@ -1,4 +1,4 @@
-import criteres
+import random
 
 def max_value(dict):
     """
@@ -6,15 +6,17 @@ def max_value(dict):
     array : tableau de couple (nom, valeur)
     """
 
-    max = ""
+    max = list()
     value = -1
 
     for cle in dict:
         if dict[cle] > value:
             value = dict[cle]
-            max = cle
+            max = [cle]
+        elif dict[cle] == value:
+            max.append(cle)
 
-    return max
+    return random.choice(max)
 
 def heuristiqueProportion(graphe, proportions):
     """
@@ -226,6 +228,30 @@ def descente2_proj(graphe, etiquetage, c1, c2, seuil, ecartProportions, transiti
 
     return c1, c2
 
+def metriques(graphe, etiquetage, proportions, transitions):
+    """
+
+    :return:
+    """
+    ecartProportions = proportions.copy()
+
+    c1 = 0
+    for sommet in graphe.listeSommets():
+        ecartProportions[etiquetage[sommet]] -= (len(graphe.suiv[sommet]) / graphe.nbArcs)
+
+    for objet in ecartProportions:
+        c1 += abs(ecartProportions[objet])
+
+    # Métrique du respect des successeurs dans la séquence
+    c2 = 0
+
+    for sommet in graphe.listeSommets():
+        for successeur in graphe.suiv[sommet]:
+            if etiquetage[successeur] not in transitions[etiquetage[sommet]]:
+                c2 += 1
+
+    return c1, c2
+
 def descente2(nbEtapes, graphe, proportions, transitions):
     """
     Solution initiale : fournie par descente1 (approx pareto optimale et bonne pour Proportion
@@ -241,7 +267,7 @@ def descente2(nbEtapes, graphe, proportions, transitions):
     """
     # Première solution de la frontière (bonne pour proportion mauvaise pour transition)
     etiquetage, ecart_proportions = heuristiqueProportion(graphe, proportions)
-    c1, c2 = criteres.metriques(graphe, etiquetage, proportions, transitions)
+    c1, c2 = metriques(graphe, etiquetage, proportions, transitions)
     c2 = descente1(graphe, etiquetage, transitions, c2)
 
     # Suite de la frontière

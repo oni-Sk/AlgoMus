@@ -2,8 +2,132 @@
 <project version="4">
   <component name="ChangeListManager">
     <list default="true" id="4e02c5fa-58ee-45a2-bd62-4486be2b8851" name="Default Changelist" comment="">
+      <change afterPath="$PROJECT_DIR$/scripts/frag.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/input/inventions/J.S._Bach_Invention_No_3_in_D_Major.mxl" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix1/etiquetage0" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix1/etiquetage1" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix1/etiquetage10" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix1/etiquetage11" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix1/etiquetage12" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix1/etiquetage13" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix1/etiquetage14" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix1/etiquetage15" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix1/etiquetage16" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix1/etiquetage17" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix1/etiquetage18" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix1/etiquetage19" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix1/etiquetage2" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix1/etiquetage20" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix1/etiquetage21" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix1/etiquetage22" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix1/etiquetage23" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix1/etiquetage24" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix1/etiquetage25" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix1/etiquetage26" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix1/etiquetage27" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix1/etiquetage28" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix1/etiquetage29" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix1/etiquetage3" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix1/etiquetage30" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix1/etiquetage4" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix1/etiquetage5" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix1/etiquetage6" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix1/etiquetage7" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix1/etiquetage8" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix1/etiquetage9" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix1/frontiere.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix1/solution0.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix1/solution1.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix1/solution10.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix1/solution11.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix1/solution12.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix1/solution13.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix1/solution14.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix1/solution15.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix1/solution16.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix1/solution17.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix1/solution18.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix1/solution19.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix1/solution2.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix1/solution20.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix1/solution21.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix1/solution22.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix1/solution23.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix1/solution24.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix1/solution25.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix1/solution26.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix1/solution27.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix1/solution28.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix1/solution29.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix1/solution3.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix1/solution30.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix1/solution4.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix1/solution5.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix1/solution6.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix1/solution7.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix1/solution8.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix1/solution9.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix2/etiquetage0" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix2/etiquetage1" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix2/etiquetage10" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix2/etiquetage11" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix2/etiquetage12" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix2/etiquetage13" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix2/etiquetage14" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix2/etiquetage15" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix2/etiquetage16" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix2/etiquetage17" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix2/etiquetage18" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix2/etiquetage19" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix2/etiquetage2" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix2/etiquetage20" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix2/etiquetage21" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix2/etiquetage22" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix2/etiquetage23" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix2/etiquetage24" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix2/etiquetage25" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix2/etiquetage3" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix2/etiquetage4" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix2/etiquetage5" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix2/etiquetage6" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix2/etiquetage7" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix2/etiquetage8" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix2/etiquetage9" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix2/frontiere.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix2/solution0.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix2/solution1.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix2/solution10.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix2/solution11.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix2/solution12.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix2/solution13.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix2/solution14.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix2/solution15.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix2/solution16.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix2/solution17.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix2/solution18.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix2/solution19.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix2/solution2.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix2/solution20.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix2/solution21.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix2/solution22.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix2/solution23.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix2/solution24.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix2/solution25.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix2/solution3.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix2/solution4.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix2/solution5.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix2/solution6.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix2/solution7.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix2/solution8.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix2/solution9.musicxml" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/marcheAleatoire" beforeDir="false" afterPath="$PROJECT_DIR$/data/output/Hypercube5/marcheAleatoire" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/scripts/main2.py" beforeDir="false" afterPath="$PROJECT_DIR$/scripts/main2.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/aze" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/criteres.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/ioMelodie.py" beforeDir="false" afterPath="$PROJECT_DIR$/scripts/ioMelodie.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/main2.py" beforeDir="false" afterPath="$PROJECT_DIR$/scripts/main.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/parcours.py" beforeDir="false" afterPath="$PROJECT_DIR$/scripts/parcours.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/resolution.py" beforeDir="false" afterPath="$PROJECT_DIR$/scripts/resolution.py" afterDir="false" />
     </list>
     <option name="EXCLUDED_CONVERTED_TO_IGNORED" value="true" />
     <option name="SHOW_DIALOG" value="false" />
@@ -14,10 +138,10 @@
   <component name="FileEditorManager">
     <leaf SIDE_TABS_SIZE_LIMIT_KEY="300">
       <file pinned="false" current-in-tab="true">
-        <entry file="file://$PROJECT_DIR$/scripts/main2.py">
+        <entry file="file://$PROJECT_DIR$/scripts/main.py">
           <provider selected="true" editor-type-id="text-editor">
-            <state relative-caret-position="684">
-              <caret line="90" column="43" selection-start-line="90" selection-start-column="43" selection-end-line="90" selection-end-column="43" />
+            <state relative-caret-position="198">
+              <caret line="9" column="15" selection-start-line="9" selection-start-column="15" selection-end-line="9" selection-end-column="15" />
               <folding>
                 <element signature="e#0#17#0" expanded="true" />
               </folding>
@@ -26,15 +150,34 @@
         </entry>
       </file>
       <file pinned="false" current-in-tab="false">
-        <entry file="file://$PROJECT_DIR$/scripts/parcours.py">
-          <provider selected="true" editor-type-id="text-editor" />
+        <entry file="file://$PROJECT_DIR$/scripts/frag.py">
+          <provider selected="true" editor-type-id="text-editor">
+            <state relative-caret-position="1540">
+              <caret line="70" column="63" lean-forward="true" selection-start-line="70" selection-start-column="63" selection-end-line="70" selection-end-column="63" />
+              <folding>
+                <element signature="e#0#14#0" expanded="true" />
+              </folding>
+            </state>
+          </provider>
+        </entry>
+      </file>
+      <file pinned="false" current-in-tab="false">
+        <entry file="file://$PROJECT_DIR$/scripts/digraph.py">
+          <provider selected="true" editor-type-id="text-editor">
+            <state relative-caret-position="9416">
+              <caret line="430" selection-start-line="430" selection-end-line="430" />
+              <folding>
+                <element signature="e#0#33#0" expanded="true" />
+              </folding>
+            </state>
+          </provider>
         </entry>
       </file>
       <file pinned="false" current-in-tab="false">
         <entry file="file://$PROJECT_DIR$/scripts/ioMelodie.py">
           <provider selected="true" editor-type-id="text-editor">
-            <state relative-caret-position="720">
-              <caret line="142" column="16" selection-start-line="142" selection-start-column="16" selection-end-line="142" selection-end-column="16" />
+            <state relative-caret-position="2860">
+              <caret line="131" selection-start-line="131" selection-end-line="131" />
               <folding>
                 <element signature="e#0#21#0" expanded="true" />
               </folding>
@@ -56,6 +199,7 @@
       <find>random</find>
       <find>print</find>
       <find>couleur</find>
+      <find>metriques</find>
     </findStrings>
   </component>
   <component name="Git.Settings">
@@ -76,14 +220,16 @@
         <option value="$PROJECT_DIR$/scripts/heuristique.py" />
         <option value="$PROJECT_DIR$/scripts/Digraph.py" />
         <option value="$PROJECT_DIR$/scripts/Util.py" />
-        <option value="$PROJECT_DIR$/scripts/main.py" />
-        <option value="$PROJECT_DIR$/scripts/criteres.py" />
-        <option value="$PROJECT_DIR$/scripts/parcours.py" />
-        <option value="$PROJECT_DIR$/scripts/resolution.py" />
         <option value="$PROJECT_DIR$/scripts/digraph.py" />
-        <option value="$PROJECT_DIR$/scripts/aze" />
-        <option value="$PROJECT_DIR$/scripts/ioMelodie.py" />
         <option value="$PROJECT_DIR$/scripts/main2.py" />
+        <option value="$PROJECT_DIR$/scripts/aze" />
+        <option value="$PROJECT_DIR$/scripts/parcours.py" />
+        <option value="$PROJECT_DIR$/scripts/fragmentation.py" />
+        <option value="$PROJECT_DIR$/scripts/criteres.py" />
+        <option value="$PROJECT_DIR$/scripts/resolution.py" />
+        <option value="$PROJECT_DIR$/scripts/ioMelodie.py" />
+        <option value="$PROJECT_DIR$/scripts/main.py" />
+        <option value="$PROJECT_DIR$/scripts/frag.py" />
       </list>
     </option>
   </component>
@@ -121,6 +267,30 @@
             <path>
               <item name="app" type="3d21c010:ScopeViewTreeModel$ProjectNode" />
               <item name="~/Documents/Stage-AlgoMus/app" type="442cc68d:ScopeViewTreeModel$RootNode" />
+            </path>
+            <path>
+              <item name="app" type="3d21c010:ScopeViewTreeModel$ProjectNode" />
+              <item name="~/Documents/Stage-AlgoMus/app" type="442cc68d:ScopeViewTreeModel$RootNode" />
+              <item name="data" type="9f88c78c:ScopeViewTreeModel$FileNode" />
+            </path>
+            <path>
+              <item name="app" type="3d21c010:ScopeViewTreeModel$ProjectNode" />
+              <item name="~/Documents/Stage-AlgoMus/app" type="442cc68d:ScopeViewTreeModel$RootNode" />
+              <item name="data" type="9f88c78c:ScopeViewTreeModel$FileNode" />
+              <item name="input" type="9f88c78c:ScopeViewTreeModel$FileNode" />
+            </path>
+            <path>
+              <item name="app" type="3d21c010:ScopeViewTreeModel$ProjectNode" />
+              <item name="~/Documents/Stage-AlgoMus/app" type="442cc68d:ScopeViewTreeModel$RootNode" />
+              <item name="data" type="9f88c78c:ScopeViewTreeModel$FileNode" />
+              <item name="input" type="9f88c78c:ScopeViewTreeModel$FileNode" />
+              <item name="graphes" type="9f88c78c:ScopeViewTreeModel$FileNode" />
+            </path>
+            <path>
+              <item name="app" type="3d21c010:ScopeViewTreeModel$ProjectNode" />
+              <item name="~/Documents/Stage-AlgoMus/app" type="442cc68d:ScopeViewTreeModel$RootNode" />
+              <item name="data" type="9f88c78c:ScopeViewTreeModel$FileNode" />
+              <item name="output" type="9f88c78c:ScopeViewTreeModel$FileNode" />
             </path>
             <path>
               <item name="app" type="3d21c010:ScopeViewTreeModel$ProjectNode" />
@@ -164,7 +334,7 @@
       </list>
     </option>
   </component>
-  <component name="RunManager" selected="Python.main2">
+  <component name="RunManager" selected="Python.frag">
     <configuration name="Digraph" type="PythonConfigurationType" factoryName="Python" temporary="true">
       <module name="app" />
       <option name="INTERPRETER_OPTIONS" value="" />
@@ -178,6 +348,27 @@
       <option name="ADD_CONTENT_ROOTS" value="true" />
       <option name="ADD_SOURCE_ROOTS" value="true" />
       <option name="SCRIPT_NAME" value="$PROJECT_DIR$/scripts/digraph.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="frag" type="PythonConfigurationType" factoryName="Python" temporary="true">
+      <module name="app" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/scripts" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/scripts/frag.py" />
       <option name="PARAMETERS" value="" />
       <option name="SHOW_COMMAND_LINE" value="false" />
       <option name="EMULATE_TERMINAL" value="false" />
@@ -207,7 +398,7 @@
       <option name="INPUT_FILE" value="" />
       <method v="2" />
     </configuration>
-    <configuration name="main" type="PythonConfigurationType" factoryName="Python" temporary="true">
+    <configuration name="main2" type="PythonConfigurationType" factoryName="Python" temporary="true">
       <module name="app" />
       <option name="INTERPRETER_OPTIONS" value="" />
       <option name="PARENT_ENVS" value="true" />
@@ -228,7 +419,7 @@
       <option name="INPUT_FILE" value="" />
       <method v="2" />
     </configuration>
-    <configuration name="main2" type="PythonConfigurationType" factoryName="Python" temporary="true">
+    <configuration name="parcours" type="PythonConfigurationType" factoryName="Python" temporary="true">
       <module name="app" />
       <option name="INTERPRETER_OPTIONS" value="" />
       <option name="PARENT_ENVS" value="true" />
@@ -240,28 +431,7 @@
       <option name="IS_MODULE_SDK" value="true" />
       <option name="ADD_CONTENT_ROOTS" value="true" />
       <option name="ADD_SOURCE_ROOTS" value="true" />
-      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/scripts/main2.py" />
-      <option name="PARAMETERS" value="" />
-      <option name="SHOW_COMMAND_LINE" value="false" />
-      <option name="EMULATE_TERMINAL" value="false" />
-      <option name="MODULE_MODE" value="false" />
-      <option name="REDIRECT_INPUT" value="false" />
-      <option name="INPUT_FILE" value="" />
-      <method v="2" />
-    </configuration>
-    <configuration name="resolution" type="PythonConfigurationType" factoryName="Python" temporary="true">
-      <module name="app" />
-      <option name="INTERPRETER_OPTIONS" value="" />
-      <option name="PARENT_ENVS" value="true" />
-      <envs>
-        <env name="PYTHONUNBUFFERED" value="1" />
-      </envs>
-      <option name="SDK_HOME" value="" />
-      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/scripts" />
-      <option name="IS_MODULE_SDK" value="true" />
-      <option name="ADD_CONTENT_ROOTS" value="true" />
-      <option name="ADD_SOURCE_ROOTS" value="true" />
-      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/scripts/resolution.py" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/scripts/parcours.py" />
       <option name="PARAMETERS" value="" />
       <option name="SHOW_COMMAND_LINE" value="false" />
       <option name="EMULATE_TERMINAL" value="false" />
@@ -272,11 +442,11 @@
     </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="Python.frag" />
         <item itemvalue="Python.main2" />
+        <item itemvalue="Python.parcours" />
         <item itemvalue="Python.ioMelodie" />
         <item itemvalue="Python.Digraph" />
-        <item itemvalue="Python.resolution" />
-        <item itemvalue="Python.main" />
       </list>
     </recent_temporary>
   </component>
@@ -298,7 +468,7 @@
     <layout>
       <window_info id="Structure" order="0" side_tool="true" weight="0.25" />
       <window_info id="Favorites" order="1" side_tool="true" />
-      <window_info active="true" content_ui="combo" id="Project" order="2" visible="true" weight="0.17092651" />
+      <window_info content_ui="combo" id="Project" order="2" visible="true" weight="0.11395101" />
       <window_info anchor="bottom" id="Message" order="0" />
       <window_info anchor="bottom" id="Find" order="1" weight="0.32899022" />
       <window_info anchor="bottom" id="Debug" order="2" weight="0.2519001" />
@@ -314,7 +484,7 @@
       <window_info anchor="right" content_ui="combo" id="Hierarchy" order="2" weight="0.25" />
       <window_info anchor="right" id="R Graphics" order="3" />
       <window_info anchor="right" id="R Packages" order="4" />
-      <window_info anchor="right" id="Run" order="5" weight="0.31309903" />
+      <window_info anchor="right" id="Run" order="5" weight="0.35782748" />
     </layout>
     <layout-to-restore>
       <window_info id="Structure" order="0" side_tool="true" weight="0.25" />
@@ -338,29 +508,7 @@
       <window_info anchor="right" id="Run" order="5" visible="true" weight="0.33333334" />
     </layout-to-restore>
   </component>
-  <component name="XDebuggerManager">
-    <breakpoint-manager>
-      <breakpoints>
-        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
-          <url>file://$PROJECT_DIR$/scripts/main2.py</url>
-          <option name="timeStamp" value="1" />
-        </line-breakpoint>
-      </breakpoints>
-    </breakpoint-manager>
-  </component>
   <component name="editorHistoryManager">
-    <entry file="file://$PROJECT_DIR$/data/input/inventions/Invention13.mxl" />
-    <entry file="file://$PROJECT_DIR$/data/output/OnOff75/Invention13/voix1/solution0.mxl" />
-    <entry file="file://$PROJECT_DIR$/data/output/OnOff75/Invention13/voix1/frontiere.png" />
-    <entry file="file://$PROJECT_DIR$/data/output/OnOff75/Invention13/voix2/frontiere.png" />
-    <entry file="file://$PROJECT_DIR$/data/chemins/AuClairdelaLune-c1c2" />
-    <entry file="file://$PROJECT_DIR$/scripts/criteres.py">
-      <provider selected="true" editor-type-id="text-editor">
-        <state relative-caret-position="484">
-          <caret line="22" column="8" selection-start-line="22" selection-start-column="8" selection-end-line="22" selection-end-column="8" />
-        </state>
-      </provider>
-    </entry>
     <entry file="file://$PROJECT_DIR$/data/graphes/Hypercube5" />
     <entry file="file://$PROJECT_DIR$/data/graphes/Hypercube6" />
     <entry file="file://$PROJECT_DIR$/data/graphes/DeBruijn-2-7" />
@@ -396,13 +544,6 @@
     <entry file="file://$PROJECT_DIR$/data/output/DeBruijn-2-6/DeBruijn-2-6.png" />
     <entry file="file://$PROJECT_DIR$/data/output/Hypercube6/Hypercube6.png" />
     <entry file="file://$PROJECT_DIR$/data/output/DeBruijn-2-6/J.S._Bach_Invention__No._1_in_C_Major/voix1/frontiere.png" />
-    <entry file="file://$PROJECT_DIR$/scripts/resolution.py">
-      <provider selected="true" editor-type-id="text-editor">
-        <state relative-caret-position="5434">
-          <caret line="247" column="66" selection-start-line="247" selection-start-column="66" selection-end-line="247" selection-end-column="66" />
-        </state>
-      </provider>
-    </entry>
     <entry file="file://$PROJECT_DIR$/data/output/DeBruijn-2-8/DeBruijn-2-8.png" />
     <entry file="file://$PROJECT_DIR$/data/output/Hypercube5/Hypercube5.png">
       <provider selected="true" editor-type-id="images" />
@@ -416,9 +557,34 @@
         </state>
       </provider>
     </entry>
+    <entry file="file://$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix1/etiquetage30" />
+    <entry file="file://$PROJECT_DIR$/data/output/test_motifs.musicxml" />
+    <entry file="file://$PROJECT_DIR$/scripts/aze" />
+    <entry file="file://$PROJECT_DIR$/scripts/criteres.py" />
+    <entry file="file://$PROJECT_DIR$/scripts/parcours.py">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="3872">
+          <caret line="176" selection-start-line="176" selection-end-line="176" selection-end-column="26" />
+          <folding>
+            <element signature="e#0#13#0" expanded="true" />
+          </folding>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/scripts/resolution.py">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="3426">
+          <caret line="281" column="26" lean-forward="true" selection-start-line="281" selection-start-column="26" selection-end-line="281" selection-end-column="26" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/data/output/Hypercube5/Hypercube5">
+      <provider selected="true" editor-type-id="text-editor" />
+    </entry>
+    <entry file="file://$PROJECT_DIR$/data/output/test-frag" />
     <entry file="file://$PROJECT_DIR$/scripts/digraph.py">
       <provider selected="true" editor-type-id="text-editor">
-        <state relative-caret-position="728">
+        <state relative-caret-position="9416">
           <caret line="430" selection-start-line="430" selection-end-line="430" />
           <folding>
             <element signature="e#0#33#0" expanded="true" />
@@ -426,33 +592,30 @@
         </state>
       </provider>
     </entry>
-    <entry file="file://$PROJECT_DIR$/scripts/aze">
-      <provider selected="true" editor-type-id="text-editor">
-        <state relative-caret-position="852">
-          <caret line="159" column="5" selection-start-line="159" selection-start-column="5" selection-end-line="159" selection-end-column="5" />
-        </state>
-      </provider>
-    </entry>
     <entry file="file://$PROJECT_DIR$/scripts/ioMelodie.py">
       <provider selected="true" editor-type-id="text-editor">
-        <state relative-caret-position="720">
-          <caret line="142" column="16" selection-start-line="142" selection-start-column="16" selection-end-line="142" selection-end-column="16" />
+        <state relative-caret-position="2860">
+          <caret line="131" selection-start-line="131" selection-end-line="131" />
           <folding>
             <element signature="e#0#21#0" expanded="true" />
           </folding>
         </state>
       </provider>
     </entry>
-    <entry file="file://$PROJECT_DIR$/scripts/parcours.py">
-      <provider selected="true" editor-type-id="text-editor" />
-    </entry>
-    <entry file="file://$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix1/etiquetage30">
-      <provider selected="true" editor-type-id="text-editor" />
-    </entry>
-    <entry file="file://$PROJECT_DIR$/scripts/main2.py">
+    <entry file="file://$PROJECT_DIR$/scripts/frag.py">
       <provider selected="true" editor-type-id="text-editor">
-        <state relative-caret-position="684">
-          <caret line="90" column="43" selection-start-line="90" selection-start-column="43" selection-end-line="90" selection-end-column="43" />
+        <state relative-caret-position="1540">
+          <caret line="70" column="63" lean-forward="true" selection-start-line="70" selection-start-column="63" selection-end-line="70" selection-end-column="63" />
+          <folding>
+            <element signature="e#0#14#0" expanded="true" />
+          </folding>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/scripts/main.py">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="198">
+          <caret line="9" column="15" selection-start-line="9" selection-start-column="15" selection-end-line="9" selection-end-column="15" />
           <folding>
             <element signature="e#0#17#0" expanded="true" />
           </folding>
