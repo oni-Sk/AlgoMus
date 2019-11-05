@@ -43,6 +43,7 @@ def fragmentation(chemin_fichier, nom_fichier, metadonnees, sequence, graphe, et
             # i) La note existe : début d'un nouveau fragment
             if sommets != []:
                 i_note.style.color = couleurs[i_couleur]
+                i_note.lyric = str(len(sommets))
 
             # ii) La note n'existe pas : pas de fragment
             else:
@@ -64,6 +65,7 @@ def fragmentation(chemin_fichier, nom_fichier, metadonnees, sequence, graphe, et
             # i) La note existe : on prolonge le fragment
             if sommets_suiv != []:
                 i_note.style.color = couleurs[i_couleur]
+                i_note.lyric = str(len(sommets_suiv))
                 sommets = sommets_suiv.copy()
                 melodie.append(i_note)
                 i_note_str += 1

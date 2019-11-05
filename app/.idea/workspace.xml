@@ -2,132 +2,301 @@
 <project version="4">
   <component name="ChangeListManager">
     <list default="true" id="4e02c5fa-58ee-45a2-bd62-4486be2b8851" name="Default Changelist" comment="">
-      <change afterPath="$PROJECT_DIR$/scripts/frag.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/input/inventions/J.S._Bach_Invention_No_3_in_D_Major.mxl" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix1/etiquetage0" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix1/etiquetage1" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix1/etiquetage10" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix1/etiquetage11" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix1/etiquetage12" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix1/etiquetage13" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix1/etiquetage14" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix1/etiquetage15" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix1/etiquetage16" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix1/etiquetage17" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix1/etiquetage18" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix1/etiquetage19" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix1/etiquetage2" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix1/etiquetage20" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix1/etiquetage21" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix1/etiquetage22" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix1/etiquetage23" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix1/etiquetage24" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix1/etiquetage25" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix1/etiquetage26" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix1/etiquetage27" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix1/etiquetage28" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix1/etiquetage29" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix1/etiquetage3" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix1/etiquetage30" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix1/etiquetage4" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix1/etiquetage5" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix1/etiquetage6" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix1/etiquetage7" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix1/etiquetage8" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix1/etiquetage9" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix1/frontiere.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix1/solution0.musicxml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix1/solution1.musicxml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix1/solution10.musicxml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix1/solution11.musicxml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix1/solution12.musicxml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix1/solution13.musicxml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix1/solution14.musicxml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix1/solution15.musicxml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix1/solution16.musicxml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix1/solution17.musicxml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix1/solution18.musicxml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix1/solution19.musicxml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix1/solution2.musicxml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix1/solution20.musicxml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix1/solution21.musicxml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix1/solution22.musicxml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix1/solution23.musicxml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix1/solution24.musicxml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix1/solution25.musicxml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix1/solution26.musicxml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix1/solution27.musicxml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix1/solution28.musicxml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix1/solution29.musicxml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix1/solution3.musicxml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix1/solution30.musicxml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix1/solution4.musicxml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix1/solution5.musicxml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix1/solution6.musicxml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix1/solution7.musicxml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix1/solution8.musicxml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix1/solution9.musicxml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix2/etiquetage0" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix2/etiquetage1" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix2/etiquetage10" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix2/etiquetage11" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix2/etiquetage12" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix2/etiquetage13" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix2/etiquetage14" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix2/etiquetage15" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix2/etiquetage16" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix2/etiquetage17" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix2/etiquetage18" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix2/etiquetage19" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix2/etiquetage2" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix2/etiquetage20" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix2/etiquetage21" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix2/etiquetage22" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix2/etiquetage23" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix2/etiquetage24" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix2/etiquetage25" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix2/etiquetage3" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix2/etiquetage4" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix2/etiquetage5" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix2/etiquetage6" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix2/etiquetage7" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix2/etiquetage8" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix2/etiquetage9" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix2/frontiere.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix2/solution0.musicxml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix2/solution1.musicxml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix2/solution10.musicxml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix2/solution11.musicxml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix2/solution12.musicxml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix2/solution13.musicxml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix2/solution14.musicxml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix2/solution15.musicxml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix2/solution16.musicxml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix2/solution17.musicxml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix2/solution18.musicxml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix2/solution19.musicxml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix2/solution2.musicxml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix2/solution20.musicxml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix2/solution21.musicxml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix2/solution22.musicxml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix2/solution23.musicxml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix2/solution24.musicxml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix2/solution25.musicxml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix2/solution3.musicxml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix2/solution4.musicxml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix2/solution5.musicxml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix2/solution6.musicxml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix2/solution7.musicxml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix2/solution8.musicxml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No_3_in_D_Major/voix2/solution9.musicxml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/marcheAleatoire" beforeDir="false" afterPath="$PROJECT_DIR$/data/output/Hypercube5/marcheAleatoire" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/scripts/aze" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/scripts/criteres.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/input/graphes/Hypercube5" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/input/inventions/J.S._Bach_Invention_No._13_in_A_Minor.mxl" beforeDir="false" afterPath="$PROJECT_DIR$/data/input/inventions/J.S._Bach_Invention_No._13_in_A_Minor.mxl" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/Hypercube5" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/Hypercube5.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No._13_in_A_Minor/voix1/etiquetage0" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No._13_in_A_Minor/voix1/etiquetage1" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No._13_in_A_Minor/voix1/etiquetage10" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No._13_in_A_Minor/voix1/etiquetage11" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No._13_in_A_Minor/voix1/etiquetage12" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No._13_in_A_Minor/voix1/etiquetage13" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No._13_in_A_Minor/voix1/etiquetage14" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No._13_in_A_Minor/voix1/etiquetage15" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No._13_in_A_Minor/voix1/etiquetage16" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No._13_in_A_Minor/voix1/etiquetage17" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No._13_in_A_Minor/voix1/etiquetage18" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No._13_in_A_Minor/voix1/etiquetage2" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No._13_in_A_Minor/voix1/etiquetage3" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No._13_in_A_Minor/voix1/etiquetage4" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No._13_in_A_Minor/voix1/etiquetage5" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No._13_in_A_Minor/voix1/etiquetage6" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No._13_in_A_Minor/voix1/etiquetage7" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No._13_in_A_Minor/voix1/etiquetage8" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No._13_in_A_Minor/voix1/etiquetage9" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No._13_in_A_Minor/voix1/frontiere.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No._13_in_A_Minor/voix1/solution0.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No._13_in_A_Minor/voix1/solution1.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No._13_in_A_Minor/voix1/solution10.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No._13_in_A_Minor/voix1/solution11.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No._13_in_A_Minor/voix1/solution12.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No._13_in_A_Minor/voix1/solution13.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No._13_in_A_Minor/voix1/solution14.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No._13_in_A_Minor/voix1/solution15.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No._13_in_A_Minor/voix1/solution16.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No._13_in_A_Minor/voix1/solution17.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No._13_in_A_Minor/voix1/solution18.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No._13_in_A_Minor/voix1/solution2.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No._13_in_A_Minor/voix1/solution3.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No._13_in_A_Minor/voix1/solution4.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No._13_in_A_Minor/voix1/solution5.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No._13_in_A_Minor/voix1/solution6.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No._13_in_A_Minor/voix1/solution7.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No._13_in_A_Minor/voix1/solution8.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No._13_in_A_Minor/voix1/solution9.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No._13_in_A_Minor/voix2/etiquetage0" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No._13_in_A_Minor/voix2/etiquetage1" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No._13_in_A_Minor/voix2/etiquetage10" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No._13_in_A_Minor/voix2/etiquetage11" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No._13_in_A_Minor/voix2/etiquetage12" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No._13_in_A_Minor/voix2/etiquetage13" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No._13_in_A_Minor/voix2/etiquetage14" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No._13_in_A_Minor/voix2/etiquetage15" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No._13_in_A_Minor/voix2/etiquetage16" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No._13_in_A_Minor/voix2/etiquetage17" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No._13_in_A_Minor/voix2/etiquetage18" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No._13_in_A_Minor/voix2/etiquetage19" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No._13_in_A_Minor/voix2/etiquetage2" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No._13_in_A_Minor/voix2/etiquetage20" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No._13_in_A_Minor/voix2/etiquetage21" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No._13_in_A_Minor/voix2/etiquetage22" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No._13_in_A_Minor/voix2/etiquetage23" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No._13_in_A_Minor/voix2/etiquetage24" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No._13_in_A_Minor/voix2/etiquetage25" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No._13_in_A_Minor/voix2/etiquetage26" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No._13_in_A_Minor/voix2/etiquetage3" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No._13_in_A_Minor/voix2/etiquetage4" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No._13_in_A_Minor/voix2/etiquetage5" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No._13_in_A_Minor/voix2/etiquetage6" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No._13_in_A_Minor/voix2/etiquetage7" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No._13_in_A_Minor/voix2/etiquetage8" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No._13_in_A_Minor/voix2/etiquetage9" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No._13_in_A_Minor/voix2/frontiere.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No._13_in_A_Minor/voix2/solution0.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No._13_in_A_Minor/voix2/solution1.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No._13_in_A_Minor/voix2/solution10.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No._13_in_A_Minor/voix2/solution11.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No._13_in_A_Minor/voix2/solution12.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No._13_in_A_Minor/voix2/solution13.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No._13_in_A_Minor/voix2/solution14.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No._13_in_A_Minor/voix2/solution15.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No._13_in_A_Minor/voix2/solution16.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No._13_in_A_Minor/voix2/solution17.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No._13_in_A_Minor/voix2/solution18.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No._13_in_A_Minor/voix2/solution19.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No._13_in_A_Minor/voix2/solution2.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No._13_in_A_Minor/voix2/solution20.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No._13_in_A_Minor/voix2/solution21.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No._13_in_A_Minor/voix2/solution22.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No._13_in_A_Minor/voix2/solution23.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No._13_in_A_Minor/voix2/solution24.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No._13_in_A_Minor/voix2/solution25.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No._13_in_A_Minor/voix2/solution26.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No._13_in_A_Minor/voix2/solution3.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No._13_in_A_Minor/voix2/solution4.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No._13_in_A_Minor/voix2/solution5.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No._13_in_A_Minor/voix2/solution6.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No._13_in_A_Minor/voix2/solution7.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No._13_in_A_Minor/voix2/solution8.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/J.S._Bach_Invention_No._13_in_A_Minor/voix2/solution9.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube5/marcheAleatoire" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix1/etiquetage0" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix1/etiquetage1" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix1/etiquetage10" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix1/etiquetage11" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix1/etiquetage12" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix1/etiquetage13" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix1/etiquetage14" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix1/etiquetage15" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix1/etiquetage16" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix1/etiquetage17" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix1/etiquetage18" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix1/etiquetage19" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix1/etiquetage2" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix1/etiquetage20" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix1/etiquetage21" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix1/etiquetage22" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix1/etiquetage23" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix1/etiquetage24" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix1/etiquetage25" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix1/etiquetage26" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix1/etiquetage27" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix1/etiquetage28" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix1/etiquetage29" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix1/etiquetage3" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix1/etiquetage30" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix1/etiquetage31" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix1/etiquetage32" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix1/etiquetage33" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix1/etiquetage34" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix1/etiquetage35" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix1/etiquetage36" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix1/etiquetage37" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix1/etiquetage38" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix1/etiquetage39" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix1/etiquetage4" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix1/etiquetage40" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix1/etiquetage5" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix1/etiquetage6" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix1/etiquetage7" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix1/etiquetage8" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix1/etiquetage9" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix1/frontiere.png" beforeDir="false" afterPath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix1/frontiere.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix1/solution0.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix1/solution1.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix1/solution10.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix1/solution11.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix1/solution12.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix1/solution13.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix1/solution14.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix1/solution15.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix1/solution16.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix1/solution17.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix1/solution18.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix1/solution19.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix1/solution2.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix1/solution20.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix1/solution21.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix1/solution22.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix1/solution23.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix1/solution24.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix1/solution25.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix1/solution26.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix1/solution27.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix1/solution28.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix1/solution29.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix1/solution3.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix1/solution30.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix1/solution31.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix1/solution32.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix1/solution33.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix1/solution34.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix1/solution35.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix1/solution36.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix1/solution37.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix1/solution38.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix1/solution39.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix1/solution4.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix1/solution40.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix1/solution5.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix1/solution6.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix1/solution7.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix1/solution8.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix1/solution9.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix2/etiquetage0" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix2/etiquetage1" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix2/etiquetage10" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix2/etiquetage11" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix2/etiquetage12" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix2/etiquetage13" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix2/etiquetage14" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix2/etiquetage15" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix2/etiquetage16" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix2/etiquetage17" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix2/etiquetage18" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix2/etiquetage19" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix2/etiquetage2" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix2/etiquetage20" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix2/etiquetage21" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix2/etiquetage22" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix2/etiquetage23" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix2/etiquetage24" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix2/etiquetage25" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix2/etiquetage26" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix2/etiquetage27" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix2/etiquetage28" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix2/etiquetage29" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix2/etiquetage3" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix2/etiquetage30" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix2/etiquetage31" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix2/etiquetage32" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix2/etiquetage33" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix2/etiquetage34" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix2/etiquetage35" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix2/etiquetage36" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix2/etiquetage37" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix2/etiquetage38" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix2/etiquetage39" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix2/etiquetage4" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix2/etiquetage40" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix2/etiquetage41" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix2/etiquetage42" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix2/etiquetage43" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix2/etiquetage44" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix2/etiquetage45" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix2/etiquetage46" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix2/etiquetage47" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix2/etiquetage48" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix2/etiquetage49" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix2/etiquetage5" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix2/etiquetage50" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix2/etiquetage51" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix2/etiquetage52" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix2/etiquetage6" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix2/etiquetage7" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix2/etiquetage8" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix2/etiquetage9" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix2/frontiere.png" beforeDir="false" afterPath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix2/frontiere.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix2/solution0.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix2/solution1.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix2/solution10.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix2/solution11.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix2/solution12.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix2/solution13.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix2/solution14.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix2/solution15.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix2/solution16.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix2/solution17.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix2/solution18.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix2/solution19.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix2/solution2.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix2/solution20.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix2/solution21.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix2/solution22.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix2/solution23.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix2/solution24.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix2/solution25.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix2/solution26.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix2/solution27.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix2/solution28.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix2/solution29.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix2/solution3.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix2/solution30.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix2/solution31.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix2/solution32.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix2/solution33.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix2/solution34.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix2/solution35.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix2/solution36.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix2/solution37.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix2/solution38.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix2/solution39.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix2/solution4.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix2/solution40.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix2/solution41.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix2/solution42.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix2/solution43.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix2/solution44.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix2/solution45.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix2/solution46.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix2/solution47.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix2/solution48.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix2/solution49.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix2/solution5.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix2/solution50.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix2/solution51.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix2/solution52.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix2/solution6.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix2/solution7.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix2/solution8.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix2/solution9.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/Hypercube6/marcheAleatoire" beforeDir="false" afterPath="$PROJECT_DIR$/data/output/Hypercube6/marcheAleatoire" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/output/test-frag.musicxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/frag.py" beforeDir="false" afterPath="$PROJECT_DIR$/scripts/frag.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/scripts/ioMelodie.py" beforeDir="false" afterPath="$PROJECT_DIR$/scripts/ioMelodie.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/scripts/main2.py" beforeDir="false" afterPath="$PROJECT_DIR$/scripts/main.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/scripts/parcours.py" beforeDir="false" afterPath="$PROJECT_DIR$/scripts/parcours.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/scripts/resolution.py" beforeDir="false" afterPath="$PROJECT_DIR$/scripts/resolution.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/scripts/main.py" afterDir="false" />
     </list>
     <option name="EXCLUDED_CONVERTED_TO_IGNORED" value="true" />
     <option name="SHOW_DIALOG" value="false" />
@@ -140,8 +309,8 @@
       <file pinned="false" current-in-tab="true">
         <entry file="file://$PROJECT_DIR$/scripts/main.py">
           <provider selected="true" editor-type-id="text-editor">
-            <state relative-caret-position="198">
-              <caret line="9" column="15" selection-start-line="9" selection-start-column="15" selection-end-line="9" selection-end-column="15" />
+            <state relative-caret-position="302">
+              <caret line="82" column="52" selection-start-line="82" selection-start-column="52" selection-end-line="82" selection-end-column="52" />
               <folding>
                 <element signature="e#0#17#0" expanded="true" />
               </folding>
@@ -152,8 +321,8 @@
       <file pinned="false" current-in-tab="false">
         <entry file="file://$PROJECT_DIR$/scripts/frag.py">
           <provider selected="true" editor-type-id="text-editor">
-            <state relative-caret-position="1540">
-              <caret line="70" column="63" lean-forward="true" selection-start-line="70" selection-start-column="63" selection-end-line="70" selection-end-column="63" />
+            <state relative-caret-position="1358">
+              <caret line="73" column="17" selection-start-line="73" selection-start-column="17" selection-end-line="73" selection-end-column="17" />
               <folding>
                 <element signature="e#0#14#0" expanded="true" />
               </folding>
@@ -176,8 +345,8 @@
       <file pinned="false" current-in-tab="false">
         <entry file="file://$PROJECT_DIR$/scripts/ioMelodie.py">
           <provider selected="true" editor-type-id="text-editor">
-            <state relative-caret-position="2860">
-              <caret line="131" selection-start-line="131" selection-end-line="131" />
+            <state relative-caret-position="1716">
+              <caret line="79" selection-start-line="79" selection-end-line="79" />
               <folding>
                 <element signature="e#0#21#0" expanded="true" />
               </folding>
@@ -245,22 +414,6 @@
       <foldersAlwaysOnTop value="true" />
     </navigator>
     <panes>
-      <pane id="ProjectPane">
-        <subPane>
-          <expand>
-            <path>
-              <item name="app" type="b2602c69:ProjectViewProjectNode" />
-              <item name="Scratches and Consoles" type="1a2a3e82:ScratchProjectViewPane$MyProjectNode" />
-            </path>
-            <path>
-              <item name="app" type="b2602c69:ProjectViewProjectNode" />
-              <item name="Scratches and Consoles" type="1a2a3e82:ScratchProjectViewPane$MyProjectNode" />
-              <item name="Scratches" type="d62648e6:ScratchProjectViewPane$MyRootNode" />
-            </path>
-          </expand>
-          <select />
-        </subPane>
-      </pane>
       <pane id="Scope">
         <subPane subId="Scope 'Project Files'; set:Project Files; class com.intellij.psi.search.scope.ProjectFilesScope">
           <expand>
@@ -276,26 +429,23 @@
             <path>
               <item name="app" type="3d21c010:ScopeViewTreeModel$ProjectNode" />
               <item name="~/Documents/Stage-AlgoMus/app" type="442cc68d:ScopeViewTreeModel$RootNode" />
-              <item name="data" type="9f88c78c:ScopeViewTreeModel$FileNode" />
-              <item name="input" type="9f88c78c:ScopeViewTreeModel$FileNode" />
-            </path>
-            <path>
-              <item name="app" type="3d21c010:ScopeViewTreeModel$ProjectNode" />
-              <item name="~/Documents/Stage-AlgoMus/app" type="442cc68d:ScopeViewTreeModel$RootNode" />
-              <item name="data" type="9f88c78c:ScopeViewTreeModel$FileNode" />
-              <item name="input" type="9f88c78c:ScopeViewTreeModel$FileNode" />
-              <item name="graphes" type="9f88c78c:ScopeViewTreeModel$FileNode" />
-            </path>
-            <path>
-              <item name="app" type="3d21c010:ScopeViewTreeModel$ProjectNode" />
-              <item name="~/Documents/Stage-AlgoMus/app" type="442cc68d:ScopeViewTreeModel$RootNode" />
-              <item name="data" type="9f88c78c:ScopeViewTreeModel$FileNode" />
-              <item name="output" type="9f88c78c:ScopeViewTreeModel$FileNode" />
-            </path>
-            <path>
-              <item name="app" type="3d21c010:ScopeViewTreeModel$ProjectNode" />
-              <item name="~/Documents/Stage-AlgoMus/app" type="442cc68d:ScopeViewTreeModel$RootNode" />
               <item name="scripts" type="9f88c78c:ScopeViewTreeModel$FileNode" />
+            </path>
+          </expand>
+          <select />
+        </subPane>
+      </pane>
+      <pane id="ProjectPane">
+        <subPane>
+          <expand>
+            <path>
+              <item name="app" type="b2602c69:ProjectViewProjectNode" />
+              <item name="Scratches and Consoles" type="1a2a3e82:ScratchProjectViewPane$MyProjectNode" />
+            </path>
+            <path>
+              <item name="app" type="b2602c69:ProjectViewProjectNode" />
+              <item name="Scratches and Consoles" type="1a2a3e82:ScratchProjectViewPane$MyProjectNode" />
+              <item name="Scratches" type="d62648e6:ScratchProjectViewPane$MyRootNode" />
             </path>
           </expand>
           <select />
@@ -334,7 +484,7 @@
       </list>
     </option>
   </component>
-  <component name="RunManager" selected="Python.frag">
+  <component name="RunManager" selected="Python.main2">
     <configuration name="Digraph" type="PythonConfigurationType" factoryName="Python" temporary="true">
       <module name="app" />
       <option name="INTERPRETER_OPTIONS" value="" />
@@ -442,8 +592,8 @@
     </configuration>
     <recent_temporary>
       <list>
-        <item itemvalue="Python.frag" />
         <item itemvalue="Python.main2" />
+        <item itemvalue="Python.frag" />
         <item itemvalue="Python.parcours" />
         <item itemvalue="Python.ioMelodie" />
         <item itemvalue="Python.Digraph" />
@@ -468,7 +618,7 @@
     <layout>
       <window_info id="Structure" order="0" side_tool="true" weight="0.25" />
       <window_info id="Favorites" order="1" side_tool="true" />
-      <window_info content_ui="combo" id="Project" order="2" visible="true" weight="0.11395101" />
+      <window_info content_ui="combo" id="Project" order="2" visible="true" weight="0.14696486" />
       <window_info anchor="bottom" id="Message" order="0" />
       <window_info anchor="bottom" id="Find" order="1" weight="0.32899022" />
       <window_info anchor="bottom" id="Debug" order="2" weight="0.2519001" />
@@ -484,7 +634,7 @@
       <window_info anchor="right" content_ui="combo" id="Hierarchy" order="2" weight="0.25" />
       <window_info anchor="right" id="R Graphics" order="3" />
       <window_info anchor="right" id="R Packages" order="4" />
-      <window_info anchor="right" id="Run" order="5" weight="0.35782748" />
+      <window_info anchor="right" id="Run" order="5" weight="0.32960597" />
     </layout>
     <layout-to-restore>
       <window_info id="Structure" order="0" side_tool="true" weight="0.25" />
@@ -582,6 +732,9 @@
       <provider selected="true" editor-type-id="text-editor" />
     </entry>
     <entry file="file://$PROJECT_DIR$/data/output/test-frag" />
+    <entry file="file://$PROJECT_DIR$/scripts/Fragmentation Hypercube6 solution0">
+      <provider selected="true" editor-type-id="text-editor" />
+    </entry>
     <entry file="file://$PROJECT_DIR$/scripts/digraph.py">
       <provider selected="true" editor-type-id="text-editor">
         <state relative-caret-position="9416">
@@ -594,8 +747,8 @@
     </entry>
     <entry file="file://$PROJECT_DIR$/scripts/ioMelodie.py">
       <provider selected="true" editor-type-id="text-editor">
-        <state relative-caret-position="2860">
-          <caret line="131" selection-start-line="131" selection-end-line="131" />
+        <state relative-caret-position="1716">
+          <caret line="79" selection-start-line="79" selection-end-line="79" />
           <folding>
             <element signature="e#0#21#0" expanded="true" />
           </folding>
@@ -604,8 +757,8 @@
     </entry>
     <entry file="file://$PROJECT_DIR$/scripts/frag.py">
       <provider selected="true" editor-type-id="text-editor">
-        <state relative-caret-position="1540">
-          <caret line="70" column="63" lean-forward="true" selection-start-line="70" selection-start-column="63" selection-end-line="70" selection-end-column="63" />
+        <state relative-caret-position="1358">
+          <caret line="73" column="17" selection-start-line="73" selection-start-column="17" selection-end-line="73" selection-end-column="17" />
           <folding>
             <element signature="e#0#14#0" expanded="true" />
           </folding>
@@ -614,8 +767,8 @@
     </entry>
     <entry file="file://$PROJECT_DIR$/scripts/main.py">
       <provider selected="true" editor-type-id="text-editor">
-        <state relative-caret-position="198">
-          <caret line="9" column="15" selection-start-line="9" selection-start-column="15" selection-end-line="9" selection-end-column="15" />
+        <state relative-caret-position="302">
+          <caret line="82" column="52" selection-start-line="82" selection-start-column="52" selection-end-line="82" selection-end-column="52" />
           <folding>
             <element signature="e#0#17#0" expanded="true" />
           </folding>

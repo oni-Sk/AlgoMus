@@ -8,6 +8,7 @@ import digraph
 import ioMelodie
 import resolution
 import parcours
+import frag
 
 if __name__ == '__main__':
 
@@ -54,15 +55,22 @@ if __name__ == '__main__':
                 print(str((nb_traites / nb_total) * 100)[0:4] + "%", inventions_names[i_invention][0:-4], "voix", voix + 1)
 
                 # Critères que l'étiquetage doit respecter
-                proportions, transitions = ioMelodie.proportions_transitions(invention, voix)
+                sequence = ioMelodie.sequence(invention, voix)
+                proportions, transitions = ioMelodie.proportions_transitions(sequence)
                 frontiere, etiquetages = resolution.descente2(100, graphe, proportions, transitions)
 
                 # Écriture des fichiers de sortie
                 # Output : frontière tableau et png
                 voix_path = os.path.join(graphe_path, os.path.splitext(inventions_names[i_invention])[0], "voix" + str(voix + 1))
+                etiquetages_path = os.path.join(voix_path, "etiquetages")
+                fragmentations_path = os.path.join(voix_path, "fragmentations")
+                marches_aleas_path = os.path.join(voix_path, "marches_aleatoires")
 
                 if not os.path.isdir(voix_path):
                     os.makedirs(voix_path)
+                    os.makedirs(etiquetages_path)
+                    os.makedirs(fragmentations_path)
+                    os.makedirs(marches_aleas_path)
 
                 fig, ax = plt.subplots()
                 ax.plot([couple[0] for couple in frontiere], [couple[1] / graphe.nbArcs for couple in frontiere])
@@ -80,12 +88,15 @@ if __name__ == '__main__':
                 for i_solution in range(len(etiquetages)):
 
                     nom_solution = "Proportion : " + str(frontiere[i_solution][0])[0:5] + ", Transition : " + str(frontiere[i_solution][1] / graphe.nbArcs)[0:5]
-                    solution_path = os.path.join(voix_path, "solution" + str(i_solution) + ".musicxml")
-                    etiquetage_path = os.path.join(voix_path, "etiquetage" + str(i_solution))
+                    marche_alea_path = os.path.join(marches_aleas_path, "solution" + str(i_solution) + ".musicxml")
+                    etiquetage_path = os.path.join(etiquetages_path, "solution" + str(i_solution))
+                    fragmentation_path = os.path.join(fragmentations_path, "solution" + str(i_solution) + ".musicxml")
+
                     etiquetage_file = open(etiquetage_path, "w")
-                    ioMelodie.generationMelodie(metadonnees, nom_solution, solution_path, sequence_sommets, etiquetages[i_solution])
+                    ioMelodie.generationMelodie(metadonnees, nom_solution, marche_alea_path, sequence_sommets, etiquetages[i_solution])
                     json.dump(etiquetages[i_solution], etiquetage_file)
                     etiquetage_file.close()
+                    frag.fragmentation(fragmentation_path, nom_solution, metadonnees, sequence, graphe, etiquetages[i_solution])
 
                 # Avancement de l'algorithme
                 nb_traites += 1

@@ -72,7 +72,7 @@ def sequence(partition, portee):
 
     return res
 
-def proportions_transitions(partition, portee):
+def proportions_transitions(seq):
     """
 
     :return:
@@ -81,7 +81,6 @@ def proportions_transitions(partition, portee):
     proportions = {}
     transitions = {}
 
-    seq = sequence(partition, portee)
     for i in range(len(seq) - 1):
 
         # Nouvel objet rencontré
