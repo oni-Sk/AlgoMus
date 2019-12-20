@@ -24,30 +24,53 @@ def fragmentation(chemin_fichier, nom_fichier, metadonnees, sequence, graphe, et
     melodie.insert(0, metadonnees["armure"])
     melodie.insert(0, metadonnees["indicMesure"])
 
-    sommets = list()
+    sommets = set()
     couleurs = ["blue", "black", "red"]
     i_couleur = 0
     i_note_str = 0
+
+    taille_sseq = 0
+    tailles_sseqs = []
+
+    rouge_count1 = 0
+    rouge_count2 = 0
+    rouge_en_cours = False
+    rouge_suite = 0
+
+    frag_counts = []
 
     while i_note_str < len(sequence):
         i_note = ioMelodie.text_to_note(sequence[i_note_str])
 
         # A) Nouveau fragment : on cherche parmi tous les sommets
-        if sommets == []:
+        if sommets == set():
 
             for i_sommet in graphe.listeSommets():
 
                 if sequence[i_note_str] == etiquetage[i_sommet]:
-                    sommets.append(i_sommet)
+                    sommets.add(i_sommet)
 
             # i) La note existe : début d'un nouveau fragment
-            if sommets != []:
+            if sommets != set():
                 i_note.style.color = couleurs[i_couleur]
-                i_note.lyric = str(len(sommets))
+                taille_sseq = 1
+                rouge_en_cours = False
+                note_debut_frag = i_note
+                frag_count = len(sommets)
 
             # ii) La note n'existe pas : pas de fragment
             else:
                 i_note.style.color = couleurs[-1]
+
+                if not rouge_en_cours:
+                    rouge_count2 += rouge_suite * rouge_suite
+
+                    rouge_en_cours = True
+                    rouge_suite = 1
+                else:
+                    rouge_suite += 1
+
+                rouge_count1 += 1
 
             melodie.append(i_note)
             i_note_str += 1
@@ -56,46 +79,29 @@ def fragmentation(chemin_fichier, nom_fichier, metadonnees, sequence, graphe, et
         #    On cherche parmi les successeurs des sommets mémorisés
         else:
 
-            sommets_suiv = list()
-            for i_sommet in sommets:
+            sommets_suiv = set()
+            for i_sommet in list(sommets):
                 for successeur in graphe.suiv[i_sommet]:
                     if sequence[i_note_str] == etiquetage[successeur]:
-                        sommets_suiv.append(successeur)
+                        sommets_suiv.add(successeur)
 
             # i) La note existe : on prolonge le fragment
-            if sommets_suiv != []:
+            if sommets_suiv != set():
                 i_note.style.color = couleurs[i_couleur]
-                i_note.lyric = str(len(sommets_suiv))
                 sommets = sommets_suiv.copy()
                 melodie.append(i_note)
                 i_note_str += 1
+                taille_sseq += 1
+                frag_count += len(sommets)
 
             # ii) La note n'existe pas : on termine le fragment
             else:
                 i_couleur = 1 - i_couleur
-                sommets = list()
+                tailles_sseqs.append(taille_sseq)
+                frag_counts.append(frag_count / taille_sseq)
+                note_debut_frag.lyric = str(frag_count / taille_sseq)[:5]
+                sommets = set()
 
     melodie.write("musicxml", chemin_fichier)
 
-
-if __name__ == '__main__':
-
-    invention = music21.converter.parse("/home/sonny/Documents/Stage-AlgoMus/app/data/input/inventions/J.S._Bach_Invention_No._13_in_A_Minor.mxl")
-    seq = ioMelodie.sequence(invention, 0)
-
-    etiq_fichier = open("/home/sonny/Documents/Stage-AlgoMus/app/data/output/Hypercube6/J.S._Bach_Invention_No._13_in_A_Minor/voix1/etiquetage0","r")
-    etiquetage = json.load(etiq_fichier)
-
-    graphe = digraph.Digraph()
-    graphe.importer("/home/sonny/Documents/Stage-AlgoMus/app/data/input/graphes/Hypercube6")
-
-    meta = ioMelodie.get_metadonnees(invention, 0)
-
-    fragmentation(
-        "Fragmentation Hypercube6 solution0",
-        "/home/sonny/Documents/Stage-AlgoMus/app/data/output/test-frag.musicxml",
-        meta,
-        seq,
-        graphe,
-        etiquetage
-    )
+    return rouge_count1, rouge_count2, sum(tailles_sseqs) / len(tailles_sseqs), sum(frag_counts) / len(frag_counts)

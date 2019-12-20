@@ -26,7 +26,8 @@ if __name__ == '__main__':
     inventions_names = [f for f in os.listdir(input2)]
 
     nb_traites = 0
-    nb_total = len(graphes_paths) * 2 * len(inventions_paths)
+    #nb_total = len(graphes_paths) * 2 * len(inventions_paths)
+    nb_total = len(graphes_paths) * len(inventions_paths)
 
     for i_graphe in range(len(graphes_paths)):
 
@@ -49,7 +50,8 @@ if __name__ == '__main__':
 
             # Inventions Bach à deux voix piano => 2 mélodies
             # voix 0 = main droite, voix 1 = main gauche
-            for voix in range(2):
+            #for voix in range(2):
+            for voix in range(1):
 
                 # Avancement de l'algorithme
                 print(str((nb_traites / nb_total) * 100)[0:4] + "%", inventions_names[i_invention][0:-4], "voix", voix + 1)
@@ -82,6 +84,7 @@ if __name__ == '__main__':
 
                 # Output : ordre de parcours sommets
                 #   Fichier musical pour chaque étiquetage correspondant
+                rouge1, rouge2, avgs, frgs = [], [], [], []
 
                 metadonnees = ioMelodie.get_metadonnees(invention, voix)
                 metadonnees["nom"] = metadonnees["nom"] + "-" + graphes_names[i_graphe]
@@ -96,7 +99,28 @@ if __name__ == '__main__':
                     ioMelodie.generationMelodie(metadonnees, nom_solution, marche_alea_path, sequence_sommets, etiquetages[i_solution])
                     json.dump(etiquetages[i_solution], etiquetage_file)
                     etiquetage_file.close()
-                    frag.fragmentation(fragmentation_path, nom_solution, metadonnees, sequence, graphe, etiquetages[i_solution])
+                    r1, r2, avg, frg = frag.fragmentation(fragmentation_path, nom_solution, metadonnees, sequence, graphe, etiquetages[i_solution])
+                    rouge1.append(r1)
+                    rouge2.append(r2)
+                    avgs.append(avg)
+                    frgs.append(frg)
 
+                fig2, ax2 = plt.subplots(nrows=2, ncols=2)
+
+                for i in range(2):
+                    for j in range(2):
+                        ax2[i][j].set(adjustable='box')
+                        ax2[i][j].set_xticks([])
+
+                ax2[0][0].plot(range(len(etiquetages)), rouge1)
+                ax2[0][0].set_title("Notes rouges")
+                ax2[0][1].plot(range(len(etiquetages)), rouge2)
+                ax2[0][1].set_title("Carré suites rouges")
+                ax2[1][0].plot(range(len(etiquetages)), avgs)
+                ax2[1][0].set_title("Taille moy frag B/N")
+                ax2[1][1].plot(range(len(etiquetages)), frgs)
+                ax2[1][1].set_title("Mutualisation frag B/N")
+                fig2.savefig(os.path.join(voix_path, "fragmentation.png"))
+                plt.close(fig2)
                 # Avancement de l'algorithme
                 nb_traites += 1
