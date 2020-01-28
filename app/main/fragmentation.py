@@ -1,7 +1,41 @@
 import music21
 import matplotlib.pyplot as plt
+import numpy as np
 
-def plot_subsequence(sequence, i_deb, i_fin):
+from pprint import pprint
+
+# Refaire avec abscisses, ordonnées absolus "hline et vline"
+def plot_subsequence(x, y):
+
+    plt.axhline(y[0], xmin=0, xmax=(x[0] / x[-1]))
+
+    for i in range(1, len(x1)):
+
+        plt.axhline(y[i], xmin=x[i - 1], xmax=x[i])
+        #plt.axvline(x[i - 1], ymin=y[i - 1], ymax=y[i])
+
+    plt.show()
+
+
+# Refaire avec abscisses, ordonnées absolus "hline et vline"
+def plot_2_subsequences(x1, y1, x2, y2):
+
+    color1, color2 = 'b', 'r'
+
+    plt.axhline(y1[0], xmin=0, xmax=x1[0], color=color1)
+    for i in range(1, len(x1)):
+        plt.axhline(y1[i], xmin=x1[i - 1], xmax=x1[i], color=color1)
+        #plt.axvline(x1[i - 1], ymin=y1[i - 1], ymax=y1[i], color=color1)
+
+    plt.axhline(y2[0], xmin=0, xmax=x2[0], color=color2)
+    for i in range(1, len(x2)):
+        plt.axhline(y2[i], xmin=x2[i - 1], xmax=x2[i], color=color2)
+        #plt.axvline(x2[i - 1], ymin=y2[i - 1], ymax=y2[i], color=color2)
+
+    plt.show()
+
+# Abscisse normalisée à 1
+def sequence_function(sequence, i_deb, i_fin):
 
     x, y = list(), list()
     sommeQL = 0
@@ -9,47 +43,113 @@ def plot_subsequence(sequence, i_deb, i_fin):
     for n in sequence[i_deb:i_fin]:
         sommeQL += n.duration.quarterLength
         x.append(sommeQL)
-        y.append(n.pitch.midi / 127)
+        y.append(n.pitch.midi)
 
-    plt.axhline(y[0], xmin=0, xmax=(x[0] / sommeQL))
+    for i in range(len(x)):
+        x[i] /= sommeQL
 
-    for i in range(1, i_fin - i_deb):
+    return x, y
 
-        plt.axhline(y[i], xmin=(x[i - 1] / sommeQL), xmax=(x[i] / sommeQL))
-        plt.axvline(x[i - 1] / sommeQL, ymin=y[i - 1], ymax=y[i])
 
-    plt.show()
+def diff_of_seq_functions(x1, y1, x2, y2):
 
-def plot_2_subsequences(sequence1, i_deb1, i_fin1, sequence2, i_deb2, i_fin2):
+    i1, i2 = 0, 0
+    diffs, weights = list(), list()
 
-    color1, color2 = 'b', 'r'
-    x1, y1, x2, y2 = list(), list(), list(), list()
-    sommeQL1, sommeQL2 = 0, 0
+    taille1, taille2 = len(x1), len(x2)
+    tmp_w = 0
 
-    for n1 in sequence1[i_deb1:i_fin1]:
-        sommeQL1 += n1.duration.quarterLength
-        x1.append(sommeQL1)
-        y1.append(n1.pitch.midi / 127)
+    while i1 < taille1 and i2 < taille2:
 
-    for n2 in sequence2[i_deb2:i_fin2]:
-        sommeQL2 += n2.duration.quarterLength
-        x2.append(sommeQL2)
-        y2.append(n2.pitch.midi / 127)
+        diffs.append(y1[i1] - y2[i2])
 
-    plt.axhline(y1[0], xmin=0, xmax=(x1[0] / sommeQL1), color=color1)
-    for i in range(1, i_fin1 - i_deb1):
-        plt.axhline(y1[i], xmin=(x1[i - 1] / sommeQL1), xmax=(x1[i] / sommeQL1), color=color1)
-        plt.axvline(x1[i - 1] / sommeQL1, ymin=y1[i - 1], ymax=y1[i], color=color1)
+        if x1[i1] < x2[i2]:
+            weights.append(x1[i1] - tmp_w)
+            tmp_w = x1[i1]
+            i1 += 1
+        elif x1[i1] > x2[i2]:
+            weights.append(x2[i2] - tmp_w)
+            tmp_w = x2[i2]
+            i2 += 1
+        else:
+            weights.append(x1[i1] - tmp_w)
+            tmp_w = x1[i1]
+            i1 += 1
+            i2 += 1
 
-    plt.axhline(y2[0], xmin=0, xmax=(x2[0] / sommeQL2), color=color2)
-    for i in range(1, i_fin2 - i_deb2):
-        plt.axhline(y2[i], xmin=(x2[i - 1] / sommeQL2), xmax=(x2[i] / sommeQL2), color=color2)
-        plt.axvline(x2[i - 1] / sommeQL2, ymin=y2[i - 1], ymax=y2[i], color=color2)
+    return diffs, weights
 
-    plt.show()
+
+def pitch_transposition(y, value):
+
+    y_res = [y_i + value for y_i in y]
+
+    return y_res
+
+
+def area_seq_functions(diffs, weights):
+
+    area = 0
+
+    for i in range(len(diffs)):
+
+        area += abs(diffs[i]) * weights[i]
+
+    return area
+
+
+def weighted_median(diffs, weights):
+    """
+    lower weighted median
+    """
+
+    diffs_np, weights_np = np.array(diffs), np.array(weights)
+
+    ind_sorted = np.argsort(diffs_np)
+    sorted_data = diffs_np[ind_sorted]
+    sorted_weights = weights_np[ind_sorted]
+
+    cumul_sw = np.cumsum(sorted_weights)
+
+    return sorted_data[min(np.searchsorted(cumul_sw, 0.5, 'left'),
+                           np.searchsorted(cumul_sw, 0.5, 'right'))]
+
+
+def matrice_area(seq, frag):
+    """
+    frag contient obligatoirement 0 et |seq|
+    ensuite il contient un élément en plus par point de coupe
+    on coupe juste avant l'objet indicé par la valeur de frag
+
+      seq =   s0 s1 s2 s3 s4 s5 s6
+             |        |     |     |
+      frag=  0        3     5     7
+    """
+
+    matrice = np.zeros([len(frag) - 1, len(frag) - 1])
+
+    for i in range(1, len(frag)):
+
+        x1, y1 = sequence_function(seq, frag[i - 1], frag[i])
+
+        for j in range(i + 1, len(frag)):
+
+            x2, y2 = sequence_function(seq, frag[j - 1], frag[j])
+            diffs, weights = diff_of_seq_functions(x1, y1, x2, y2)
+            y2_opt = pitch_transposition(y2, weighted_median(diffs, weights))
+            diffs_opt, weights = diff_of_seq_functions(x1, y1, x2, y2_opt)
+
+            area = area_seq_functions(diffs_opt, weights)
+            matrice[i - 1][j - 1] = area
+            matrice[j - 1][i - 1] = area
+
+    pprint(matrice)
+    return matrice
+
 if __name__ == '__main__':
 
-    invention = music21.converter.parse("/home/user/Bureau/Stage-AlgoMus/app/data/input/inventions/J.S._Bach_Invention_No._13_in_A_Minor.mxl")
-    sequence = invention.parts[0].recurse().notes
+    melodie = music21.converter.parse("/home/sonny/Documents/Stage-AlgoMus/app/data/input/Au_clair_de_la_lune.mxl")
+    sequence = melodie.parts[0].recurse().notes
 
-    plot_2_subsequences(sequence, 0, 4, sequence, 4, 8)
+    matrice_area(sequence, [0, 11, 22, 33, len(sequence)])
+
