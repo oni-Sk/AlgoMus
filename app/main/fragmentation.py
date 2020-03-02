@@ -153,3 +153,14 @@ if __name__ == '__main__':
 
     matrice_area(sequence, [0, 11, 22, 33, len(sequence)])
 
+    x1, y1 = sequence_function(sequence, 0, 11)
+    x2, y2 = sequence_function(sequence, 22, 33)
+
+    diffs, weights = diff_of_seq_functions(x1, y1, x2, y2)
+    y2_min = pitch_transposition(y2, weighted_median(diffs, weights))
+
+    diffs_min, weights = diff_of_seq_functions(x1, y1, x2, y2_min)
+    print(area_seq_functions(diffs, weights), area_seq_functions(diffs_min, weights))
+
+    plot_2_subsequences(x1, y1, x2, y2)
+    plot_2_subsequences(x1, y1, x2, y2_min)
