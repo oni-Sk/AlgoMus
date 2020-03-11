@@ -2,6 +2,8 @@ import music21
 import matplotlib.pyplot as plt
 import numpy as np
 
+import ioMelodie
+
 from pprint import pprint
 
 # Refaire avec abscisses, ordonnées absolus "hline et vline"
@@ -34,38 +36,36 @@ def plot_2_subsequences(x1, y1, x2, y2):
 
     plt.show()
 
-# Abscisse normalisée à 1
-def sequence_function(sequence, i_deb, i_fin):
 
-    x, y = list(), list()
-    sommeQL = 0
+def interpolation_silence(h, hauteurs, taille):
 
-    for n in sequence[i_deb:i_fin]:
-        sommeQL += n.duration.quarterLength
-        x.append(sommeQL)
-        y.append(n.pitch.midi)
-
-    for i in range(len(x)):
-        x[i] /= sommeQL
-
-    return x, y
+    return 0
 
 
-def diff_of_seq_functions(x1, y1, x2, y2):
-
+def diffs_poids_silences(hauteurs1, durees1, hauteurs2, durees2):
+    """
+    Avec interpolation des silence
+    """
     i1, i2 = 0, 0
-    diffs, weights = list(), list()
+    diffs, poids = list(), list()
 
-    taille1, taille2 = len(x1), len(x2)
-    tmp_w = 0
+    taille1, taille2 = len(hauteurs1), len(hauteurs2)
+    tmp_poids = 0
 
     while i1 < taille1 and i2 < taille2:
 
-        diffs.append(y1[i1] - y2[i2])
+        h1, h2 = hauteurs1[i1], hauteurs2[i2]
 
-        if x1[i1] < x2[i2]:
-            weights.append(x1[i1] - tmp_w)
-            tmp_w = x1[i1]
+        if h1 == 0:
+            h1 = interpolation_silence(h1, hauteurs1, i1, taille1)
+        if h2 == 0:
+            h2 = interpolation_silence(h2, hauteurs2, i2, taille2)
+
+        diffs.append(h1 - h2)
+
+        if durees1[i1] < durees2[i2]:
+            poids.append(durees1[i1] - tmp_poids)
+            tmp_poids = durees1[i1]
             i1 += 1
         elif x1[i1] > x2[i2]:
             weights.append(x2[i2] - tmp_w)
@@ -77,7 +77,7 @@ def diff_of_seq_functions(x1, y1, x2, y2):
             i1 += 1
             i2 += 1
 
-    return diffs, weights
+    return diffs, poids
 
 
 def pitch_transposition(y, value):
@@ -117,6 +117,8 @@ def weighted_median(diffs, weights):
 
 def matrice_area(seq, frag):
     """
+    A refaire, sequence_function à transformer en sequence_slicing
+
     frag contient obligatoirement 0 et |seq|
     ensuite il contient un élément en plus par point de coupe
     on coupe juste avant l'objet indicé par la valeur de frag
@@ -146,7 +148,7 @@ def matrice_area(seq, frag):
     pprint(matrice)
     return matrice
 
-if __name__ == '__main__':
+def main_1():
 
     melodie = music21.converter.parse("/home/sonny/Documents/Stage-AlgoMus/app/data/input/Au_clair_de_la_lune.mxl")
     sequence = melodie.parts[0].recurse().notes
@@ -164,3 +166,9 @@ if __name__ == '__main__':
 
     plot_2_subsequences(x1, y1, x2, y2)
     plot_2_subsequences(x1, y1, x2, y2_min)
+
+if __name__ == '__main__':
+
+    melodie = music21.converter.parse("/home/sonny/Documents/Stage-AlgoMus/app/data/input/Poi.mxl")
+    sequence = ioMelodie.sequence_notes_and_rests(melodie, 0)
+

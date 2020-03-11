@@ -72,6 +72,56 @@ def sequence(partition, portee):
 
     return res
 
+def sequence_notes_and_rests(partition, portee):
+    """
+
+        :param nom_fichier:
+        :return: retourne séquence pitch / duration, pitch = 0 si rest
+        """
+    hauteurs, durees = list(), list()
+    duree_tot = 0
+
+    liste = partition.parts[portee].recurse().notesAndRests
+
+    rest_duration = 0
+
+    for i_elt in liste:
+
+        if i_elt.isRest:
+            rest_duration += i_elt.quarterLength
+
+        elif i_elt.isNote:
+
+            if rest_duration != 0:
+                hauteurs.append(0)
+                durees.append(rest_duration)
+                duree_tot += rest_duration
+                rest_duration = 0
+
+            if i_elt.tie:
+
+                if i_elt.tie.type == "start":
+                    tie_note = i_elt
+                elif i_elt.tie.type == "continue":
+                    tie_note.quarterLength += i_elt.quarterLength
+                else:
+                    tie_note.quarterLength += i_elt.quarterLength
+                    hauteurs.append(tie_note.pitch.midi)
+                    durees.append(tie_note.quarterLength)
+                    duree_tot += tie_note.quarterLength
+            else:
+                hauteurs.append(i_elt.pitch.midi)
+                durees.append(i_elt.quarterLength)
+                duree_tot += i_elt.quarterLength
+
+    if rest_duration != 0:
+        hauteurs.append(0)
+        durees.append(rest_duration)
+        duree_tot += rest_duration
+
+    return hauteurs, durees, duree_tot
+
+
 def proportions_transitions(seq):
     """
 
