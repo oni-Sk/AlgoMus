@@ -37,65 +37,17 @@ def plot_2_subsequences(x1, y1, x2, y2):
     plt.show()
 
 
-def interpolation_silence(h, hauteurs, taille):
+def interpolation_silence(hauteurs, i, taille):
 
-    return 0
-
-
-def diffs_poids_silences(hauteurs1, durees1, hauteurs2, durees2):
-    """
-    Avec interpolation des silence
-    """
-    i1, i2 = 0, 0
-    diffs, poids = list(), list()
-
-    taille1, taille2 = len(hauteurs1), len(hauteurs2)
-    tmp_poids = 0
-
-    while i1 < taille1 and i2 < taille2:
-
-        h1, h2 = hauteurs1[i1], hauteurs2[i2]
-
-        if h1 == 0:
-            h1 = interpolation_silence(h1, hauteurs1, i1, taille1)
-        if h2 == 0:
-            h2 = interpolation_silence(h2, hauteurs2, i2, taille2)
-
-        diffs.append(h1 - h2)
-
-        if durees1[i1] < durees2[i2]:
-            poids.append(durees1[i1] - tmp_poids)
-            tmp_poids = durees1[i1]
-            i1 += 1
-        elif x1[i1] > x2[i2]:
-            weights.append(x2[i2] - tmp_w)
-            tmp_w = x2[i2]
-            i2 += 1
-        else:
-            weights.append(x1[i1] - tmp_w)
-            tmp_w = x1[i1]
-            i1 += 1
-            i2 += 1
-
-    return diffs, poids
-
-
-def pitch_transposition(y, value):
-
-    y_res = [y_i + value for y_i in y]
-
-    return y_res
-
-
-def area_seq_functions(diffs, weights):
-
-    area = 0
-
-    for i in range(len(diffs)):
-
-        area += abs(diffs[i]) * weights[i]
-
-    return area
+    if i == 0:
+        #Silence au début du bloc
+        return hauteurs[1]
+    elif i == taille - 1:
+        #Silence à la fin du bloc
+        return hauteurs[-2]
+    else:
+        #Silence entre deux notes
+        return (hauteurs[i - 1] + hauteurs[i + 1]) / 2
 
 
 def weighted_median(diffs, weights):
@@ -113,6 +65,91 @@ def weighted_median(diffs, weights):
 
     return sorted_data[min(np.searchsorted(cumul_sw, 0.5, 'left'),
                            np.searchsorted(cumul_sw, 0.5, 'right'))]
+
+
+def distance_L1(hauteurs1, durees1, hauteurs2, durees2):
+    """
+    Avec interpolation des silence
+    hsplit, hauteurs après découpage des rectangles
+    i_silences indice des silences dans h_split
+    """
+    i1, i2 = 0, 0
+    diffs, poids = list(), list()
+
+    h_split1, h_split2 = list(), list()
+    i_silences1, i_silences2 = list(), list()
+
+    taille1, taille2 = len(hauteurs1), len(hauteurs2)
+    avancement_1, avancement_2 = 0, 0
+
+    while i1 < taille1 and i2 < taille2:
+
+        #Calcul différence des hauteurs
+        h_split1[i1 + i2], h_split2[i1 + i2] = hauteurs1[i1], hauteurs2[i2]
+
+        #Si silence on interpole
+        if hauteurs1[i1] == 0:
+            h_split1[i1 + i2] = interpolation_silence(hauteurs1, i1, taille1)
+            i_silences1.append(i1 + i2)
+        if hauteurs1[i1] == 0:
+            h_split2[i1 + i2] = interpolation_silence(hauteurs2, i2, taille2)
+            i_silences2.append(i1 + i2)
+
+        diffs.append(hauteurs1[i1] - hauteurs2[i2])
+
+        #Calcul combien de temps la différence de hauteurs se poursuit
+        if durees1[i1] - avancement_1 < durees2[i2] - avancement_2:
+            poids.append(durees1[i1] - avancement_1)
+            avancement_2 += durees1[i1] - avancement_1
+            avancement_1 = 0
+            i1 += 1
+        elif durees1[i1] - avancement_1 > durees2[i2] - avancement_2:
+            poids.append(durees2[i2] - avancement_2)
+            avancement_1 += durees2[i2] - avancement_2
+            avancement_2 = 0
+            i2 += 1
+        else: #durees
+            poids.append(durees1[i1] - avancement_1)
+            avancement_1, avancement_2 = 0, 0
+            i1 += 1
+            i2 += 1
+
+    #Calcul de la transposition optimale
+    transpo = weighted_median(diffs, poids)
+
+    #Ajustement des silences et calcul de la somme des aires des rectangles
+    res = abs(h_split1[0] - (h_split2[0] + transpo)) * poids[0] +\
+          abs(h_split1[-1] - (h_split2[-1] + transpo)) * poids[-1]
+
+    is1, is2 = 0, 0
+    for i in range(1, len(h_split1) - 1):
+        if i == i_silences1[is1] and i == i_silences2[is2]:
+
+            res += poids[i] * \
+                   min(abs(h_split1[i - 1] - (h_split2[i - 1] + transpo)),
+                       abs(h_split1[i + 1] - (h_split2[i + 1] + transpo)),
+                       abs(h_split1[i - 1] - (h_split2[i + 1] + transpo)),
+                       abs(h_split1[i + 1] - (h_split2[i - 1] + transpo)))
+            is1 += 1
+            is2 += 1
+
+        elif i == i_silences1[is1] and i != i_silences2[is2]:
+
+            res += poids[i] *\
+                   min(abs(h_split1[i - 1] - (h_split2[i] + transpo)),
+                       abs(h_split1[i + 1] - (h_split2[i] + transpo)))
+            is1 += 1
+
+        elif i != i_silences1[is1] and i == i_silences2[is2]:
+
+            res += poids[i] *\
+                   min(abs(h_split1[i] - (h_split2[i + 1] + transpo)),
+                       abs(h_split1[i] - (h_split2[i - 1] + transpo)))
+            is2 += 1
+        else:
+            res += abs(h_split1[i] - (h_split2[i] + transpo)) * poids[i]
+
+    return res
 
 
 def matrice_area(seq, frag):
