@@ -1,6 +1,7 @@
 import music21
 import matplotlib.pyplot as plt
 import numpy as np
+import math
 
 import ioMelodie
 
@@ -35,6 +36,11 @@ def plot_2_subsequences(x1, y1, x2, y2):
         #plt.axvline(x2[i - 1], ymin=y2[i - 1], ymax=y2[i], color=color2)
 
     plt.show()
+
+
+def norm(durees, duree_tot):
+
+    return [di / duree_tot for di in durees]
 
 
 def interpolation_silence(hauteurs, i, taille):
@@ -73,7 +79,7 @@ def distance_L1(hauteurs1, durees1, hauteurs2, durees2):
     hsplit, hauteurs après découpage des rectangles
     i_silences indice des silences dans h_split
     """
-    i1, i2 = 0, 0
+    i1, i2, i_split = 0, 0, 0
     diffs, poids = list(), list()
 
     h_split1, h_split2 = list(), list()
@@ -85,15 +91,16 @@ def distance_L1(hauteurs1, durees1, hauteurs2, durees2):
     while i1 < taille1 and i2 < taille2:
 
         #Calcul différence des hauteurs
-        h_split1[i1 + i2], h_split2[i1 + i2] = hauteurs1[i1], hauteurs2[i2]
+        h_split1.append(hauteurs1[i1])
+        h_split2.append(hauteurs2[i2])
 
         #Si silence on interpole
         if hauteurs1[i1] == 0:
-            h_split1[i1 + i2] = interpolation_silence(hauteurs1, i1, taille1)
-            i_silences1.append(i1 + i2)
-        if hauteurs1[i1] == 0:
-            h_split2[i1 + i2] = interpolation_silence(hauteurs2, i2, taille2)
-            i_silences2.append(i1 + i2)
+            h_split1[i_split] = interpolation_silence(hauteurs1, i1, taille1)
+            i_silences1.append(i_split)
+        if hauteurs2[i2] == 0:
+            h_split2[i_split] = interpolation_silence(hauteurs2, i2, taille2)
+            i_silences2.append(i_split)
 
         diffs.append(hauteurs1[i1] - hauteurs2[i2])
 
@@ -114,12 +121,119 @@ def distance_L1(hauteurs1, durees1, hauteurs2, durees2):
             i1 += 1
             i2 += 1
 
+        i_split += 1
+
     #Calcul de la transposition optimale
     transpo = weighted_median(diffs, poids)
+
+    print(h_split1)
+    print(h_split2)
+    print(poids)
 
     #Ajustement des silences et calcul de la somme des aires des rectangles
     res = abs(h_split1[0] - (h_split2[0] + transpo)) * poids[0] +\
           abs(h_split1[-1] - (h_split2[-1] + transpo)) * poids[-1]
+
+    if 0 in i_silences1: i_silences1.remove(0)
+    if len(h_split1) - 1 in i_silences1: i_silences1.remove(len(h_split1) - 1)
+    if 0 in i_silences2: i_silences2.remove(0)
+    if len(h_split2) - 1 in i_silences2: i_silences2.remove(len(h_split2) - 1)
+
+    is1, is2 = 0, 0
+    for i in range(1, len(h_split1) - 1):
+
+        if i == i_silences1[is1] and i == i_silences2[is2]:
+
+            res += poids[i] * \
+                   min(abs(h_split1[i - 1] - (h_split2[i - 1] + transpo)),
+                       abs(h_split1[i + 1] - (h_split2[i + 1] + transpo)),
+                       abs(h_split1[i - 1] - (h_split2[i + 1] + transpo)),
+                       abs(h_split1[i + 1] - (h_split2[i - 1] + transpo)))
+            if is1 < len(i_silences1) - 1: is1 += 1
+            if is2 < len(i_silences2) - 1: is2 += 1
+
+        elif i == i_silences1[is1] and i != i_silences2[is2]:
+
+            res += poids[i] *\
+                   min(abs(h_split1[i - 1] - (h_split2[i] + transpo)),
+                       abs(h_split1[i + 1] - (h_split2[i] + transpo)))
+            if is1 < len(i_silences1) - 1: is1 += 1
+
+        elif i != i_silences1[is1] and i == i_silences2[is2]:
+
+            res += poids[i] *\
+                   min(abs(h_split1[i] - (h_split2[i + 1] + transpo)),
+                       abs(h_split1[i] - (h_split2[i - 1] + transpo)))
+            if is2 < len(i_silences2) - 1: is2 += 1
+        else:
+            res += abs(h_split1[i] - (h_split2[i] + transpo)) * poids[i]
+
+    return res
+
+
+def distance_L2(hauteurs1, durees1, hauteurs2, durees2):
+    """
+    Avec interpolation des silence
+    hsplit, hauteurs après découpage des rectangles
+    i_silences indice des silences dans h_split
+    """
+    i1, i2, i_split = 0, 0, 0
+    diffs, poids = list(), list()
+
+    h_split1, h_split2 = list(), list()
+    i_silences1, i_silences2 = list(), list()
+
+    taille1, taille2 = len(hauteurs1), len(hauteurs2)
+    avancement_1, avancement_2 = 0, 0
+
+    while i1 < taille1 and i2 < taille2:
+
+        #Calcul différence des hauteurs
+        h_split1.append(hauteurs1[i1])
+        h_split2.append(hauteurs2[i2])
+
+        #Si silence on interpole
+        if hauteurs1[i1] == 0:
+            h_split1[i_split] = interpolation_silence(hauteurs1, i1, taille1)
+            i_silences1.append(i_split)
+        if hauteurs2[i2] == 0:
+            h_split2[i_split] = interpolation_silence(hauteurs2, i2, taille2)
+            i_silences2.append(i_split)
+
+        diffs.append(hauteurs1[i1] - hauteurs2[i2])
+
+        #Calcul combien de temps la différence de hauteurs se poursuit
+        if durees1[i1] - avancement_1 < durees2[i2] - avancement_2:
+            poids.append(durees1[i1] - avancement_1)
+            avancement_2 += durees1[i1] - avancement_1
+            avancement_1 = 0
+            i1 += 1
+        elif durees1[i1] - avancement_1 > durees2[i2] - avancement_2:
+            poids.append(durees2[i2] - avancement_2)
+            avancement_1 += durees2[i2] - avancement_2
+            avancement_2 = 0
+            i2 += 1
+        else: #durees
+            poids.append(durees1[i1] - avancement_1)
+            avancement_1, avancement_2 = 0, 0
+            i1 += 1
+            i2 += 1
+
+        i_split += 1
+
+    #Calcul de la transposition optimale
+    transpo = 0
+    for i in range(len(diffs)):
+        transpo += poids[i] * diffs[i]
+
+    #Ajustement des silences et calcul de la somme des aires des rectangles
+    res = abs(h_split1[0] - (h_split2[0] + transpo)) * poids[0] +\
+          abs(h_split1[-1] - (h_split2[-1] + transpo)) * poids[-1]
+
+    if 0 in i_silences1: i_silences1.remove(0)
+    if len(h_split1) - 1 in i_silences1: i_silences1.remove(len(h_split1) - 1)
+    if 0 in i_silences2: i_silences2.remove(0)
+    if len(h_split2) - 1 in i_silences2: i_silences2.remove(len(h_split2) - 1)
 
     is1, is2 = 0, 0
     for i in range(1, len(h_split1) - 1):
@@ -130,26 +244,26 @@ def distance_L1(hauteurs1, durees1, hauteurs2, durees2):
                        abs(h_split1[i + 1] - (h_split2[i + 1] + transpo)),
                        abs(h_split1[i - 1] - (h_split2[i + 1] + transpo)),
                        abs(h_split1[i + 1] - (h_split2[i - 1] + transpo)))
-            is1 += 1
-            is2 += 1
+            if is1 < len(i_silences1) - 1: is1 += 1
+            if is2 < len(i_silences2) - 1: is2 += 1
 
         elif i == i_silences1[is1] and i != i_silences2[is2]:
 
             res += poids[i] *\
                    min(abs(h_split1[i - 1] - (h_split2[i] + transpo)),
                        abs(h_split1[i + 1] - (h_split2[i] + transpo)))
-            is1 += 1
+            if is1 < len(i_silences1) - 1: is1 += 1
 
         elif i != i_silences1[is1] and i == i_silences2[is2]:
 
             res += poids[i] *\
                    min(abs(h_split1[i] - (h_split2[i + 1] + transpo)),
                        abs(h_split1[i] - (h_split2[i - 1] + transpo)))
-            is2 += 1
+            if is2 < len(i_silences2) - 1: is2 += 1
         else:
             res += abs(h_split1[i] - (h_split2[i] + transpo)) * poids[i]
 
-    return res
+    return math.sqrt(res)
 
 
 def matrice_area(seq, frag):
@@ -206,6 +320,12 @@ def main_1():
 
 if __name__ == '__main__':
 
-    melodie = music21.converter.parse("/home/sonny/Documents/Stage-AlgoMus/app/data/input/Poi.mxl")
-    sequence = ioMelodie.sequence_notes_and_rests(melodie, 0)
+    melodie = music21.converter.parse("/home/sonny/Documents/Stage-AlgoMus/app/data/input/Au_clair_silences.mxl")
+    hauteurs, durees, duree_tot = ioMelodie.sequence_notes_and_rests(melodie, 0)
 
+
+    print(distance_L1(hauteurs[0:10], norm(durees[0:10], 16),
+                      hauteurs[10:21], norm(durees[10:21], 16)))
+
+    print(distance_L2(hauteurs[0:10], norm(durees[0:10], 16),
+                      hauteurs[10:21], norm(durees[10:21], 16)))
