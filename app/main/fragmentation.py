@@ -84,6 +84,8 @@ def distance_L1(hauteurs1, durees1, hauteurs2, durees2):
 
     h_split1, h_split2 = list(), list()
     i_silences1, i_silences2 = list(), list()
+    ajustement_pre1, ajustement_post1 = dict(), dict()
+    ajustement_pre2, ajustement_post2 = dict(), dict()
 
     taille1, taille2 = len(hauteurs1), len(hauteurs2)
     avancement_1, avancement_2 = 0, 0
@@ -98,11 +100,17 @@ def distance_L1(hauteurs1, durees1, hauteurs2, durees2):
         if hauteurs1[i1] == 0:
             h_split1[i_split] = interpolation_silence(hauteurs1, i1, taille1)
             i_silences1.append(i_split)
+            if i1 != 0 and i1 != (len(hauteurs1) - 1):
+                ajustement_pre1[i_split] = hauteurs1[i1 - 1]
+                ajustement_post1[i_split] = hauteurs1[i1 + 1]
         if hauteurs2[i2] == 0:
             h_split2[i_split] = interpolation_silence(hauteurs2, i2, taille2)
             i_silences2.append(i_split)
+            if i2 != 0 and i2 != (len(hauteurs2) - 1):
+                ajustement_pre2[i_split] = hauteurs2[i2 - 1]
+                ajustement_post2[i_split] = hauteurs2[i2 + 1]
 
-        diffs.append(hauteurs1[i1] - hauteurs2[i2])
+        diffs.append(h_split1[i_split] - h_split2[i_split])
 
         #Calcul combien de temps la différence de hauteurs se poursuit
         if durees1[i1] - avancement_1 < durees2[i2] - avancement_2:
@@ -126,10 +134,6 @@ def distance_L1(hauteurs1, durees1, hauteurs2, durees2):
     #Calcul de la transposition optimale
     transpo = weighted_median(diffs, poids)
 
-    print(h_split1)
-    print(h_split2)
-    print(poids)
-
     #Ajustement des silences et calcul de la somme des aires des rectangles
     res = abs(h_split1[0] - (h_split2[0] + transpo)) * poids[0] +\
           abs(h_split1[-1] - (h_split2[-1] + transpo)) * poids[-1]
@@ -145,25 +149,25 @@ def distance_L1(hauteurs1, durees1, hauteurs2, durees2):
         if i == i_silences1[is1] and i == i_silences2[is2]:
 
             res += poids[i] * \
-                   min(abs(h_split1[i - 1] - (h_split2[i - 1] + transpo)),
-                       abs(h_split1[i + 1] - (h_split2[i + 1] + transpo)),
-                       abs(h_split1[i - 1] - (h_split2[i + 1] + transpo)),
-                       abs(h_split1[i + 1] - (h_split2[i - 1] + transpo)))
+                   min(abs(ajustement_pre1[i] - (ajustement_pre2[i] + transpo)),
+                       abs(ajustement_post1[i] - (ajustement_post2[i] + transpo)),
+                       abs(ajustement_pre1[i] - (ajustement_post2[i] + transpo)),
+                       abs(ajustement_post1[i] - (ajustement_pre2[i] + transpo)))
             if is1 < len(i_silences1) - 1: is1 += 1
             if is2 < len(i_silences2) - 1: is2 += 1
 
         elif i == i_silences1[is1] and i != i_silences2[is2]:
 
             res += poids[i] *\
-                   min(abs(h_split1[i - 1] - (h_split2[i] + transpo)),
-                       abs(h_split1[i + 1] - (h_split2[i] + transpo)))
+                   min(abs(ajustement_pre1[i] - (h_split2[i] + transpo)),
+                       abs(ajustement_post1[i] - (h_split2[i] + transpo)))
             if is1 < len(i_silences1) - 1: is1 += 1
 
         elif i != i_silences1[is1] and i == i_silences2[is2]:
 
             res += poids[i] *\
-                   min(abs(h_split1[i] - (h_split2[i + 1] + transpo)),
-                       abs(h_split1[i] - (h_split2[i - 1] + transpo)))
+                   min(abs(h_split1[i] - (ajustement_pre2[i] + transpo)),
+                       abs(h_split1[i] - (ajustement_post2[i] + transpo)))
             if is2 < len(i_silences2) - 1: is2 += 1
         else:
             res += abs(h_split1[i] - (h_split2[i] + transpo)) * poids[i]
@@ -182,6 +186,8 @@ def distance_L2(hauteurs1, durees1, hauteurs2, durees2):
 
     h_split1, h_split2 = list(), list()
     i_silences1, i_silences2 = list(), list()
+    ajustement_pre1, ajustement_post1 = dict(), dict()
+    ajustement_pre2, ajustement_post2 = dict(), dict()
 
     taille1, taille2 = len(hauteurs1), len(hauteurs2)
     avancement_1, avancement_2 = 0, 0
@@ -196,11 +202,17 @@ def distance_L2(hauteurs1, durees1, hauteurs2, durees2):
         if hauteurs1[i1] == 0:
             h_split1[i_split] = interpolation_silence(hauteurs1, i1, taille1)
             i_silences1.append(i_split)
+            if i1 != 0 and i1 != (len(hauteurs1) - 1):
+                ajustement_pre1[i_split] = hauteurs1[i1 - 1]
+                ajustement_post1[i_split] = hauteurs1[i1 + 1]
         if hauteurs2[i2] == 0:
             h_split2[i_split] = interpolation_silence(hauteurs2, i2, taille2)
             i_silences2.append(i_split)
+            if i2 != 0 and i2 != (len(hauteurs2) - 1):
+                ajustement_pre2[i_split] = hauteurs2[i2 - 1]
+                ajustement_post2[i_split] = hauteurs2[i2 + 1]
 
-        diffs.append(hauteurs1[i1] - hauteurs2[i2])
+        diffs.append(h_split1[i_split] - h_split2[i_split])
 
         #Calcul combien de temps la différence de hauteurs se poursuit
         if durees1[i1] - avancement_1 < durees2[i2] - avancement_2:
@@ -227,8 +239,8 @@ def distance_L2(hauteurs1, durees1, hauteurs2, durees2):
         transpo += poids[i] * diffs[i]
 
     #Ajustement des silences et calcul de la somme des aires des rectangles
-    res = abs(h_split1[0] - (h_split2[0] + transpo)) * poids[0] +\
-          abs(h_split1[-1] - (h_split2[-1] + transpo)) * poids[-1]
+    res = (abs(h_split1[0] - (h_split2[0] + transpo)) ** 2) * poids[0] +\
+          (abs(h_split1[-1] - (h_split2[-1] + transpo)) ** 2) * poids[-1]
 
     if 0 in i_silences1: i_silences1.remove(0)
     if len(h_split1) - 1 in i_silences1: i_silences1.remove(len(h_split1) - 1)
@@ -237,31 +249,32 @@ def distance_L2(hauteurs1, durees1, hauteurs2, durees2):
 
     is1, is2 = 0, 0
     for i in range(1, len(h_split1) - 1):
+
         if i == i_silences1[is1] and i == i_silences2[is2]:
 
             res += poids[i] * \
-                   min(abs(h_split1[i - 1] - (h_split2[i - 1] + transpo)),
-                       abs(h_split1[i + 1] - (h_split2[i + 1] + transpo)),
-                       abs(h_split1[i - 1] - (h_split2[i + 1] + transpo)),
-                       abs(h_split1[i + 1] - (h_split2[i - 1] + transpo)))
+                   (min(abs(ajustement_pre1[i] - (ajustement_pre2[i] + transpo)),
+                       abs(ajustement_post1[i] - (ajustement_post2[i] + transpo)),
+                       abs(ajustement_pre1[i] - (ajustement_post2[i] + transpo)),
+                       abs(ajustement_post1[i] - (ajustement_pre2[i] + transpo))) ** 2)
             if is1 < len(i_silences1) - 1: is1 += 1
             if is2 < len(i_silences2) - 1: is2 += 1
 
         elif i == i_silences1[is1] and i != i_silences2[is2]:
 
-            res += poids[i] *\
-                   min(abs(h_split1[i - 1] - (h_split2[i] + transpo)),
-                       abs(h_split1[i + 1] - (h_split2[i] + transpo)))
+            res += poids[i] * \
+                   (min(abs(ajustement_pre1[i] - (h_split2[i] + transpo)),
+                       abs(ajustement_post1[i] - (h_split2[i] + transpo))) ** 2)
             if is1 < len(i_silences1) - 1: is1 += 1
 
         elif i != i_silences1[is1] and i == i_silences2[is2]:
 
-            res += poids[i] *\
-                   min(abs(h_split1[i] - (h_split2[i + 1] + transpo)),
-                       abs(h_split1[i] - (h_split2[i - 1] + transpo)))
+            res += poids[i] * \
+                   (min(abs(h_split1[i] - (ajustement_pre2[i] + transpo)),
+                       abs(h_split1[i] - (ajustement_post2[i] + transpo))) ** 2)
             if is2 < len(i_silences2) - 1: is2 += 1
         else:
-            res += abs(h_split1[i] - (h_split2[i] + transpo)) * poids[i]
+            res += (abs(h_split1[i] - (h_split2[i] + transpo)) ** 2) * poids[i]
 
     return math.sqrt(res)
 
@@ -320,7 +333,7 @@ def main_1():
 
 if __name__ == '__main__':
 
-    melodie = music21.converter.parse("/home/sonny/Documents/Stage-AlgoMus/app/data/input/Au_clair_silences.mxl")
+    melodie = music21.converter.parse("/home/user/Bureau/Stage-AlgoMus/app/data/input/Au_clair_silences.mxl")
     hauteurs, durees, duree_tot = ioMelodie.sequence_notes_and_rests(melodie, 0)
 
 
