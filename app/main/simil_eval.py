@@ -1,4 +1,5 @@
 import os
+import random
 import music21
 
 import ioMelodie
@@ -70,30 +71,49 @@ def eval_theme_variations_k265():
     """
     #Deux indices par clé, l'indice de début de fragment et l'indice de fin de fragment
     fragment_A = {
-        "theme": (0, 16),
+        #"theme": (0, 16),
         "v1": (55, 107),
-        "v3": (0, 0),
-        "v5": (0, 0),
-        "v7": (0, 0),
-        "v8": (0, 0)
+        "v3": (275, 321),
+        "v5": (531, 560),  # v5 : A1 (bug harmonie) - B - A2, on utilise A2
     }
     fragment_B = {
-        "theme": (16, 36),
+        #"theme": (16, 36),
         "v1": (109, 169),
-        "v3": (0, 0),
-        "v5": (0, 0),
-        "v7": (0, 0),
-        "v8": (0, 0)
+        "v3": (321, 368),
+        "v5": (503, 531),
+        "v7": (691, 739)
     }
+    duree_frag = 16
 
     # Thème et 12 Variations de Ah ! vous dirai-je maman. k265 Mozart
     k265_path = "/home/user/Bureau/Stage-AlgoMus/app/data/input/Mozart_12_Variations_on_Ah_vous_dirai-je_Maman_K.265.mxl"
     k265_name = "Mozart_12_Variations_on_Ah_vous_dirai-je_Maman_K.265"
 
-    pass
+    partition = music21.converter.parse(k265_path)
+    hauteurs, durees, duree_tot = ioMelodie.sequence_notes_and_rests(partition, 0)
+
+    print("Fragment A")
+    for cle in fragment_A:
+        print(
+            cle,
+            fragmentation.distance_L1(hauteurs[0:16], fragmentation.norm(durees[0:16], 16),
+                                      hauteurs[fragment_A[cle][0]:fragment_A[cle][1]], fragmentation.norm(durees[fragment_A[cle][0]:fragment_A[cle][1]], 16)),
+            fragmentation.distance_L2(hauteurs[0:16], fragmentation.norm(durees[0:16], 16),
+                                      hauteurs[fragment_A[cle][0]:fragment_A[cle][1]], fragmentation.norm(durees[fragment_A[cle][0]:fragment_A[cle][1]], 16))
+        )
+
+    print("Fragment B")
+    for cle in fragment_B:
+        print(
+            cle,
+            fragmentation.distance_L1(hauteurs[16:36], fragmentation.norm(durees[16:36], 16),
+                                      hauteurs[fragment_B[cle][0]:fragment_B[cle][1]], fragmentation.norm(durees[fragment_B[cle][0]:fragment_B[cle][1]], 16)),
+            fragmentation.distance_L2(hauteurs[16:36], fragmentation.norm(durees[16:36], 16),
+                                      hauteurs[fragment_B[cle][0]:fragment_B[cle][1]], fragmentation.norm(durees[fragment_B[cle][0]:fragment_B[cle][1]], 16))
+        )
 
 
-def eval_1_mutation(data_folder, nb_exp):
+def eval_1_mutation(nb_exp, hauteurs, durees, duree_tot):
     """
     Evaluation de la distance L1, L2 entre une séquence et des mutations progressives de celle-ci.
     Moyenne de la distance calculée pour l'expérience répétée plusieurs fois.
@@ -105,9 +125,37 @@ def eval_1_mutation(data_folder, nb_exp):
     :return:
     """
     # Calculer le registre de la séquence
+    h_min = min(hauteurs)
+    h_max = max(hauteurs)
 
-    pass
+    distances_L1_avg = [0] * len(hauteurs)
+    distances_L2_avg = [0] * len(hauteurs)
+    for i_exp in range(nb_exp):
 
+        # Profil de mutation
+        for i in range(1, len(hauteurs)):
+
+            # On tire i positions aléatoire
+            pos = random.sample(range(len(hauteurs)), i)
+
+            # On mute aléatoirement les positions
+            hauteurs_tmp = hauteurs.copy()
+            for i_pos in pos:
+                hauteurs_tmp[i_pos] = random.randint(h_min, h_max)
+
+            # On calcule la distance
+            distances_L1_avg[i] += fragmentation.distance_L1(
+                hauteurs, fragmentation.norm(durees, duree_tot),
+                hauteurs_tmp, fragmentation.norm(durees, duree_tot)
+            ) / nb_exp
+            distances_L2_avg[i] += fragmentation.distance_L2(
+                hauteurs, fragmentation.norm(durees, duree_tot),
+                hauteurs_tmp, fragmentation.norm(durees, duree_tot)
+            ) / nb_exp
+
+    print(distances_L1_avg)
+    print(distances_L2_avg)
+    return distances_L1_avg, distances_L2_avg
 
 def eval_2_mutation(data_folder, nb_exp):
     """
@@ -125,18 +173,17 @@ def eval_2_mutation(data_folder, nb_exp):
 
 if __name__ == '__main__':
 
-    k265_path = "/home/user/Bureau/Stage-AlgoMus/app/data/input/Mozart_12_Variations_on_Ah_vous_dirai-je_Maman_K.265.mxl"
+    path = "/home/user/Bureau/Stage-AlgoMus/app/data/input/Mozart_12_Variations_on_Ah_vous_dirai-je_Maman_K.265.mxl"
+    #path = "/home/user/Bureau/Stage-AlgoMus/app/data/input/inventions/J.S._Bach_Invention_No._5_in_E_Flat_Major.mxl"
 
-    partition = music21.converter.parse(k265_path)
+    partition = music21.converter.parse(path)
     md_hauteurs, md_durees, md_duree_tot = ioMelodie.sequence_notes_and_rests(partition, 0)
     #mg_hauteurs, mg_durees, mg_duree_tot = ioMelodie.sequence_notes_and_rests(partition, 1)
 
-    print(md_hauteurs[55:107])
-    print(md_durees[55:107])
-    print("#")
-    print(md_hauteurs[109:169])
-    print(md_durees[109:169])
-    print("#")
+    #print(md_hauteurs[635:791])
+    #print(md_durees[635:691])
 
     #eval_intra_inventions()
     #eval_inter_inventions()
+    #eval_theme_variations_k265()
+    eval_1_mutation(50, md_hauteurs[55:107], md_durees[55:107], 16)
