@@ -71,13 +71,13 @@ def eval_theme_variations_k265():
     """
     #Deux indices par clé, l'indice de début de fragment et l'indice de fin de fragment
     fragment_A = {
-        #"theme": (0, 16),
+        "theme": (0, 16),
         "v1": (55, 107),
         "v3": (275, 321),
         "v5": (531, 560),  # v5 : A1 (bug harmonie) - B - A2, on utilise A2
     }
     fragment_B = {
-        #"theme": (16, 36),
+        "theme": (16, 36),
         "v1": (109, 169),
         "v3": (321, 368),
         "v5": (503, 531),
@@ -93,24 +93,42 @@ def eval_theme_variations_k265():
     hauteurs, durees, duree_tot = ioMelodie.sequence_notes_and_rests(partition, 0)
 
     print("Fragment A")
-    for cle in fragment_A:
-        print(
-            cle,
-            fragmentation.distance_L1(hauteurs[0:16], fragmentation.norm(durees[0:16], 16),
-                                      hauteurs[fragment_A[cle][0]:fragment_A[cle][1]], fragmentation.norm(durees[fragment_A[cle][0]:fragment_A[cle][1]], 16)),
-            fragmentation.distance_L2(hauteurs[0:16], fragmentation.norm(durees[0:16], 16),
-                                      hauteurs[fragment_A[cle][0]:fragment_A[cle][1]], fragmentation.norm(durees[fragment_A[cle][0]:fragment_A[cle][1]], 16))
-        )
+    cles = list(fragment_A.keys())
+    for i_cle in range(len(cles)):
+
+        print(cles[i_cle])
+        for j_cle in range(i_cle + 1, len(cles)):
+
+            print(
+                cles[j_cle],
+                fragmentation.distance_L1(hauteurs[fragment_A[cles[i_cle]][0]:fragment_A[cles[i_cle]][1]],
+                                          fragmentation.norm(durees[fragment_A[cles[i_cle]][0]:fragment_A[cles[i_cle]][1]], 16),
+                                          hauteurs[fragment_A[cles[j_cle]][0]:fragment_A[cles[j_cle]][1]],
+                                          fragmentation.norm(durees[fragment_A[cles[j_cle]][0]:fragment_A[cles[j_cle]][1]], 16)),
+                fragmentation.distance_L2(hauteurs[fragment_A[cles[i_cle]][0]:fragment_A[cles[i_cle]][1]],
+                                          fragmentation.norm(durees[fragment_A[cles[i_cle]][0]:fragment_A[cles[i_cle]][1]], 16),
+                                          hauteurs[fragment_A[cles[j_cle]][0]:fragment_A[cles[j_cle]][1]],
+                                          fragmentation.norm(durees[fragment_A[cles[j_cle]][0]:fragment_A[cles[j_cle]][1]], 16))
+            )
 
     print("Fragment B")
-    for cle in fragment_B:
-        print(
-            cle,
-            fragmentation.distance_L1(hauteurs[16:36], fragmentation.norm(durees[16:36], 16),
-                                      hauteurs[fragment_B[cle][0]:fragment_B[cle][1]], fragmentation.norm(durees[fragment_B[cle][0]:fragment_B[cle][1]], 16)),
-            fragmentation.distance_L2(hauteurs[16:36], fragmentation.norm(durees[16:36], 16),
-                                      hauteurs[fragment_B[cle][0]:fragment_B[cle][1]], fragmentation.norm(durees[fragment_B[cle][0]:fragment_B[cle][1]], 16))
-        )
+    cles = list(fragment_B.keys())
+    for i_cle in range(len(cles)):
+
+        print(cles[i_cle])
+        for j_cle in range(i_cle + 1, len(cles)):
+
+            print(
+                cles[j_cle],
+                fragmentation.distance_L1(hauteurs[fragment_B[cles[i_cle]][0]:fragment_B[cles[i_cle]][1]],
+                                          fragmentation.norm(durees[fragment_B[cles[i_cle]][0]:fragment_B[cles[i_cle]][1]], 16),
+                                          hauteurs[fragment_B[cles[j_cle]][0]:fragment_B[cles[j_cle]][1]],
+                                          fragmentation.norm(durees[fragment_B[cles[j_cle]][0]:fragment_B[cles[j_cle]][1]], 16)),
+                fragmentation.distance_L2(hauteurs[fragment_B[cles[i_cle]][0]:fragment_B[cles[i_cle]][1]],
+                                          fragmentation.norm(durees[fragment_B[cles[i_cle]][0]:fragment_B[cles[i_cle]][1]], 16),
+                                          hauteurs[fragment_B[cles[j_cle]][0]:fragment_B[cles[j_cle]][1]],
+                                          fragmentation.norm(durees[fragment_B[cles[j_cle]][0]:fragment_B[cles[j_cle]][1]], 16))
+            )
 
 
 def eval_1_mutation(nb_exp, hauteurs, durees, duree_tot):
