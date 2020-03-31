@@ -2,6 +2,11 @@ import os
 import random
 import music21
 
+from matplotlib import pyplot as plt
+import matplotlib.ticker as mtick
+import matplotlib.lines as mlines
+import numpy as np
+
 import ioMelodie
 import fragmentation
 
@@ -12,7 +17,7 @@ def eval_intra_inventions():
     :return:
     """
     # Inventions de JS. Bach
-    inventions_folder = "/home/user/Bureau/Stage-AlgoMus/app/data/input/simil_inv/"
+    inventions_folder = "/home/user/Documents/Stage-AlgoMus/app/data/input/simil_inv/"
 
     inventions_paths = [os.path.join(inventions_folder, f) for f in os.listdir(inventions_folder)]
     inventions_names = [f[:-4] for f in os.listdir(inventions_folder)]
@@ -37,7 +42,7 @@ def eval_inter_inventions():
     :return:
     """
     # Inventions de JS. Bach
-    inventions_folder = "/home/user/Bureau/Stage-AlgoMus/app/data/input/simil_inv/"
+    inventions_folder = "/home/user/Documents/Stage-AlgoMus/app/data/input/simil_inv/"
 
     inventions_paths = [os.path.join(inventions_folder, f) for f in os.listdir(inventions_folder)]
     inventions_names = [f[:-4] for f in os.listdir(inventions_folder)]
@@ -86,7 +91,7 @@ def eval_theme_variations_k265():
     duree_frag = 16
 
     # Thème et 12 Variations de Ah ! vous dirai-je maman. k265 Mozart
-    k265_path = "/home/user/Bureau/Stage-AlgoMus/app/data/input/Mozart_12_Variations_on_Ah_vous_dirai-je_Maman_K.265.mxl"
+    k265_path = "/home/user/Documents/Stage-AlgoMus/app/data/input/Mozart_12_Variations_on_Ah_vous_dirai-je_Maman_K.265.mxl"
     k265_name = "Mozart_12_Variations_on_Ah_vous_dirai-je_Maman_K.265"
 
     partition = music21.converter.parse(k265_path)
@@ -131,7 +136,7 @@ def eval_theme_variations_k265():
             )
 
 
-def eval_1_mutation(nb_exp, hauteurs, durees, duree_tot):
+def eval_mutation(nb_exp, hauteurs, durees, duree_tot):
     """
     Evaluation de la distance L1, L2 entre une séquence et des mutations progressives de celle-ci.
     Moyenne de la distance calculée pour l'expérience répétée plusieurs fois.
@@ -171,37 +176,107 @@ def eval_1_mutation(nb_exp, hauteurs, durees, duree_tot):
                 hauteurs_tmp, fragmentation.norm(durees, duree_tot)
             ) / nb_exp
 
-    print(distances_L1_avg)
-    print(distances_L2_avg)
+
     return distances_L1_avg, distances_L2_avg
 
-def eval_2_mutation(data_folder, nb_exp):
-    """
-    Evaluation de la distance L1, L2 entre une séquence et des mutations progressives de celle-ci.
-    Moyenne de la distance calculée pour l'expérience répétée plusieurs fois.
 
-    Profil de mutation 2 :
-        Possiblement changer les durées
-        Possiblement ajouter ou supprimer des notes
-        Possiblement permuter deux notes : changer la structure
+def main():
+    """
+
     :return:
     """
-    pass
+    nb_exp = 50
+    output_path = "/home/user/Documents/Stage-AlgoMus/app/data/output/simil_eval/"
+
+    # Inventions de Bach
+
+
+    inventions_folder = "/home/user/Documents/Stage-AlgoMus/app/data/input/simil_inv/"
+
+    inventions_paths = [os.path.join(inventions_folder, f) for f in os.listdir(inventions_folder)]
+    inventions_names = [f[:-4] for f in os.listdir(inventions_folder)]
+
+    for i in range(len(inventions_paths)):
+
+        partition = music21.converter.parse(inventions_paths[i])
+
+        for main in range(2):
+
+            hauteurs, durees, duree_tot = ioMelodie.sequence_notes_and_rests(partition, main)
+            name = "MD" if main == 0 else "MG"
+
+            l1, l2 = eval_mutation(nb_exp, hauteurs, durees, duree_tot)
+            nb_notes = len(hauteurs)
+
+            t = range(1, nb_notes + 1)
+
+            fig, ax = plt.subplots()
+            ax.xaxis.set_major_formatter(mtick.PercentFormatter(nb_notes))
+
+            ax.plot(t, l1, 'r')
+            ax.plot(t, l2, 'b')
+
+            ax.set(xlabel='Pourcentage de notes mutées', ylabel='Distance', title=(name + "_" + inventions_names[i]))
+            red_line = mlines.Line2D([], [], color='red', label='L1')
+            blue_line = mlines.Line2D([], [], color='blue', label='L2')
+            plt.legend(handles=[red_line, blue_line])
+
+            fig.savefig(output_path + name + "_" + inventions_names[i] + ".png")
+            plt.close(fig)
+
+    # Mozart : Thème et douze variations de "Ah ! vous dirai-je, maman"
+
+    k265_path = "/home/user/Documents/Stage-AlgoMus/app/data/input/Mozart_12_Variations_on_Ah_vous_dirai-je_Maman_K.265.mxl"
+
+    partition = music21.converter.parse(k265_path)
+    md_hauteurs, md_durees, md_duree_tot = ioMelodie.sequence_notes_and_rests(partition, 0)
+
+    # Deux indices par clé, l'indice de début de fragment et l'indice de fin de fragment
+    fragment_A = {
+        "theme": (0, 16),
+        "variation1": (55, 107),
+        "variation3": (275, 321),
+        "variation5": (531, 560),  # v5 : A1 (bug harmonie) - B - A2, on utilise A2
+    }
+    fragment_B = {
+        "theme": (16, 36),
+        "variation1": (109, 169),
+        "variation3": (321, 368),
+        "variation5": (503, 531),
+        "variation7": (691, 739)
+    }
+    fragments = [fragment_A, fragment_B]
+    name = "0"
+    duree_frag = 16
+
+    for fragment in fragments:
+
+        name = "A" if name == "0" else "B"
+        cles = list(fragment.keys())
+        for i_cle in range(len(cles)):
+
+            l1, l2 = eval_mutation(nb_exp, md_hauteurs[fragment[cles[i_cle]][0]:fragment[cles[i_cle]][1]],
+                                       md_durees[fragment[cles[i_cle]][0]:fragment[cles[i_cle]][1]],
+                                   duree_frag)
+            nb_notes = len(md_hauteurs[fragment[cles[i_cle]][0]:fragment[cles[i_cle]][1]])
+
+            t = range(1, nb_notes + 1)
+
+            fig, ax = plt.subplots()
+            ax.xaxis.set_major_formatter(mtick.PercentFormatter(nb_notes))
+
+            ax.plot(t, l1, 'r')
+            ax.plot(t, l2, 'b')
+
+            ax.set(xlabel='Pourcentage de notes mutées', ylabel='Distance', title=(name + "_" + cles[i_cle]))
+            red_line = mlines.Line2D([], [], color='red', label='L1')
+            blue_line = mlines.Line2D([], [], color='blue', label='L2')
+            plt.legend(handles=[red_line, blue_line])
+
+            fig.savefig(output_path + name + "_" + cles[i_cle] + ".png")
+            plt.close(fig)
 
 
 if __name__ == '__main__':
 
-    path = "/home/user/Bureau/Stage-AlgoMus/app/data/input/Mozart_12_Variations_on_Ah_vous_dirai-je_Maman_K.265.mxl"
-    #path = "/home/user/Bureau/Stage-AlgoMus/app/data/input/inventions/J.S._Bach_Invention_No._5_in_E_Flat_Major.mxl"
-
-    partition = music21.converter.parse(path)
-    md_hauteurs, md_durees, md_duree_tot = ioMelodie.sequence_notes_and_rests(partition, 0)
-    #mg_hauteurs, mg_durees, mg_duree_tot = ioMelodie.sequence_notes_and_rests(partition, 1)
-
-    #print(md_hauteurs[635:791])
-    #print(md_durees[635:691])
-
-    #eval_intra_inventions()
-    #eval_inter_inventions()
-    #eval_theme_variations_k265()
-    eval_1_mutation(50, md_hauteurs[55:107], md_durees[55:107], 16)
+    main()
