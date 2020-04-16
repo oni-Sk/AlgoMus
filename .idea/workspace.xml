@@ -2,7 +2,20 @@
 <project version="4">
   <component name="ChangeListManager">
     <list default="true" id="b6abc84e-d60b-435c-a445-9ff1c7623769" name="Default Changelist" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/data/output/simil_eval/A_theme.png" beforeDir="false" afterPath="$PROJECT_DIR$/app/data/output/simil_eval/A_theme.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/data/output/simil_eval/A_variation1.png" beforeDir="false" afterPath="$PROJECT_DIR$/app/data/output/simil_eval/A_variation1.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/data/output/simil_eval/A_variation3.png" beforeDir="false" afterPath="$PROJECT_DIR$/app/data/output/simil_eval/A_variation3.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/data/output/simil_eval/A_variation5.png" beforeDir="false" afterPath="$PROJECT_DIR$/app/data/output/simil_eval/A_variation5.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/data/output/simil_eval/B_theme.png" beforeDir="false" afterPath="$PROJECT_DIR$/app/data/output/simil_eval/B_theme.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/data/output/simil_eval/B_variation1.png" beforeDir="false" afterPath="$PROJECT_DIR$/app/data/output/simil_eval/B_variation1.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/data/output/simil_eval/B_variation3.png" beforeDir="false" afterPath="$PROJECT_DIR$/app/data/output/simil_eval/B_variation3.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/data/output/simil_eval/B_variation5.png" beforeDir="false" afterPath="$PROJECT_DIR$/app/data/output/simil_eval/B_variation5.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/data/output/simil_eval/B_variation7.png" beforeDir="false" afterPath="$PROJECT_DIR$/app/data/output/simil_eval/B_variation7.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/main/fragmentation.py" beforeDir="false" afterPath="$PROJECT_DIR$/app/main/distance.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/app/main/simil_eval.py" beforeDir="false" afterPath="$PROJECT_DIR$/app/main/simil_eval.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/main/simil_mutation.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/venv/pip-selfcheck.json" beforeDir="false" afterPath="$PROJECT_DIR$/venv/pip-selfcheck.json" afterDir="false" />
     </list>
     <option name="EXCLUDED_CONVERTED_TO_IGNORED" value="true" />
     <option name="SHOW_DIALOG" value="false" />
@@ -11,20 +24,19 @@
     <option name="LAST_RESOLUTION" value="IGNORE" />
   </component>
   <component name="FileEditorManager">
-    <leaf>
-      <file pinned="false" current-in-tab="true">
-        <entry file="file://$PROJECT_DIR$/app/main/simil_eval.py">
-          <provider selected="true" editor-type-id="text-editor">
-            <state relative-caret-position="-337">
-              <caret line="187" column="15" selection-start-line="187" selection-start-column="15" selection-end-line="187" selection-end-column="15" />
-              <folding>
-                <element signature="e#0#9#0" expanded="true" />
-              </folding>
-            </state>
-          </provider>
-        </entry>
-      </file>
-    </leaf>
+    <leaf SIDE_TABS_SIZE_LIMIT_KEY="375" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="FindInProjectRecents">
+    <findStrings>
+      <find>fragmentation</find>
+    </findStrings>
   </component>
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
@@ -33,6 +45,7 @@
     <option name="CHANGED_PATHS">
       <list>
         <option value="$PROJECT_DIR$/app/main/simil_eval.py" />
+        <option value="$PROJECT_DIR$/app/main/metriques_cluster.py" />
       </list>
     </option>
   </component>
@@ -47,6 +60,7 @@
       <foldersAlwaysOnTop value="true" />
     </navigator>
     <panes>
+      <pane id="Scope" />
       <pane id="ProjectPane">
         <subPane>
           <expand>
@@ -70,13 +84,6 @@
               <item name="Stage-AlgoMus" type="462c0819:PsiDirectoryNode" />
               <item name="app" type="462c0819:PsiDirectoryNode" />
               <item name="data" type="462c0819:PsiDirectoryNode" />
-              <item name="input" type="462c0819:PsiDirectoryNode" />
-            </path>
-            <path>
-              <item name="Stage-AlgoMus" type="b2602c69:ProjectViewProjectNode" />
-              <item name="Stage-AlgoMus" type="462c0819:PsiDirectoryNode" />
-              <item name="app" type="462c0819:PsiDirectoryNode" />
-              <item name="data" type="462c0819:PsiDirectoryNode" />
               <item name="output" type="462c0819:PsiDirectoryNode" />
             </path>
             <path>
@@ -85,7 +92,7 @@
               <item name="app" type="462c0819:PsiDirectoryNode" />
               <item name="data" type="462c0819:PsiDirectoryNode" />
               <item name="output" type="462c0819:PsiDirectoryNode" />
-              <item name="simil_eval" type="462c0819:PsiDirectoryNode" />
+              <item name="metriques_cluster" type="462c0819:PsiDirectoryNode" />
             </path>
             <path>
               <item name="Stage-AlgoMus" type="b2602c69:ProjectViewProjectNode" />
@@ -97,7 +104,6 @@
           <select />
         </subPane>
       </pane>
-      <pane id="Scope" />
     </panes>
   </component>
   <component name="PropertiesComponent">
@@ -116,7 +122,28 @@
       </list>
     </option>
   </component>
-  <component name="RunManager">
+  <component name="RunManager" selected="Python.metriques_cluster">
+    <configuration name="metriques_cluster" type="PythonConfigurationType" factoryName="Python" temporary="true">
+      <module name="Stage-AlgoMus" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/app/main" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/app/main/metriques_cluster.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
     <configuration name="simil_eval" type="PythonConfigurationType" factoryName="Python" temporary="true">
       <module name="Stage-AlgoMus" />
       <option name="INTERPRETER_OPTIONS" value="" />
@@ -140,6 +167,7 @@
     </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="Python.metriques_cluster" />
         <item itemvalue="Python.simil_eval" />
       </list>
     </recent_temporary>
@@ -160,11 +188,11 @@
   <component name="ToolWindowManager">
     <frame x="-3" y="31" width="1926" height="1052" extended-state="6" />
     <layout>
-      <window_info id="Favorites" side_tool="true" />
-      <window_info content_ui="combo" id="Project" order="0" weight="0.27408993" />
+      <window_info content_ui="combo" id="Project" order="0" visible="true" weight="0.1761242" />
       <window_info id="Structure" order="1" side_tool="true" weight="0.25" />
+      <window_info id="Favorites" order="2" side_tool="true" />
       <window_info anchor="bottom" id="Version Control" order="0" />
-      <window_info anchor="bottom" id="Python Console" order="1" />
+      <window_info anchor="bottom" id="Python Console" order="1" weight="0.32928178" />
       <window_info anchor="bottom" id="Terminal" order="2" />
       <window_info anchor="bottom" id="Event Log" order="3" side_tool="true" />
       <window_info anchor="bottom" id="Message" order="4" />
@@ -176,14 +204,26 @@
       <window_info anchor="right" id="Commander" internal_type="SLIDING" order="0" type="SLIDING" weight="0.4" />
       <window_info anchor="right" id="Ant Build" order="1" weight="0.25" />
       <window_info anchor="right" content_ui="combo" id="Hierarchy" order="2" weight="0.25" />
-      <window_info anchor="right" id="Run" order="3" weight="0.31477517" />
+      <window_info anchor="right" id="Run" order="3" weight="0.35813704" />
     </layout>
   </component>
   <component name="editorHistoryManager">
-    <entry file="file://$PROJECT_DIR$/app/data/output/simil_eval/B_theme.png">
+    <entry file="file://$PROJECT_DIR$/app/data/output/simil_eval/MD_J.S._Bach_Invention_No._8_in_F_Major.png">
+      <provider selected="true" editor-type-id="images" />
+    </entry>
+    <entry file="file://$PROJECT_DIR$/app/data/output/simil_eval/A_theme.png">
+      <provider selected="true" editor-type-id="images" />
+    </entry>
+    <entry file="file://$PROJECT_DIR$/app/data/output/simil_eval/A_variation1.png">
+      <provider selected="true" editor-type-id="images" />
+    </entry>
+    <entry file="file://$PROJECT_DIR$/app/data/output/simil_eval/A_variation3.png">
       <provider selected="true" editor-type-id="images" />
     </entry>
     <entry file="file://$PROJECT_DIR$/app/data/output/simil_eval/A_variation5.png">
+      <provider selected="true" editor-type-id="images" />
+    </entry>
+    <entry file="file://$PROJECT_DIR$/app/data/output/simil_eval/B_theme.png">
       <provider selected="true" editor-type-id="images" />
     </entry>
     <entry file="file://$PROJECT_DIR$/app/data/output/simil_eval/B_variation1.png">
@@ -198,25 +238,89 @@
     <entry file="file://$PROJECT_DIR$/app/data/output/simil_eval/B_variation7.png">
       <provider selected="true" editor-type-id="images" />
     </entry>
-    <entry file="file://$PROJECT_DIR$/app/data/output/simil_eval/A_variation1.png">
+    <entry file="file://$PROJECT_DIR$/app/main/simil_mutation.py">
+      <provider selected="true" editor-type-id="text-editor">
+        <state>
+          <folding>
+            <element signature="e#0#14#0" expanded="true" />
+          </folding>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/app/main/parcours.py">
+      <provider selected="true" editor-type-id="text-editor">
+        <state>
+          <folding>
+            <element signature="e#0#13#0" expanded="true" />
+          </folding>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/app/main/corpus.py">
+      <provider selected="true" editor-type-id="text-editor">
+        <state>
+          <caret selection-end-column="6" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/app/main/resolution.py">
+      <provider selected="true" editor-type-id="text-editor" />
+    </entry>
+    <entry file="file://$PROJECT_DIR$/app/main/distance.py">
+      <provider selected="true" editor-type-id="text-editor">
+        <state>
+          <folding>
+            <element signature="e#0#14#0" expanded="true" />
+          </folding>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/app/main/frag.py">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="2046">
+          <caret line="93" column="32" lean-forward="true" selection-start-line="93" selection-start-column="32" selection-end-line="93" selection-end-column="32" />
+          <folding>
+            <element signature="e#0#14#0" expanded="true" />
+          </folding>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/app/main/ioMelodie.py">
+      <provider selected="true" editor-type-id="text-editor">
+        <state>
+          <folding>
+            <element signature="e#0#21#0" expanded="true" />
+          </folding>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/app/data/output/metriques_cluster/test.png">
       <provider selected="true" editor-type-id="images" />
     </entry>
-    <entry file="file://$PROJECT_DIR$/app/data/output/simil_eval/A_variation3.png">
-      <provider selected="true" editor-type-id="images" />
+    <entry file="file://$PROJECT_DIR$/app/main/metriques_cluster.py">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="341">
+          <caret line="89" lean-forward="true" selection-start-line="89" selection-end-line="89" />
+          <folding>
+            <element signature="e#0#18#0" expanded="true" />
+          </folding>
+        </state>
+      </provider>
     </entry>
-    <entry file="file://$PROJECT_DIR$/app/data/output/simil_eval/A_theme.png">
-      <provider selected="true" editor-type-id="images" />
-    </entry>
-    <entry file="file://$PROJECT_DIR$/app/data/output/simil_eval/MD_J.S._Bach_Invention_No._8_in_F_Major.png">
-      <provider selected="true" editor-type-id="images" />
+    <entry file="file://$PROJECT_DIR$/app/main/main.py">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="499">
+          <caret line="114" column="16" selection-start-line="114" selection-start-column="16" selection-end-line="121" selection-end-column="61" />
+          <folding>
+            <element signature="e#0#17#0" expanded="true" />
+          </folding>
+        </state>
+      </provider>
     </entry>
     <entry file="file://$PROJECT_DIR$/app/main/simil_eval.py">
       <provider selected="true" editor-type-id="text-editor">
-        <state relative-caret-position="-337">
-          <caret line="187" column="15" selection-start-line="187" selection-start-column="15" selection-end-line="187" selection-end-column="15" />
-          <folding>
-            <element signature="e#0#9#0" expanded="true" />
-          </folding>
+        <state relative-caret-position="-4620">
+          <caret line="6" column="28" selection-start-line="6" selection-end-line="7" />
         </state>
       </provider>
     </entry>

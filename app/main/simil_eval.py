@@ -8,7 +8,7 @@ import matplotlib.lines as mlines
 import numpy as np
 
 import ioMelodie
-import fragmentation
+import distance
 
 
 def eval_intra_inventions():
@@ -30,10 +30,10 @@ def eval_intra_inventions():
 
         print(inventions_names[i])
         print(
-            fragmentation.distance_L1(md_hauteurs, fragmentation.norm(md_durees, md_duree_tot),
-                                      mg_hauteurs, fragmentation.norm(mg_durees, mg_duree_tot)),
-            fragmentation.distance_L2(md_hauteurs, fragmentation.norm(md_durees, md_duree_tot),
-                                      mg_hauteurs, fragmentation.norm(mg_durees, mg_duree_tot))
+            distance.distance_L1(md_hauteurs, distance.norm(md_durees, md_duree_tot),
+                                      mg_hauteurs, distance.norm(mg_durees, mg_duree_tot)),
+            distance.distance_L2(md_hauteurs, distance.norm(md_durees, md_duree_tot),
+                                      mg_hauteurs, distance.norm(mg_durees, mg_duree_tot))
         )
 
 def eval_inter_inventions():
@@ -61,10 +61,10 @@ def eval_inter_inventions():
 
             print(
                 inventions_names[j],
-                fragmentation.distance_L1(p1_hauteurs, fragmentation.norm(p1_durees, p1_duree_tot),
-                                          p2_hauteurs, fragmentation.norm(p2_durees, p2_duree_tot)),
-                fragmentation.distance_L2(p1_hauteurs, fragmentation.norm(p1_durees, p1_duree_tot),
-                                          p2_hauteurs, fragmentation.norm(p2_durees, p2_duree_tot))
+                distance.distance_L1(p1_hauteurs, distance.norm(p1_durees, p1_duree_tot),
+                                          p2_hauteurs, distance.norm(p2_durees, p2_duree_tot)),
+                distance.distance_L2(p1_hauteurs, distance.norm(p1_durees, p1_duree_tot),
+                                          p2_hauteurs, distance.norm(p2_durees, p2_duree_tot))
             )
 
 
@@ -106,14 +106,14 @@ def eval_theme_variations_k265():
 
             print(
                 cles[j_cle],
-                fragmentation.distance_L1(hauteurs[fragment_A[cles[i_cle]][0]:fragment_A[cles[i_cle]][1]],
-                                          fragmentation.norm(durees[fragment_A[cles[i_cle]][0]:fragment_A[cles[i_cle]][1]], 16),
+                distance.distance_L1(hauteurs[fragment_A[cles[i_cle]][0]:fragment_A[cles[i_cle]][1]],
+                                          distance.norm(durees[fragment_A[cles[i_cle]][0]:fragment_A[cles[i_cle]][1]], 16),
                                           hauteurs[fragment_A[cles[j_cle]][0]:fragment_A[cles[j_cle]][1]],
-                                          fragmentation.norm(durees[fragment_A[cles[j_cle]][0]:fragment_A[cles[j_cle]][1]], 16)),
-                fragmentation.distance_L2(hauteurs[fragment_A[cles[i_cle]][0]:fragment_A[cles[i_cle]][1]],
-                                          fragmentation.norm(durees[fragment_A[cles[i_cle]][0]:fragment_A[cles[i_cle]][1]], 16),
+                                          distance.norm(durees[fragment_A[cles[j_cle]][0]:fragment_A[cles[j_cle]][1]], 16)),
+                distance.distance_L2(hauteurs[fragment_A[cles[i_cle]][0]:fragment_A[cles[i_cle]][1]],
+                                          distance.norm(durees[fragment_A[cles[i_cle]][0]:fragment_A[cles[i_cle]][1]], 16),
                                           hauteurs[fragment_A[cles[j_cle]][0]:fragment_A[cles[j_cle]][1]],
-                                          fragmentation.norm(durees[fragment_A[cles[j_cle]][0]:fragment_A[cles[j_cle]][1]], 16))
+                                          distance.norm(durees[fragment_A[cles[j_cle]][0]:fragment_A[cles[j_cle]][1]], 16))
             )
 
     print("Fragment B")
@@ -125,14 +125,34 @@ def eval_theme_variations_k265():
 
             print(
                 cles[j_cle],
-                fragmentation.distance_L1(hauteurs[fragment_B[cles[i_cle]][0]:fragment_B[cles[i_cle]][1]],
-                                          fragmentation.norm(durees[fragment_B[cles[i_cle]][0]:fragment_B[cles[i_cle]][1]], 16),
+                distance.distance_L1(hauteurs[fragment_B[cles[i_cle]][0]:fragment_B[cles[i_cle]][1]],
+                                          distance.norm(durees[fragment_B[cles[i_cle]][0]:fragment_B[cles[i_cle]][1]], 16),
                                           hauteurs[fragment_B[cles[j_cle]][0]:fragment_B[cles[j_cle]][1]],
-                                          fragmentation.norm(durees[fragment_B[cles[j_cle]][0]:fragment_B[cles[j_cle]][1]], 16)),
-                fragmentation.distance_L2(hauteurs[fragment_B[cles[i_cle]][0]:fragment_B[cles[i_cle]][1]],
-                                          fragmentation.norm(durees[fragment_B[cles[i_cle]][0]:fragment_B[cles[i_cle]][1]], 16),
+                                          distance.norm(durees[fragment_B[cles[j_cle]][0]:fragment_B[cles[j_cle]][1]], 16)),
+                distance.distance_L2(hauteurs[fragment_B[cles[i_cle]][0]:fragment_B[cles[i_cle]][1]],
+                                          distance.norm(durees[fragment_B[cles[i_cle]][0]:fragment_B[cles[i_cle]][1]], 16),
                                           hauteurs[fragment_B[cles[j_cle]][0]:fragment_B[cles[j_cle]][1]],
-                                          fragmentation.norm(durees[fragment_B[cles[j_cle]][0]:fragment_B[cles[j_cle]][1]], 16))
+                                          distance.norm(durees[fragment_B[cles[j_cle]][0]:fragment_B[cles[j_cle]][1]], 16))
+            )
+
+    print("Fragment A et B")
+    cles_A = list(fragment_A.keys())
+    for i_cle in range(len(cles_A)):
+
+        print(cles_A[i_cle])
+        cles_B = list(fragment_B.keys())
+        for j_cle in range(len(cles_B)):
+
+            print(
+                    cles_B[j_cle],
+                    distance.distance_L1(hauteurs[fragment_A[cles_A[i_cle]][0]:fragment_A[cles_A[i_cle]][1]],
+                                              distance.norm(durees[fragment_A[cles_A[i_cle]][0]:fragment_A[cles_A[i_cle]][1]], 16),
+                                              hauteurs[fragment_B[cles_B[j_cle]][0]:fragment_B[cles_B[j_cle]][1]],
+                                              distance.norm(durees[fragment_B[cles_B[j_cle]][0]:fragment_B[cles_B[j_cle]][1]], 16)),
+                    distance.distance_L2(hauteurs[fragment_A[cles_A[i_cle]][0]:fragment_A[cles_A[i_cle]][1]],
+                                              distance.norm(durees[fragment_A[cles_A[i_cle]][0]:fragment_A[cles_B[i_cle]][1]], 16),
+                                              hauteurs[fragment_B[cles_B[j_cle]][0]:fragment_B[cles_B[j_cle]][1]],
+                                              distance.norm(durees[fragment_B[cles_B[j_cle]][0]:fragment_B[cles_B[j_cle]][1]], 16))
             )
 
 
@@ -167,25 +187,25 @@ def eval_mutation(nb_exp, hauteurs, durees, duree_tot):
                 hauteurs_tmp[i_pos] = random.randint(h_min, h_max)
 
             # On calcule la distance
-            distances_L1_avg[i] += fragmentation.distance_L1(
-                hauteurs, fragmentation.norm(durees, duree_tot),
-                hauteurs_tmp, fragmentation.norm(durees, duree_tot)
+            distances_L1_avg[i] += distance.distance_L1(
+                hauteurs, distance.norm(durees, duree_tot),
+                hauteurs_tmp, distance.norm(durees, duree_tot)
             ) / nb_exp
-            distances_L2_avg[i] += fragmentation.distance_L2(
-                hauteurs, fragmentation.norm(durees, duree_tot),
-                hauteurs_tmp, fragmentation.norm(durees, duree_tot)
+            distances_L2_avg[i] += distance.distance_L2(
+                hauteurs, distance.norm(durees, duree_tot),
+                hauteurs_tmp, distance.norm(durees, duree_tot)
             ) / nb_exp
 
 
     return distances_L1_avg, distances_L2_avg
 
 
-def main():
+def main_inventions():
     """
 
     :return:
     """
-    nb_exp = 50
+    nb_exp_inv = 50
     output_path = "/home/user/Documents/Stage-AlgoMus/app/data/output/simil_eval/"
 
     # Inventions de Bach
@@ -205,7 +225,7 @@ def main():
             hauteurs, durees, duree_tot = ioMelodie.sequence_notes_and_rests(partition, main)
             name = "MD" if main == 0 else "MG"
 
-            l1, l2 = eval_mutation(nb_exp, hauteurs, durees, duree_tot)
+            l1, l2 = eval_mutation(nb_exp_inv, hauteurs, durees, duree_tot)
             nb_notes = len(hauteurs)
 
             t = range(1, nb_notes + 1)
@@ -224,8 +244,15 @@ def main():
             fig.savefig(output_path + name + "_" + inventions_names[i] + ".png")
             plt.close(fig)
 
-    # Mozart : Thème et douze variations de "Ah ! vous dirai-je, maman"
 
+def main_mozart():
+    """
+
+    :return:
+    """
+    output_path = "/home/user/Documents/Stage-AlgoMus/app/data/output/simil_eval/"
+    # Mozart : Thème et douze variations de "Ah ! vous dirai-je, maman"
+    nb_exp_moz = 500
     k265_path = "/home/user/Documents/Stage-AlgoMus/app/data/input/Mozart_12_Variations_on_Ah_vous_dirai-je_Maman_K.265.mxl"
 
     partition = music21.converter.parse(k265_path)
@@ -255,7 +282,7 @@ def main():
         cles = list(fragment.keys())
         for i_cle in range(len(cles)):
 
-            l1, l2 = eval_mutation(nb_exp, md_hauteurs[fragment[cles[i_cle]][0]:fragment[cles[i_cle]][1]],
+            l1, l2 = eval_mutation(nb_exp_moz, md_hauteurs[fragment[cles[i_cle]][0]:fragment[cles[i_cle]][1]],
                                        md_durees[fragment[cles[i_cle]][0]:fragment[cles[i_cle]][1]],
                                    duree_frag)
             nb_notes = len(md_hauteurs[fragment[cles[i_cle]][0]:fragment[cles[i_cle]][1]])
@@ -279,4 +306,4 @@ def main():
 
 if __name__ == '__main__':
 
-    main()
+    eval_theme_variations_k265()
