@@ -82,11 +82,14 @@ def metriques_seuil_progressif(g_mat, nb_seuils):
 def main():
 
     nb_seuils = 15
+    nb_sommets = 100
+    poids_max = 10
 
-    g_mat = init_random(nb_sommets=100, poids_max=100)
+    g_mat = init_random(nb_sommets=nb_sommets, poids_max=poids_max)
     liste_degres, liste_nb_compos, liste_densite_moy, liste_taille_moy = metriques_seuil_progressif(g_mat, nb_seuils=nb_seuils)
 
     t = np.linspace(np.amax(g_mat), 0, nb_seuils)
+    plt.xlim(0, poids_max)
 
     fig, ax = plt.subplots(nrows=2, ncols=2)
 
