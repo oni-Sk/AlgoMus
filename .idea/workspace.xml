@@ -3,11 +3,23 @@
   <component name="ChangeListManager">
     <list default="true" id="b6abc84e-d60b-435c-a445-9ff1c7623769" name="Default Changelist" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/data/output/metriques_cluster/distrib_mozart_l1.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/data/output/metriques_cluster/distrib_mozart_l2.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/data/output/metriques_cluster/mozart_l1.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/data/output/metriques_cluster/mozart_l2.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/data/output/metriques_cluster/test.png" beforeDir="false" afterPath="$PROJECT_DIR$/app/data/output/metriques_cluster/uniform-connx.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/data/output/metriques_cluster/mozart_l1_connx_distrib.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/data/output/metriques_cluster/mozart_l1_connx_init.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/data/output/metriques_cluster/mozart_l1_connx_shuffle1.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/data/output/metriques_cluster/mozart_l1_connx_shuffle2.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/data/output/metriques_cluster/mozart_l1_dclustr_distrib.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/data/output/metriques_cluster/mozart_l1_dclustr_init.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/data/output/metriques_cluster/mozart_l1_dclustr_shuffle1.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/data/output/metriques_cluster/mozart_l1_dclustr_shuffle2.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/data/output/metriques_cluster/mozart_l2_connx_distrib.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/data/output/metriques_cluster/mozart_l2_connx_init.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/data/output/metriques_cluster/mozart_l2_connx_shuffle1.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/data/output/metriques_cluster/mozart_l2_connx_shuffle2.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/data/output/metriques_cluster/mozart_l2_dclustr_distrib.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/data/output/metriques_cluster/mozart_l2_dclustr_init.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/data/output/metriques_cluster/mozart_l2_dclustr_shuffle1.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/data/output/metriques_cluster/mozart_l2_dclustr_shuffle2.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/data/output/metriques_cluster/uniform-dclustr.png" beforeDir="false" afterPath="$PROJECT_DIR$/app/data/output/metriques_cluster/uniform-dclustr.png" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/app/main/metriques_cluster.py" beforeDir="false" afterPath="$PROJECT_DIR$/app/main/metriques_cluster.py" afterDir="false" />
     </list>
     <option name="EXCLUDED_CONVERTED_TO_IGNORED" value="true" />
@@ -17,7 +29,47 @@
     <option name="LAST_RESOLUTION" value="IGNORE" />
   </component>
   <component name="FileEditorManager">
-    <leaf SIDE_TABS_SIZE_LIMIT_KEY="375" />
+    <leaf SIDE_TABS_SIZE_LIMIT_KEY="375">
+      <file pinned="false" current-in-tab="true">
+        <entry file="file://$PROJECT_DIR$/app/main/metriques_cluster.py">
+          <provider selected="true" editor-type-id="text-editor">
+            <state relative-caret-position="308">
+              <caret line="23" column="48" lean-forward="true" selection-start-line="23" selection-start-column="48" selection-end-line="23" selection-end-column="48" />
+              <folding>
+                <element signature="e#0#18#0" expanded="true" />
+                <element signature="e#245#446#0" />
+                <element signature="e#489#718#0" />
+                <element signature="e#505#1403#0" />
+                <element signature="e#1462#2361#0" />
+                <element signature="e#2395#3036#0" />
+                <element signature="e#3064#3162#0" />
+                <element signature="e#3192#3778#0" />
+                <element signature="e#3810#4361#0" />
+                <element signature="e#4434#5571#0" />
+                <element signature="e#5636#6752#0" />
+                <element signature="e#6795#7823#0" />
+                <element signature="e#7888#8639#0" />
+                <element signature="e#8706#9450#0" />
+                <element signature="e#9889#10272#0" />
+                <element signature="e#9546#12084#0" />
+                <element signature="e#10006#11041#0" />
+                <element signature="e#11098#12081#0" />
+                <element signature="e#11151#12081#0" />
+                <element signature="e#12128#13111#0" />
+                <element signature="e#13157#14140#0" />
+                <element signature="e#15618#20889#0" />
+                <element signature="e#8069#8270#0" />
+                <element signature="e#12741#13248#0" />
+                <element signature="e#19704#20104#0" />
+                <element signature="e#13335#13797#0" />
+                <element signature="e#13839#14369#0" />
+                <element signature="e#14406#15092#0" />
+              </folding>
+            </state>
+          </provider>
+        </entry>
+      </file>
+    </leaf>
   </component>
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
@@ -213,9 +265,9 @@
     </todo-panel>
   </component>
   <component name="ToolWindowManager">
-    <frame x="-3" y="31" width="1926" height="1052" extended-state="6" />
+    <frame x="-3" y="31" width="1926" height="897" extended-state="6" />
     <layout>
-      <window_info active="true" content_ui="combo" id="Project" order="0" visible="true" weight="0.22055675" />
+      <window_info active="true" content_ui="combo" id="Project" order="0" visible="true" weight="0.27944326" />
       <window_info id="Structure" order="1" side_tool="true" weight="0.25" />
       <window_info id="Favorites" order="2" side_tool="true" />
       <window_info anchor="bottom" id="Version Control" order="0" />
@@ -231,147 +283,10 @@
       <window_info anchor="right" id="Commander" internal_type="SLIDING" order="0" type="SLIDING" weight="0.4" />
       <window_info anchor="right" id="Ant Build" order="1" weight="0.25" />
       <window_info anchor="right" content_ui="combo" id="Hierarchy" order="2" weight="0.25" />
-      <window_info anchor="right" id="Run" order="3" weight="0.22216274" />
+      <window_info anchor="right" id="Run" order="3" weight="0.20824412" />
     </layout>
-    <layout-to-restore>
-      <window_info active="true" content_ui="combo" id="Project" order="0" visible="true" weight="0.20396146" />
-      <window_info id="Structure" order="1" side_tool="true" weight="0.25" />
-      <window_info id="Favorites" order="2" side_tool="true" />
-      <window_info anchor="bottom" id="Version Control" order="0" />
-      <window_info anchor="bottom" id="Python Console" order="1" weight="0.32928178" />
-      <window_info anchor="bottom" id="Terminal" order="2" weight="0.32928178" />
-      <window_info anchor="bottom" id="Event Log" order="3" side_tool="true" />
-      <window_info anchor="bottom" id="Message" order="4" />
-      <window_info anchor="bottom" id="Find" order="5" />
-      <window_info anchor="bottom" id="Debug" order="6" weight="0.4" />
-      <window_info anchor="bottom" id="Cvs" order="7" weight="0.25" />
-      <window_info anchor="bottom" id="Inspection" order="8" weight="0.4" />
-      <window_info anchor="bottom" id="TODO" order="9" weight="0.32928178" />
-      <window_info anchor="right" id="Commander" internal_type="SLIDING" order="0" type="SLIDING" weight="0.4" />
-      <window_info anchor="right" id="Ant Build" order="1" weight="0.25" />
-      <window_info anchor="right" content_ui="combo" id="Hierarchy" order="2" weight="0.25" />
-      <window_info anchor="right" id="Run" order="3" visible="true" weight="0.2853319" />
-    </layout-to-restore>
   </component>
   <component name="editorHistoryManager">
-    <entry file="file://$PROJECT_DIR$/app/data/output/simil_eval/MD_J.S._Bach_Invention_No._8_in_F_Major.png">
-      <provider selected="true" editor-type-id="images" />
-    </entry>
-    <entry file="file://$PROJECT_DIR$/app/data/output/simil_eval/A_theme.png">
-      <provider selected="true" editor-type-id="images" />
-    </entry>
-    <entry file="file://$PROJECT_DIR$/app/data/output/simil_eval/A_variation1.png">
-      <provider selected="true" editor-type-id="images" />
-    </entry>
-    <entry file="file://$PROJECT_DIR$/app/data/output/simil_eval/A_variation3.png">
-      <provider selected="true" editor-type-id="images" />
-    </entry>
-    <entry file="file://$PROJECT_DIR$/app/data/output/simil_eval/A_variation5.png">
-      <provider selected="true" editor-type-id="images" />
-    </entry>
-    <entry file="file://$PROJECT_DIR$/app/data/output/simil_eval/B_theme.png">
-      <provider selected="true" editor-type-id="images" />
-    </entry>
-    <entry file="file://$PROJECT_DIR$/app/data/output/simil_eval/B_variation1.png">
-      <provider selected="true" editor-type-id="images" />
-    </entry>
-    <entry file="file://$PROJECT_DIR$/app/data/output/simil_eval/B_variation3.png">
-      <provider selected="true" editor-type-id="images" />
-    </entry>
-    <entry file="file://$PROJECT_DIR$/app/data/output/simil_eval/B_variation5.png">
-      <provider selected="true" editor-type-id="images" />
-    </entry>
-    <entry file="file://$PROJECT_DIR$/app/data/output/simil_eval/B_variation7.png">
-      <provider selected="true" editor-type-id="images" />
-    </entry>
-    <entry file="file://$PROJECT_DIR$/app/main/simil_mutation.py" />
-    <entry file="file://$PROJECT_DIR$/app/main/parcours.py">
-      <provider selected="true" editor-type-id="text-editor">
-        <state>
-          <folding>
-            <element signature="e#0#13#0" expanded="true" />
-          </folding>
-        </state>
-      </provider>
-    </entry>
-    <entry file="file://$PROJECT_DIR$/app/main/corpus.py">
-      <provider selected="true" editor-type-id="text-editor">
-        <state>
-          <caret selection-end-column="6" />
-        </state>
-      </provider>
-    </entry>
-    <entry file="file://$PROJECT_DIR$/app/main/resolution.py">
-      <provider selected="true" editor-type-id="text-editor" />
-    </entry>
-    <entry file="file://$PROJECT_DIR$/app/main/ioMelodie.py">
-      <provider selected="true" editor-type-id="text-editor">
-        <state>
-          <folding>
-            <element signature="e#0#21#0" expanded="true" />
-          </folding>
-        </state>
-      </provider>
-    </entry>
-    <entry file="file://$PROJECT_DIR$/app/main/main.py">
-      <provider selected="true" editor-type-id="text-editor">
-        <state relative-caret-position="499">
-          <caret line="114" column="16" selection-start-line="114" selection-start-column="16" selection-end-line="121" selection-end-column="61" />
-          <folding>
-            <element signature="e#0#17#0" expanded="true" />
-          </folding>
-        </state>
-      </provider>
-    </entry>
-    <entry file="file://$PROJECT_DIR$/app/main/frag.py">
-      <provider selected="true" editor-type-id="text-editor">
-        <state relative-caret-position="429">
-          <caret line="93" column="32" lean-forward="true" selection-start-line="93" selection-start-column="32" selection-end-line="93" selection-end-column="32" />
-          <folding>
-            <element signature="e#0#14#0" expanded="true" />
-          </folding>
-        </state>
-      </provider>
-    </entry>
-    <entry file="file://$PROJECT_DIR$/app/main/simil_eval.py">
-      <provider selected="true" editor-type-id="text-editor">
-        <state relative-caret-position="6776">
-          <caret line="308" column="4" lean-forward="true" selection-start-line="308" selection-start-column="4" selection-end-line="308" selection-end-column="4" />
-          <folding>
-            <element signature="e#0#9#0" expanded="true" />
-          </folding>
-        </state>
-      </provider>
-    </entry>
-    <entry file="file://$PROJECT_DIR$/app/main/distance.py">
-      <provider selected="true" editor-type-id="text-editor">
-        <state relative-caret-position="-5445">
-          <caret line="93" lean-forward="true" selection-start-line="93" selection-end-line="93" />
-          <folding>
-            <element signature="e#0#14#0" expanded="true" />
-          </folding>
-        </state>
-      </provider>
-    </entry>
-    <entry file="file://$PROJECT_DIR$/app/data/output/metriques_cluster/mozart.png" />
-    <entry file="file://$PROJECT_DIR$/app/data/output/metriques_cluster/distrib_mozart_l2.png">
-      <provider selected="true" editor-type-id="images" />
-    </entry>
-    <entry file="file://$PROJECT_DIR$/app/data/output/metriques_cluster/distrib_mozart_l1.png">
-      <provider selected="true" editor-type-id="images" />
-    </entry>
-    <entry file="file://$PROJECT_DIR$/app/data/output/metriques_cluster/mozart_l2.png">
-      <provider selected="true" editor-type-id="images" />
-    </entry>
-    <entry file="file://$PROJECT_DIR$/app/data/output/metriques_cluster/mozart_l2_dclustr.png">
-      <provider selected="true" editor-type-id="images" />
-    </entry>
-    <entry file="file://$PROJECT_DIR$/app/data/output/metriques_cluster/mozart_l1_dclustr.png">
-      <provider selected="true" editor-type-id="images" />
-    </entry>
-    <entry file="file://$PROJECT_DIR$/app/data/output/metriques_cluster/mozart_l1.png">
-      <provider selected="true" editor-type-id="images" />
-    </entry>
     <entry file="file://$PROJECT_DIR$/app/data/output/metriques_cluster/uniform-connx.png">
       <provider selected="true" editor-type-id="images" />
     </entry>
@@ -389,16 +304,6 @@
         </state>
       </provider>
     </entry>
-    <entry file="file://$PROJECT_DIR$/app/main/cluster.py">
-      <provider selected="true" editor-type-id="text-editor">
-        <state relative-caret-position="375">
-          <caret line="125" selection-start-line="125" selection-end-line="125" />
-          <folding>
-            <element signature="e#0#18#0" expanded="true" />
-          </folding>
-        </state>
-      </provider>
-    </entry>
     <entry file="file://$PROJECT_DIR$/venv/lib/python3.5/site-packages/matplotlib/pyplot.py">
       <provider selected="true" editor-type-id="text-editor">
         <state relative-caret-position="291">
@@ -406,67 +311,178 @@
         </state>
       </provider>
     </entry>
-    <entry file="file://$PROJECT_DIR$/app/data/output/metriques_cluster/mozart_l2_connx_shuffle1.png">
+    <entry file="file://$PROJECT_DIR$/app/data/output/metriques_cluster/mozart_l2_connx_shuffle1.png" />
+    <entry file="file://$PROJECT_DIR$/app/data/output/metriques_cluster/mozart_l2_connx_shuffle2.png" />
+    <entry file="file://$PROJECT_DIR$/app/data/output/metriques_cluster/mozart_l1_connx_shuffle1.png" />
+    <entry file="file://$PROJECT_DIR$/app/data/output/metriques_cluster/mozart_l1_connx_shuffle2.png" />
+    <entry file="file://$PROJECT_DIR$/app/data/output/metriques_cluster/mozart_l2_dclustr_shuffle1.png" />
+    <entry file="file://$PROJECT_DIR$/app/data/output/metriques_cluster/mozart_l2_dclustr_shuffle2.png" />
+    <entry file="file://$PROJECT_DIR$/app/data/output/metriques_cluster/mozart_l1_dclustr_shuffle2.png" />
+    <entry file="file://$PROJECT_DIR$/app/data/output/metriques_cluster/mozart_l1_dclustr_shuffleMoy.png">
       <provider selected="true" editor-type-id="images" />
     </entry>
-    <entry file="file://$PROJECT_DIR$/app/data/output/metriques_cluster/mozart_l2_connx_shuffle2.png">
-      <provider selected="true" editor-type-id="images" />
-    </entry>
-    <entry file="file://$PROJECT_DIR$/app/data/output/metriques_cluster/mozart_l2_connx_distrib.png">
-      <provider selected="true" editor-type-id="images" />
-    </entry>
-    <entry file="file://$PROJECT_DIR$/app/data/output/metriques_cluster/mozart_l2_connx_init.png">
-      <provider selected="true" editor-type-id="images" />
-    </entry>
-    <entry file="file://$PROJECT_DIR$/app/data/output/metriques_cluster/mozart_l1_dclustr_distrib.png">
-      <provider selected="true" editor-type-id="images" />
-    </entry>
-    <entry file="file://$PROJECT_DIR$/app/data/output/metriques_cluster/mozart_l1_connx_shuffle1.png">
-      <provider selected="true" editor-type-id="images" />
-    </entry>
-    <entry file="file://$PROJECT_DIR$/app/data/output/metriques_cluster/mozart_l1_connx_shuffle2.png">
-      <provider selected="true" editor-type-id="images" />
-    </entry>
-    <entry file="file://$PROJECT_DIR$/app/data/output/metriques_cluster/mozart_l1_connx_init.png">
+    <entry file="file://$PROJECT_DIR$/app/data/output/metriques_cluster/mozart_l1_dclustr_shuffle1.png" />
+    <entry file="file://$PROJECT_DIR$/app/data/output/metriques_cluster/uniform-dclustr.png">
       <provider selected="true" editor-type-id="images" />
     </entry>
     <entry file="file://$PROJECT_DIR$/app/data/output/metriques_cluster/mozart_l1_connx_distrib.png">
       <provider selected="true" editor-type-id="images" />
     </entry>
-    <entry file="file://$PROJECT_DIR$/app/main/metriques_cluster.py">
-      <provider selected="true" editor-type-id="text-editor">
-        <state relative-caret-position="903">
-          <caret line="346" column="48" selection-start-line="346" selection-start-column="48" selection-end-line="346" selection-end-column="48" />
-          <folding>
-            <element signature="e#0#18#0" expanded="true" />
-            <element signature="e#6838#7039#0" />
-          </folding>
-        </state>
-      </provider>
+    <entry file="file://$PROJECT_DIR$/app/data/output/metriques_cluster/mozart_l1_connx_shuffleMoy.png">
+      <provider selected="true" editor-type-id="images" />
     </entry>
-    <entry file="file://$PROJECT_DIR$/app/data/output/metriques_cluster/uniform-dclustr.png">
+    <entry file="file://$PROJECT_DIR$/app/data/output/metriques_cluster/mozart_l1_dclustr_distrib.png">
+      <provider selected="true" editor-type-id="images" />
+    </entry>
+    <entry file="file://$PROJECT_DIR$/app/data/output/metriques_cluster/mozart_l2_connx_distrib.png">
+      <provider selected="true" editor-type-id="images" />
+    </entry>
+    <entry file="file://$PROJECT_DIR$/app/data/output/metriques_cluster/mozart_l2_connx_shuffleMoy.png">
       <provider selected="true" editor-type-id="images" />
     </entry>
     <entry file="file://$PROJECT_DIR$/app/data/output/metriques_cluster/mozart_l2_dclustr_distrib.png">
       <provider selected="true" editor-type-id="images" />
     </entry>
+    <entry file="file://$PROJECT_DIR$/app/data/output/metriques_cluster/mozart_l2_dclustr_shuffleMoy.png">
+      <provider selected="true" editor-type-id="images" />
+    </entry>
     <entry file="file://$PROJECT_DIR$/app/data/output/metriques_cluster/mozart_l2_dclustr_init.png">
       <provider selected="true" editor-type-id="images" />
     </entry>
-    <entry file="file://$PROJECT_DIR$/app/data/output/metriques_cluster/mozart_l2_dclustr_shuffle1.png">
+    <entry file="file://$PROJECT_DIR$/app/data/output/metriques_cluster/mozart_l1_connx_init.png">
       <provider selected="true" editor-type-id="images" />
     </entry>
-    <entry file="file://$PROJECT_DIR$/app/data/output/metriques_cluster/mozart_l2_dclustr_shuffle2.png">
-      <provider selected="true" editor-type-id="images" />
-    </entry>
-    <entry file="file://$PROJECT_DIR$/app/data/output/metriques_cluster/mozart_l1_dclustr_shuffle2.png">
-      <provider selected="true" editor-type-id="images" />
-    </entry>
-    <entry file="file://$PROJECT_DIR$/app/data/output/metriques_cluster/mozart_l1_dclustr_shuffle1.png">
+    <entry file="file://$PROJECT_DIR$/app/data/output/metriques_cluster/mozart_l2_connx_init.png">
       <provider selected="true" editor-type-id="images" />
     </entry>
     <entry file="file://$PROJECT_DIR$/app/data/output/metriques_cluster/mozart_l1_dclustr_init.png">
       <provider selected="true" editor-type-id="images" />
+    </entry>
+    <entry file="file://$PROJECT_DIR$/app/main/cluster.py">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="538">
+          <caret line="137" column="14" selection-start-line="124" selection-start-column="4" selection-end-line="137" selection-end-column="14" />
+          <folding>
+            <element signature="e#0#18#0" expanded="true" />
+          </folding>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/app/main/distance.py">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="2046">
+          <caret line="93" lean-forward="true" selection-start-line="93" selection-end-line="93" />
+          <folding>
+            <element signature="e#0#14#0" expanded="true" />
+          </folding>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/app/data/output/metriques_cluster/mozart_l1_thq_distrib.png">
+      <provider selected="true" editor-type-id="images" />
+    </entry>
+    <entry file="file://$PROJECT_DIR$/app/data/output/metriques_cluster/mozart_l1_alea_distrib.png">
+      <provider selected="true" editor-type-id="images" />
+    </entry>
+    <entry file="file://$PROJECT_DIR$/app/data/output/metriques_cluster/mozart_l2_connx_thq_init.png">
+      <provider selected="true" editor-type-id="images" />
+    </entry>
+    <entry file="file://$PROJECT_DIR$/app/data/output/metriques_cluster/mozart_l2_connx_thq_shuffleMoy.png">
+      <provider selected="true" editor-type-id="images" />
+    </entry>
+    <entry file="file://$PROJECT_DIR$/app/data/output/metriques_cluster/mozart_l1_connx_thq_init.png">
+      <provider selected="true" editor-type-id="images" />
+    </entry>
+    <entry file="file://$PROJECT_DIR$/app/data/output/metriques_cluster/mozart_l1_connx_thq_shuffleMoy.png">
+      <provider selected="true" editor-type-id="images" />
+    </entry>
+    <entry file="file://$PROJECT_DIR$/app/data/output/metriques_cluster/mozart_l1_distrib_thq.png">
+      <provider selected="true" editor-type-id="images" />
+    </entry>
+    <entry file="file://$PROJECT_DIR$/app/data/output/metriques_cluster/mozart_l1_distrib_alea_dclustr.png">
+      <provider selected="true" editor-type-id="images" />
+    </entry>
+    <entry file="file://$PROJECT_DIR$/app/data/output/metriques_cluster/mozart_l1_distrib_alea_connx.png">
+      <provider selected="true" editor-type-id="images" />
+    </entry>
+    <entry file="file://$PROJECT_DIR$/app/data/output/metriques_cluster/mozart_l2_distrib_alea_connx.png">
+      <provider selected="true" editor-type-id="images" />
+    </entry>
+    <entry file="file://$PROJECT_DIR$/app/data/output/metriques_cluster/mozart_l2_distrib_alea_dclustr.png">
+      <provider selected="true" editor-type-id="images" />
+    </entry>
+    <entry file="file://$PROJECT_DIR$/app/data/output/metriques_cluster/mozart_l2_distrib_thq.png">
+      <provider selected="true" editor-type-id="images" />
+    </entry>
+    <entry file="file://$PROJECT_DIR$/app/data/output/metriques_cluster/mozart_l2_dclustr_thq_init.png">
+      <provider selected="true" editor-type-id="images" />
+    </entry>
+    <entry file="file://$PROJECT_DIR$/app/data/output/metriques_cluster/mozart_l2_dclustr_alea_init.png">
+      <provider selected="true" editor-type-id="images" />
+    </entry>
+    <entry file="file://$PROJECT_DIR$/app/data/output/metriques_cluster/mozart_l2_dclustr_alea_shuffleMoy.png">
+      <provider selected="true" editor-type-id="images" />
+    </entry>
+    <entry file="file://$PROJECT_DIR$/app/data/output/metriques_cluster/mozart_l2_connx_alea_init.png">
+      <provider selected="true" editor-type-id="images" />
+    </entry>
+    <entry file="file://$PROJECT_DIR$/app/data/output/metriques_cluster/mozart_l2_connx_alea_shuffleMoy.png">
+      <provider selected="true" editor-type-id="images" />
+    </entry>
+    <entry file="file://$PROJECT_DIR$/app/data/output/metriques_cluster/mozart_l1_connx_alea_init.png">
+      <provider selected="true" editor-type-id="images" />
+    </entry>
+    <entry file="file://$PROJECT_DIR$/app/data/output/metriques_cluster/mozart_l1_connx_alea_shuffleMoy.png">
+      <provider selected="true" editor-type-id="images" />
+    </entry>
+    <entry file="file://$PROJECT_DIR$/app/data/output/metriques_cluster/mozart_l1_dclustr_thq_init.png">
+      <provider selected="true" editor-type-id="images" />
+    </entry>
+    <entry file="file://$PROJECT_DIR$/app/data/output/metriques_cluster/mozart_l1_dclustr_thq_shuffleMoy.png">
+      <provider selected="true" editor-type-id="images" />
+    </entry>
+    <entry file="file://$PROJECT_DIR$/app/data/output/metriques_cluster/mozart_l1_dclustr_alea_init.png">
+      <provider selected="true" editor-type-id="images" />
+    </entry>
+    <entry file="file://$PROJECT_DIR$/app/data/output/metriques_cluster/mozart_l1_dclustr_alea_shuffleMoy.png">
+      <provider selected="true" editor-type-id="images" />
+    </entry>
+    <entry file="file://$PROJECT_DIR$/app/main/metriques_cluster.py">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="308">
+          <caret line="23" column="48" lean-forward="true" selection-start-line="23" selection-start-column="48" selection-end-line="23" selection-end-column="48" />
+          <folding>
+            <element signature="e#0#18#0" expanded="true" />
+            <element signature="e#245#446#0" />
+            <element signature="e#489#718#0" />
+            <element signature="e#505#1403#0" />
+            <element signature="e#1462#2361#0" />
+            <element signature="e#2395#3036#0" />
+            <element signature="e#3064#3162#0" />
+            <element signature="e#3192#3778#0" />
+            <element signature="e#3810#4361#0" />
+            <element signature="e#4434#5571#0" />
+            <element signature="e#5636#6752#0" />
+            <element signature="e#6795#7823#0" />
+            <element signature="e#7888#8639#0" />
+            <element signature="e#8706#9450#0" />
+            <element signature="e#9889#10272#0" />
+            <element signature="e#9546#12084#0" />
+            <element signature="e#10006#11041#0" />
+            <element signature="e#11098#12081#0" />
+            <element signature="e#11151#12081#0" />
+            <element signature="e#12128#13111#0" />
+            <element signature="e#13157#14140#0" />
+            <element signature="e#15618#20889#0" />
+            <element signature="e#8069#8270#0" />
+            <element signature="e#12741#13248#0" />
+            <element signature="e#19704#20104#0" />
+            <element signature="e#13335#13797#0" />
+            <element signature="e#13839#14369#0" />
+            <element signature="e#14406#15092#0" />
+          </folding>
+        </state>
+      </provider>
     </entry>
   </component>
 </project>
