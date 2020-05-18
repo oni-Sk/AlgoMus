@@ -320,10 +320,9 @@ def metriques_moy_shuffle_dclustr(nb_exp, nb_seuils, mat):
     return res_nb_cl, res_taille, res_densite
 
 
-def frag_alea_mozart(nb_frag):
+def fragmentation_aleatoire(nb_frag, taille_seq):
     """
     Fragments de taille >= 2
-    Mozart indice debut 0, indice fin 412
     """
     while True:
 
@@ -331,9 +330,10 @@ def frag_alea_mozart(nb_frag):
         frag_alea.append(0)
 
         for i in range(nb_frag - 1):
-            frag_alea.append(random.randint(2,410))
+            # On ne peut pas avoir de fragment de taille 0 ou 1 d'où 2 et - 2.
+            frag_alea.append(random.randint(2, taille_seq - 2))
 
-        frag_alea.append(412)
+        frag_alea.append(taille_seq)
         frag_alea.sort()
 
         consecutive_double = False
@@ -348,10 +348,9 @@ def frag_alea_mozart(nb_frag):
     return frag_alea
 
 
-def metriques_frag_alea_mozart(nb_exp, nb_shuf, nb_seuils, mode1, mode2,  hauteurs, durees):
+def metriques_frag_alea_mozart(nb_exp, nb_shuf, nb_seuils, nb_frag, mode1, mode2,  hauteurs, durees):
 
     all_values = list()
-    nb_frag = 10
 
     moy_deg, moy_nb_cl, moy_taille, moy_densite = [0] * nb_seuils, [0] * nb_seuils, [0] * nb_seuils, [0] * nb_seuils
     shuf_nb_cl, shuf_taille, shuf_densite = [0] * nb_seuils, [0] * nb_seuils, [0] * nb_seuils
@@ -362,7 +361,7 @@ def metriques_frag_alea_mozart(nb_exp, nb_shuf, nb_seuils, mode1, mode2,  hauteu
 
         for i_exp in range(nb_exp):
 
-            frag_alea = frag_alea_mozart(nb_frag)
+            frag_alea = fragmentation_aleatoire(nb_frag, len(hauteurs))
             mat = init_L1(hauteurs, durees, frag_alea)
 
             for i in range(0, mat.shape[0] - 1):
@@ -387,7 +386,7 @@ def metriques_frag_alea_mozart(nb_exp, nb_shuf, nb_seuils, mode1, mode2,  hauteu
 
         for i_exp in range(nb_exp):
 
-            frag_alea = frag_alea_mozart(nb_frag)
+            frag_alea = fragmentation_aleatoire(nb_frag, len(hauteurs))
             mat = init_L1(hauteurs, durees, frag_alea)
 
             for i in range(0, mat.shape[0] - 1):
@@ -411,7 +410,7 @@ def metriques_frag_alea_mozart(nb_exp, nb_shuf, nb_seuils, mode1, mode2,  hauteu
 
         for i_exp in range(nb_exp):
 
-            frag_alea = frag_alea_mozart(nb_frag)
+            frag_alea = fragmentation_aleatoire(nb_frag, len(hauteurs))
             mat = init_L2(hauteurs, durees, frag_alea)
 
             for i in range(0, mat.shape[0] - 1):
@@ -435,7 +434,7 @@ def metriques_frag_alea_mozart(nb_exp, nb_shuf, nb_seuils, mode1, mode2,  hauteu
 
         for i_exp in range(nb_exp):
 
-            frag_alea = frag_alea_mozart(nb_frag)
+            frag_alea = fragmentation_aleatoire(nb_frag, len(hauteurs))
             mat = init_L2(hauteurs, durees, frag_alea)
 
             for i in range(0, mat.shape[0] - 1):
@@ -464,11 +463,16 @@ def metriques_frag_alea_mozart(nb_exp, nb_shuf, nb_seuils, mode1, mode2,  hauteu
     shuf_taille = [x / nb_exp for x in shuf_taille]
     shuf_densite = [x / nb_exp for x in shuf_densite]
 
-
     return all_values, moy_deg, moy_nb_cl, moy_taille, moy_densite, shuf_nb_cl, shuf_taille, shuf_densite
 
 
-def metriques_mozart(nb_seuils):
+def metriques_mozart(nb_seuils, nb_reps, taux_mutation):
+    """
+    :param nb_seuils:
+    :param nb_reps: Combien de fois on duplique la séquence de notes
+    :param taux_mutation: Entre 0 et 1
+    :return:
+    """
 
     mozart_path = "/home/user/Documents/Stage-AlgoMus/app/data/input/Mozart_Fragments.mxl"
     output_path = "/home/user/Documents/Stage-AlgoMus/app/data/output/metriques_cluster/"
@@ -487,10 +491,29 @@ def metriques_mozart(nb_seuils):
         412 # fin du morceau
     ]
     nb_frag_alea = 1
-    nb_shuf = 150
+    nb_fragments = 10 * nb_reps
+    nb_shuf = 100
 
     melodie = music21.converter.parse(mozart_path)
     hauteurs, durees, duree_tot = ioMelodie.sequence_notes_and_rests(melodie, 0)
+
+    h_min = min(hauteurs)
+    h_max = max(hauteurs)
+
+    # Répétition du morceau
+    hauteurs = hauteurs * nb_reps
+    durees = durees * nb_reps
+    duree_tot = duree_tot * nb_reps
+
+    tmp = fragmentation_mozart[1:]
+    tmp = [tmp[i % len(tmp)] + tmp[-1] * (i // len(tmp)) for i in range(nb_reps * len(tmp))]
+    fragmentation_mozart = [0] + tmp
+
+    # Mutation des hauteurs de notes
+    pos = random.sample(range(len(hauteurs)), int(taux_mutation * len(hauteurs)))
+
+    for i_pos in pos:
+        hauteurs[i_pos] = random.randint(h_min, h_max)
 
     # L1 - tests compo_connx
     matrice_l1 = init_L1(hauteurs, durees, fragmentation_mozart)
@@ -504,7 +527,7 @@ def metriques_mozart(nb_seuils):
     plot_2(output_path + nom + "thq_shuffleMoy", maxi_l1, nb_seuils, liste_nb_compos, liste_taille_moy, liste_densite_moy)
 
     all_values, moy_deg, moy_nb_cl, moy_taille, moy_densite, shuf_nb_cl, shuf_taille, shuf_densite =\
-        metriques_frag_alea_mozart(nb_frag_alea, nb_shuf, nb_seuils, "l1", "connx", hauteurs, durees)
+        metriques_frag_alea_mozart(nb_frag_alea, nb_shuf, nb_seuils, nb_fragments, "l1", "connx", hauteurs, durees)
     plot_1_alea(output_path + nom[0:-6] + "distrib_alea_connx", all_values, nb_seuils, moy_deg)
     plot_2(output_path + nom + "alea_init", max(all_values), nb_seuils, moy_nb_cl, moy_taille, moy_densite)
     plot_2(output_path + nom + "alea_shuffleMoy", max(all_values), nb_seuils, shuf_nb_cl, shuf_taille, shuf_densite)
@@ -517,7 +540,7 @@ def metriques_mozart(nb_seuils):
     plot_2(output_path + nom + "thq_shuffleMoy", maxi_l1, nb_seuils, liste_nb_compos, liste_taille_moy, liste_densite_moy)
 
     all_values, moy_deg, moy_nb_cl, moy_taille, moy_densite, shuf_nb_cl, shuf_taille, shuf_densite = \
-        metriques_frag_alea_mozart(nb_frag_alea, nb_shuf, nb_seuils, "l1", "dclustr", hauteurs, durees)
+        metriques_frag_alea_mozart(nb_frag_alea, nb_shuf, nb_seuils, nb_fragments, "l1", "dclustr", hauteurs, durees)
     plot_1_alea(output_path + nom[0:-8] + "distrib_alea_dclustr", all_values, nb_seuils, moy_deg)
     plot_2(output_path + nom + "alea_init", max(all_values), nb_seuils, moy_nb_cl, moy_taille, moy_densite)
     plot_2(output_path + nom + "alea_shuffleMoy", max(all_values), nb_seuils, shuf_nb_cl, shuf_taille, shuf_densite)
@@ -534,7 +557,7 @@ def metriques_mozart(nb_seuils):
     plot_2(output_path + nom + "thq_shuffleMoy", maxi_l2, nb_seuils, liste_nb_compos, liste_taille_moy, liste_densite_moy)
 
     all_values, moy_deg, moy_nb_cl, moy_taille, moy_densite, shuf_nb_cl, shuf_taille, shuf_densite = \
-        metriques_frag_alea_mozart(nb_frag_alea, nb_shuf, nb_seuils, "l2", "connx", hauteurs, durees)
+        metriques_frag_alea_mozart(nb_frag_alea, nb_shuf, nb_seuils, nb_fragments, "l2", "connx", hauteurs, durees)
     plot_1_alea(output_path + nom[0:-6] + "distrib_alea_connx", all_values, nb_seuils, moy_deg)
     plot_2(output_path + nom + "alea_init", max(all_values), nb_seuils, moy_nb_cl, moy_taille, moy_densite)
     plot_2(output_path + nom + "alea_shuffleMoy", max(all_values), nb_seuils, shuf_nb_cl, shuf_taille, shuf_densite)
@@ -547,7 +570,7 @@ def metriques_mozart(nb_seuils):
     plot_2(output_path + nom + "thq_shuffleMoy", maxi_l2, nb_seuils, liste_nb_compos, liste_taille_moy, liste_densite_moy)
 
     all_values, moy_deg, moy_nb_cl, moy_taille, moy_densite, shuf_nb_cl, shuf_taille, shuf_densite = \
-        metriques_frag_alea_mozart(nb_frag_alea, nb_shuf, nb_seuils, "l2", "dclustr", hauteurs, durees)
+        metriques_frag_alea_mozart(nb_frag_alea, nb_shuf, nb_seuils, nb_fragments, "l2", "dclustr", hauteurs, durees)
     plot_1_alea(output_path + nom[0:-8] + "distrib_alea_dclustr", all_values, nb_seuils, moy_deg)
     plot_2(output_path + nom + "alea_init", max(all_values), nb_seuils, moy_nb_cl, moy_taille, moy_densite)
     plot_2(output_path + nom + "alea_shuffleMoy", max(all_values), nb_seuils, shuf_nb_cl, shuf_taille, shuf_densite)
@@ -659,5 +682,10 @@ def plot_mozart_seuil(seuil):
 
 if __name__ == "__main__":
 
-    metriques_mozart(100)
+    metriques_mozart(100, 3, 0)
     #metriques_uniforme(100)
+
+    #mozart_path = "/home/user/Documents/Stage-AlgoMus/app/data/input/Mozart_Fragments.mxl"
+    #melodie = music21.converter.parse(mozart_path)
+    #hauteurs, durees, duree_tot = ioMelodie.sequence_notes_and_rests(melodie, 0)
+
