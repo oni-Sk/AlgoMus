@@ -136,6 +136,7 @@ def infos_dclustr(m):
 
     g = nx.Graph(m)
     sum_aretes, sum_taille, max_aretes = 0, 0, 0
+    nb_cl_non_isoles = 0
 
     clusters = cluster.dclustr(m)
     clusters_sg = [g.subgraph(c).copy() for c in clusters]
@@ -144,7 +145,10 @@ def infos_dclustr(m):
 
         sum_aretes += nx.number_of_edges(clusters_sg[i_sg])
         max_aretes += len(clusters[i_sg]) * (len(clusters[i_sg]) - 1) / 2
-        sum_taille += nx.number_of_nodes(clusters_sg[i_sg])
+
+        if nx.number_of_nodes(clusters_sg[i_sg]) > 1:
+            sum_taille += nx.number_of_nodes(clusters_sg[i_sg])
+            nb_cl_non_isoles += 1
 
     nb_clusters = len(clusters_sg)
     if max_aretes == 0:
@@ -152,19 +156,29 @@ def infos_dclustr(m):
     else:
         densite = sum_aretes / max_aretes
 
-    return nb_clusters, densite, sum_taille / nb_clusters
+    if nb_cl_non_isoles == 0:
+        taille_moy = 1
+    else:
+        taille_moy = sum_taille / nb_cl_non_isoles
+
+    return nb_clusters, densite, taille_moy
 
 
 def compos_connexes(m):
 
     g = nx.Graph(m)
     sum_aretes, sum_taille, max_aretes = 0, 0, 0
+    nb_cp_non_isoles = 0
 
     compos_cxs = [g.subgraph(c).copy() for c in nx.connected_components(g)]
     for compo_cx in compos_cxs:
+
         sum_aretes += nx.number_of_edges(compo_cx)
         max_aretes += nx.number_of_nodes(compo_cx) * (nx.number_of_nodes(compo_cx) - 1) / 2
-        sum_taille += nx.number_of_nodes(compo_cx)
+
+        if nx.number_of_nodes(compo_cx) > 1:
+            sum_taille += nx.number_of_nodes(compo_cx)
+            nb_cp_non_isoles += 1
 
     nb_compos = len(compos_cxs)
     if max_aretes == 0:
@@ -172,7 +186,12 @@ def compos_connexes(m):
     else:
         densite = sum_aretes / max_aretes
 
-    return nb_compos, densite, sum_taille / nb_compos
+    if nb_cp_non_isoles == 0:
+        taille_moy = 1
+    else:
+        taille_moy = sum_taille / nb_cp_non_isoles
+
+    return nb_compos, densite, taille_moy
 
 
 def metriques_seuil_progressif_compos_connexes(g_mat, nb_seuils):
@@ -348,126 +367,93 @@ def fragmentation_aleatoire(nb_frag, taille_seq):
     return frag_alea
 
 
-def metriques_frag_alea_mozart(nb_exp, nb_shuf, nb_seuils, nb_frag, mode1, mode2,  hauteurs, durees):
+def fragmentation_aleatoire_2(taille_moy, ecart_type, durees, duree_tot):
+    """
+    Fragments taille >= 2
+    """
+    frag_alea = list()
+    frag_alea.append(0)
+
+    i_duree = 0
+    sum_duree = 0
+
+    while sum_duree + taille_moy + ecart_type < duree_tot:
+
+        tmp_taille = np.random.normal(taille_moy, ecart_type)
+        #On randomise si fragment taill 1, ou duree fragment superieur duree totale
+        while tmp_taille <= durees[i_duree] or sum_duree + tmp_taille > duree_tot:
+            tmp_taille = np.random.normal(taille_moy, ecart_type)
+
+        tmp_duree = 0
+        while tmp_duree < tmp_taille:
+            tmp_duree += durees[i_duree]
+            i_duree += 1
+
+        sum_duree += tmp_duree
+        frag_alea.append(i_duree)
+
+    frag_alea.append(len(durees))
+    return frag_alea
+
+
+def metriques_frag_alea_mozart(frag_alea, nb_shuf, nb_seuils, nb_frag, mode1, mode2,  hauteurs, durees, duree_tot):
 
     all_values = list()
 
-    moy_deg, moy_nb_cl, moy_taille, moy_densite = [0] * nb_seuils, [0] * nb_seuils, [0] * nb_seuils, [0] * nb_seuils
-    shuf_nb_cl, shuf_taille, shuf_densite = [0] * nb_seuils, [0] * nb_seuils, [0] * nb_seuils
-    tmp_dg, tmp_nb_cl, tmp_taille, tmp_densite = list(), list(), list(), list()
-    tmp2_nb_cl, tmp2_taille, tmp2_densite = list(), list(), list()
+    moy_deg, moy_nb_cl, moy_taille, moy_densite = list(), list(), list(), list()
+    shuf_nb_cl, shuf_taille, shuf_densite = list(), list(), list()
 
     if mode1 == "l1" and mode2 == "connx":
 
-        for i_exp in range(nb_exp):
+        mat = init_L1(hauteurs, durees, frag_alea)
 
-            frag_alea = fragmentation_aleatoire(nb_frag, len(hauteurs))
-            mat = init_L1(hauteurs, durees, frag_alea)
+        for i in range(0, mat.shape[0] - 1):
+            for j in range(i + 1, mat.shape[0]):
+                all_values.append(mat.item(i, j))
 
-            for i in range(0, mat.shape[0] - 1):
-                for j in range(i + 1, mat.shape[0]):
-                    all_values.append(mat.item(i, j))
-
-            tmp_dg,tmp_nb_cl, tmp_densite, tmp_taille = metriques_seuil_progressif_compos_connexes(mat, nb_seuils)
-            tmp2_nb_cl, tmp2_densite, tmp2_taille = metriques_moy_shuffle_connx(nb_shuf, nb_seuils, mat)
-
-            for i_seuil in range(nb_seuils):
-
-                moy_deg[i_seuil] += tmp_dg[i_seuil]
-                moy_nb_cl[i_seuil] += tmp_nb_cl[i_seuil]
-                moy_taille[i_seuil] += tmp_taille[i_seuil]
-                moy_densite[i_seuil] += tmp_densite[i_seuil]
-
-                shuf_nb_cl[i_seuil] += tmp2_nb_cl[i_seuil]
-                shuf_taille[i_seuil] += tmp2_taille[i_seuil]
-                shuf_densite[i_seuil] += tmp2_densite[i_seuil]
+        moy_deg, moy_nb_cl, moy_densite, moy_taille = metriques_seuil_progressif_compos_connexes(mat, nb_seuils)
+        shuf_nb_cl, shuf_densite, shuf_taille = metriques_moy_shuffle_connx(nb_shuf, nb_seuils, mat)
 
     elif mode1 == "l1" and mode2 == "dclustr":
 
-        for i_exp in range(nb_exp):
+        mat = init_L1(hauteurs, durees, frag_alea)
 
-            frag_alea = fragmentation_aleatoire(nb_frag, len(hauteurs))
-            mat = init_L1(hauteurs, durees, frag_alea)
+        for i in range(0, mat.shape[0] - 1):
+            for j in range(i + 1, mat.shape[0]):
+                all_values.append(mat.item(i, j))
 
-            for i in range(0, mat.shape[0] - 1):
-                for j in range(i + 1, mat.shape[0]):
-                    all_values.append(mat.item(i, j))
-
-            tmp_dg, tmp_nb_cl, tmp_densite, tmp_taille = metriques_seuil_progressif_dclustr(mat, nb_seuils)
-            tmp2_nb_cl, tmp2_densite, tmp2_taille = metriques_moy_shuffle_dclustr(nb_shuf, nb_seuils, mat)
-
-            for i_seuil in range(nb_seuils):
-                moy_deg[i_seuil] += tmp_dg[i_seuil]
-                moy_nb_cl[i_seuil] += tmp_nb_cl[i_seuil]
-                moy_taille[i_seuil] += tmp_taille[i_seuil]
-                moy_densite[i_seuil] += tmp_densite[i_seuil]
-
-                shuf_nb_cl[i_seuil] += tmp2_nb_cl[i_seuil]
-                shuf_taille[i_seuil] += tmp2_taille[i_seuil]
-                shuf_densite[i_seuil] += tmp2_densite[i_seuil]
+        moy_deg, moy_nb_cl, moy_densite, moy_taille = metriques_seuil_progressif_dclustr(mat, nb_seuils)
+        shuf_nb_cl, shuf_densite, shuf_taille = metriques_moy_shuffle_dclustr(nb_shuf, nb_seuils, mat)
 
     elif mode1 == "l2" and mode2 == "connx":
 
-        for i_exp in range(nb_exp):
+        mat = init_L2(hauteurs, durees, frag_alea)
 
-            frag_alea = fragmentation_aleatoire(nb_frag, len(hauteurs))
-            mat = init_L2(hauteurs, durees, frag_alea)
+        for i in range(0, mat.shape[0] - 1):
+            for j in range(i + 1, mat.shape[0]):
+                all_values.append(mat.item(i, j))
 
-            for i in range(0, mat.shape[0] - 1):
-                for j in range(i + 1, mat.shape[0]):
-                    all_values.append(mat.item(i, j))
-
-            tmp_dg, tmp_nb_cl, tmp_densite, tmp_taille = metriques_seuil_progressif_compos_connexes(mat, nb_seuils)
-            tmp2_nb_cl, tmp2_densite, tmp2_taille = metriques_moy_shuffle_connx(nb_shuf, nb_seuils, mat)
-
-            for i_seuil in range(nb_seuils):
-                moy_deg[i_seuil] += tmp_dg[i_seuil]
-                moy_nb_cl[i_seuil] += tmp_nb_cl[i_seuil]
-                moy_taille[i_seuil] += tmp_taille[i_seuil]
-                moy_densite[i_seuil] += tmp_densite[i_seuil]
-
-                shuf_nb_cl[i_seuil] += tmp2_nb_cl[i_seuil]
-                shuf_taille[i_seuil] += tmp2_taille[i_seuil]
-                shuf_densite[i_seuil] += tmp2_densite[i_seuil]
+        moy_deg, moy_nb_cl, moy_densite, moy_taille = metriques_seuil_progressif_compos_connexes(mat, nb_seuils)
+        shuf_nb_cl, shuf_densite, shuf_taille = metriques_moy_shuffle_connx(nb_shuf, nb_seuils, mat)
 
     elif mode1 == "l2" and mode2 == "dclustr":
 
-        for i_exp in range(nb_exp):
+        mat = init_L2(hauteurs, durees, frag_alea)
 
-            frag_alea = fragmentation_aleatoire(nb_frag, len(hauteurs))
-            mat = init_L2(hauteurs, durees, frag_alea)
+        for i in range(0, mat.shape[0] - 1):
+            for j in range(i + 1, mat.shape[0]):
+                all_values.append(mat.item(i, j))
 
-            for i in range(0, mat.shape[0] - 1):
-                for j in range(i + 1, mat.shape[0]):
-                    all_values.append(mat.item(i, j))
-
-            tmp_dg, tmp_nb_cl, tmp_densite, tmp_taille = metriques_seuil_progressif_dclustr(mat, nb_seuils)
-            tmp2_nb_cl, tmp2_densite, tmp2_taille = metriques_moy_shuffle_dclustr(nb_shuf, nb_seuils, mat)
-
-            for i_seuil in range(nb_seuils):
-                moy_deg[i_seuil] += tmp_dg[i_seuil]
-                moy_nb_cl[i_seuil] += tmp_nb_cl[i_seuil]
-                moy_taille[i_seuil] += tmp_taille[i_seuil]
-                moy_densite[i_seuil] += tmp_densite[i_seuil]
-
-                shuf_nb_cl[i_seuil] += tmp2_nb_cl[i_seuil]
-                shuf_taille[i_seuil] += tmp2_taille[i_seuil]
-                shuf_densite[i_seuil] += tmp2_densite[i_seuil]
-
-    moy_deg = [x / nb_exp for x in moy_deg]
-    moy_nb_cl = [x / nb_exp for x in moy_nb_cl]
-    moy_taille = [x / nb_exp for x in moy_taille]
-    moy_densite = [x / nb_exp for x in moy_densite]
-
-    shuf_nb_cl = [x / nb_exp for x in shuf_nb_cl]
-    shuf_taille = [x / nb_exp for x in shuf_taille]
-    shuf_densite = [x / nb_exp for x in shuf_densite]
+        moy_deg, moy_nb_cl, moy_densite, moy_taille = metriques_seuil_progressif_dclustr(mat, nb_seuils)
+        shuf_nb_cl, shuf_densite, shuf_taille = metriques_moy_shuffle_dclustr(nb_shuf, nb_seuils, mat)
 
     return all_values, moy_deg, moy_nb_cl, moy_taille, moy_densite, shuf_nb_cl, shuf_taille, shuf_densite
 
 
-def metriques_mozart(nb_seuils, nb_reps, taux_mutation):
+def metriques_mozart_1(nb_seuils, nb_reps, taux_mutation):
     """
+    Thème et variantes, 2 motifs A et B
+
     :param nb_seuils:
     :param nb_reps: Combien de fois on duplique la séquence de notes
     :param taux_mutation: Entre 0 et 1
@@ -490,7 +476,6 @@ def metriques_mozart(nb_seuils, nb_reps, taux_mutation):
         364,
         412 # fin du morceau
     ]
-    nb_frag_alea = 1
     nb_fragments = 10 * nb_reps
     nb_shuf = 100
 
@@ -515,6 +500,10 @@ def metriques_mozart(nb_seuils, nb_reps, taux_mutation):
     for i_pos in pos:
         hauteurs[i_pos] = random.randint(h_min, h_max)
 
+    #fragmentation aleatoire
+    frag_alea = fragmentation_aleatoire_2(16, 2.5, durees, duree_tot)
+    plot_fragmentation_partition(mozart_path, output_path + "fragmentation_alea", frag_alea)
+
     # L1 - tests compo_connx
     matrice_l1 = init_L1(hauteurs, durees, fragmentation_mozart)
     maxi_l1 = np.amax(matrice_l1)
@@ -527,7 +516,7 @@ def metriques_mozart(nb_seuils, nb_reps, taux_mutation):
     plot_2(output_path + nom + "thq_shuffleMoy", maxi_l1, nb_seuils, liste_nb_compos, liste_taille_moy, liste_densite_moy)
 
     all_values, moy_deg, moy_nb_cl, moy_taille, moy_densite, shuf_nb_cl, shuf_taille, shuf_densite =\
-        metriques_frag_alea_mozart(nb_frag_alea, nb_shuf, nb_seuils, nb_fragments, "l1", "connx", hauteurs, durees)
+        metriques_frag_alea_mozart(frag_alea, nb_shuf, nb_seuils, nb_fragments, "l1", "connx", hauteurs, durees, duree_tot)
     plot_1_alea(output_path + nom[0:-6] + "distrib_alea_connx", all_values, nb_seuils, moy_deg)
     plot_2(output_path + nom + "alea_init", max(all_values), nb_seuils, moy_nb_cl, moy_taille, moy_densite)
     plot_2(output_path + nom + "alea_shuffleMoy", max(all_values), nb_seuils, shuf_nb_cl, shuf_taille, shuf_densite)
@@ -540,7 +529,7 @@ def metriques_mozart(nb_seuils, nb_reps, taux_mutation):
     plot_2(output_path + nom + "thq_shuffleMoy", maxi_l1, nb_seuils, liste_nb_compos, liste_taille_moy, liste_densite_moy)
 
     all_values, moy_deg, moy_nb_cl, moy_taille, moy_densite, shuf_nb_cl, shuf_taille, shuf_densite = \
-        metriques_frag_alea_mozart(nb_frag_alea, nb_shuf, nb_seuils, nb_fragments, "l1", "dclustr", hauteurs, durees)
+        metriques_frag_alea_mozart(frag_alea, nb_shuf, nb_seuils, nb_fragments, "l1", "dclustr", hauteurs, durees, duree_tot)
     plot_1_alea(output_path + nom[0:-8] + "distrib_alea_dclustr", all_values, nb_seuils, moy_deg)
     plot_2(output_path + nom + "alea_init", max(all_values), nb_seuils, moy_nb_cl, moy_taille, moy_densite)
     plot_2(output_path + nom + "alea_shuffleMoy", max(all_values), nb_seuils, shuf_nb_cl, shuf_taille, shuf_densite)
@@ -557,7 +546,7 @@ def metriques_mozart(nb_seuils, nb_reps, taux_mutation):
     plot_2(output_path + nom + "thq_shuffleMoy", maxi_l2, nb_seuils, liste_nb_compos, liste_taille_moy, liste_densite_moy)
 
     all_values, moy_deg, moy_nb_cl, moy_taille, moy_densite, shuf_nb_cl, shuf_taille, shuf_densite = \
-        metriques_frag_alea_mozart(nb_frag_alea, nb_shuf, nb_seuils, nb_fragments, "l2", "connx", hauteurs, durees)
+        metriques_frag_alea_mozart(frag_alea, nb_shuf, nb_seuils, nb_fragments, "l2", "connx", hauteurs, durees, duree_tot)
     plot_1_alea(output_path + nom[0:-6] + "distrib_alea_connx", all_values, nb_seuils, moy_deg)
     plot_2(output_path + nom + "alea_init", max(all_values), nb_seuils, moy_nb_cl, moy_taille, moy_densite)
     plot_2(output_path + nom + "alea_shuffleMoy", max(all_values), nb_seuils, shuf_nb_cl, shuf_taille, shuf_densite)
@@ -570,7 +559,7 @@ def metriques_mozart(nb_seuils, nb_reps, taux_mutation):
     plot_2(output_path + nom + "thq_shuffleMoy", maxi_l2, nb_seuils, liste_nb_compos, liste_taille_moy, liste_densite_moy)
 
     all_values, moy_deg, moy_nb_cl, moy_taille, moy_densite, shuf_nb_cl, shuf_taille, shuf_densite = \
-        metriques_frag_alea_mozart(nb_frag_alea, nb_shuf, nb_seuils, nb_fragments, "l2", "dclustr", hauteurs, durees)
+        metriques_frag_alea_mozart(frag_alea, nb_shuf, nb_seuils, nb_fragments, "l2", "dclustr", hauteurs, durees, duree_tot)
     plot_1_alea(output_path + nom[0:-8] + "distrib_alea_dclustr", all_values, nb_seuils, moy_deg)
     plot_2(output_path + nom + "alea_init", max(all_values), nb_seuils, moy_nb_cl, moy_taille, moy_densite)
     plot_2(output_path + nom + "alea_shuffleMoy", max(all_values), nb_seuils, shuf_nb_cl, shuf_taille, shuf_densite)
@@ -680,12 +669,50 @@ def plot_mozart_seuil(seuil):
     matrice_l1 = init_L1(hauteurs, durees, fragmentation_mozart)
     plot_graphe_seuil(matrice_l1, seuil)
 
+
+def plot_fragmentation_partition(path, titre, frag):
+
+    melodie = music21.converter.parse(path)
+    hauteurs, durees, duree_tot = ioMelodie.sequence_notes_and_rests(melodie, 0)
+
+    couleurs = ["blue", "black"]
+    i_couleur = 0
+    i_frag = 0
+
+    melodie = music21.stream.Stream()
+
+    melodie.insert(0, music21.metadata.Metadata())
+    melodie.metadata.title = str(frag)
+
+    for i in range(len(hauteurs)):
+
+        if i == frag[i_frag]:
+            i_couleur = (i_couleur + 1) % 2
+            i_frag += 1
+
+        if hauteurs[i] == 0:
+            n = music21.note.Rest()
+            n.style.color = couleurs[i_couleur]
+            n.duration.quarterLength = durees[i]
+            melodie.append(n)
+
+        elif durees[i] != 0:
+            n = music21.note.Note()
+            n.style.color = couleurs[i_couleur]
+            n.pitch.midi = hauteurs[i]
+            n.duration.quarterLength = durees[i]
+            melodie.append(n)
+
+    melodie.write("musicxml", titre)
+
+
 if __name__ == "__main__":
 
-    metriques_mozart(100, 3, 0)
+    metriques_mozart_1(100, 3, 0.01)
     #metriques_uniforme(100)
 
     #mozart_path = "/home/user/Documents/Stage-AlgoMus/app/data/input/Mozart_Fragments.mxl"
     #melodie = music21.converter.parse(mozart_path)
     #hauteurs, durees, duree_tot = ioMelodie.sequence_notes_and_rests(melodie, 0)
 
+    #fragmentation_mozart = [0,16,36,88,148,194,241,279,307,364,412]

@@ -45,6 +45,7 @@ def text_to_note(note_str):
 
     return n
 
+
 def sequence(partition, portee):
     """
 
@@ -71,6 +72,7 @@ def sequence(partition, portee):
             res.append(note_to_text(i_note))
 
     return res
+
 
 def sequence_notes_and_rests(partition, portee):
     """
@@ -155,6 +157,7 @@ def proportions_transitions(seq):
 
     return proportions, transitions
 
+
 def get_metadonnees(invention, voix):
     """
 
@@ -175,6 +178,7 @@ def get_metadonnees(invention, voix):
     metadonnees["indicMesure"] = mesure.getElementsByClass(meter.TimeSignature).elements[0]
 
     return metadonnees
+
 
 def generationMelodie(metadonnees, nom_musique, chemin_fichier, sequence_sommets, etiquetage):
     """
