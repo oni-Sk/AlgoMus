@@ -15,7 +15,7 @@ if __name__ == '__main__':
 
     input1 = "/home/sonny/Documents/Stage-AlgoMus/app/data/input/graphes/"
     input2 = "/home/sonny/Documents/Stage-AlgoMus/app/data/input/inventions/"
-    output = "/home/sonny/Documents/Stage-AlgoMus/app/data/output/"
+    output = "/home/sonny/Documents/Stage-AlgoMus/app/data/output/main/"
 
     if os.path.isdir(output):
         shutil.rmtree(output)

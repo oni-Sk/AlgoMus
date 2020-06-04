@@ -2,8 +2,7 @@
 <project version="4">
   <component name="ChangeListManager">
     <list default="true" id="b6abc84e-d60b-435c-a445-9ff1c7623769" name="Default Changelist" comment="">
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/main/ioMelodie.py" beforeDir="false" afterPath="$PROJECT_DIR$/app/main/ioMelodie.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/main/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/app/main/main.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/app/main/metriques_cluster.py" beforeDir="false" afterPath="$PROJECT_DIR$/app/main/metriques_cluster.py" afterDir="false" />
     </list>
     <option name="EXCLUDED_CONVERTED_TO_IGNORED" value="true" />
@@ -17,8 +16,8 @@
       <file pinned="false" current-in-tab="true">
         <entry file="file://$PROJECT_DIR$/app/main/metriques_cluster.py">
           <provider selected="true" editor-type-id="text-editor">
-            <state relative-caret-position="274">
-              <caret line="672" selection-start-line="672" selection-end-line="672" />
+            <state relative-caret-position="22">
+              <caret line="718" column="12" selection-start-line="718" selection-start-column="12" selection-end-line="718" selection-end-column="12" />
               <folding>
                 <element signature="e#0#18#0" expanded="true" />
                 <element signature="e#259#460#0" />
@@ -35,16 +34,15 @@
                 <element signature="e#8707#9458#0" />
                 <element signature="e#9525#10269#0" />
                 <element signature="e#10326#10991#0" />
-                <element signature="e#11072#11582#0" />
-                <element signature="e#11920#16283#0" />
-                <element signature="e#14077#20399#0" />
-                <element signature="e#16553#16754#0" />
-                <element signature="e#22323#22830#0" />
-                <element signature="e#22896#23296#0" />
-                <element signature="e#23380#23818#0" />
-                <element signature="e#23861#24391#0" />
-                <element signature="e#24429#25108#0" />
-                <element signature="e#25763#26685#0" />
+                <element signature="e#11072#11796#0" />
+                <element signature="e#11920#14017#0" />
+                <element signature="e#14119#14360#0" />
+                <element signature="e#20463#20970#0" />
+                <element signature="e#21036#21436#0" />
+                <element signature="e#21520#21958#0" />
+                <element signature="e#22001#22531#0" />
+                <element signature="e#22569#23248#0" />
+                <element signature="e#23309#24224#0" />
               </folding>
             </state>
           </provider>
@@ -63,6 +61,7 @@
     <findStrings>
       <find>fragmentation</find>
       <find>print</find>
+      <find>nb</find>
     </findStrings>
   </component>
   <component name="Git.Settings">
@@ -75,11 +74,12 @@
         <option value="$PROJECT_DIR$/app/venv/lib/python3.5/site-packages/matplotlib/tests/test_png.py" />
         <option value="$PROJECT_DIR$/app/main/cluster.py" />
         <option value="$PROJECT_DIR$/app/main/ioMelodie.py" />
+        <option value="$PROJECT_DIR$/app/main/main.py" />
         <option value="$PROJECT_DIR$/app/main/metriques_cluster.py" />
       </list>
     </option>
   </component>
-  <component name="ProjectFrameBounds" extendedState="6">
+  <component name="ProjectFrameBounds" extendedState="7">
     <option name="x" value="260" />
     <option name="y" value="20" />
     <option name="width" value="1400" />
@@ -90,6 +90,7 @@
       <foldersAlwaysOnTop value="true" />
     </navigator>
     <panes>
+      <pane id="Scope" />
       <pane id="ProjectPane">
         <subPane>
           <expand>
@@ -126,21 +127,12 @@
               <item name="Stage-AlgoMus" type="b2602c69:ProjectViewProjectNode" />
               <item name="Stage-AlgoMus" type="462c0819:PsiDirectoryNode" />
               <item name="app" type="462c0819:PsiDirectoryNode" />
-              <item name="data" type="462c0819:PsiDirectoryNode" />
-              <item name="output" type="462c0819:PsiDirectoryNode" />
-              <item name="metriques_cluster" type="462c0819:PsiDirectoryNode" />
-            </path>
-            <path>
-              <item name="Stage-AlgoMus" type="b2602c69:ProjectViewProjectNode" />
-              <item name="Stage-AlgoMus" type="462c0819:PsiDirectoryNode" />
-              <item name="app" type="462c0819:PsiDirectoryNode" />
               <item name="main" type="462c0819:PsiDirectoryNode" />
             </path>
           </expand>
           <select />
         </subPane>
       </pane>
-      <pane id="Scope" />
     </panes>
   </component>
   <component name="PropertiesComponent">
@@ -254,9 +246,10 @@
     </todo-panel>
   </component>
   <component name="ToolWindowManager">
-    <frame x="-3" y="31" width="1926" height="897" extended-state="6" />
+    <frame x="-3" y="31" width="1926" height="897" extended-state="7" />
+    <editor active="true" />
     <layout>
-      <window_info active="true" content_ui="combo" id="Project" order="0" visible="true" weight="0.24785867" />
+      <window_info content_ui="combo" id="Project" order="0" weight="0.14828694" />
       <window_info id="Structure" order="1" side_tool="true" weight="0.25" />
       <window_info id="Favorites" order="2" side_tool="true" />
       <window_info anchor="bottom" id="Version Control" order="0" />
@@ -272,7 +265,7 @@
       <window_info anchor="right" id="Commander" internal_type="SLIDING" order="0" type="SLIDING" weight="0.4" />
       <window_info anchor="right" id="Ant Build" order="1" weight="0.25" />
       <window_info anchor="right" content_ui="combo" id="Hierarchy" order="2" weight="0.25" />
-      <window_info anchor="right" id="Run" order="3" weight="0.26873663" />
+      <window_info anchor="right" id="Run" order="3" visible="true" weight="0.248394" />
     </layout>
     <layout-to-restore>
       <window_info active="true" content_ui="combo" id="Project" order="0" visible="true" weight="0.24549311" />
@@ -295,17 +288,6 @@
     </layout-to-restore>
   </component>
   <component name="editorHistoryManager">
-    <entry file="file://$PROJECT_DIR$/app/data/output/metriques_cluster/mozart_l1_connx_shuffle1.png" />
-    <entry file="file://$PROJECT_DIR$/app/data/output/metriques_cluster/mozart_l1_connx_shuffle2.png" />
-    <entry file="file://$PROJECT_DIR$/app/data/output/metriques_cluster/mozart_l2_dclustr_shuffle1.png" />
-    <entry file="file://$PROJECT_DIR$/app/data/output/metriques_cluster/mozart_l2_dclustr_shuffle2.png" />
-    <entry file="file://$PROJECT_DIR$/app/data/output/metriques_cluster/mozart_l1_dclustr_shuffle2.png" />
-    <entry file="file://$PROJECT_DIR$/app/data/output/metriques_cluster/mozart_l1_dclustr_shuffleMoy.png" />
-    <entry file="file://$PROJECT_DIR$/app/data/output/metriques_cluster/mozart_l1_dclustr_shuffle1.png" />
-    <entry file="file://$PROJECT_DIR$/app/data/output/metriques_cluster/uniform-dclustr.png" />
-    <entry file="file://$PROJECT_DIR$/app/data/output/metriques_cluster/mozart_l1_connx_distrib.png" />
-    <entry file="file://$PROJECT_DIR$/app/data/output/metriques_cluster/mozart_l1_connx_shuffleMoy.png" />
-    <entry file="file://$PROJECT_DIR$/app/data/output/metriques_cluster/mozart_l1_dclustr_distrib.png" />
     <entry file="file://$PROJECT_DIR$/app/data/output/metriques_cluster/mozart_l2_connx_distrib.png" />
     <entry file="file://$PROJECT_DIR$/app/data/output/metriques_cluster/mozart_l2_connx_shuffleMoy.png" />
     <entry file="file://$PROJECT_DIR$/app/data/output/metriques_cluster/mozart_l2_dclustr_distrib.png" />
@@ -351,31 +333,12 @@
     <entry file="file://$PROJECT_DIR$/app/data/output/metriques_cluster/mozart_l2_distrib_alea_dclustr.png" />
     <entry file="file://$PROJECT_DIR$/app/data/output/metriques_cluster/mozart_l2_distrib_thq.png" />
     <entry file="file://$PROJECT_DIR$/app/data/output/metriques_cluster/mozart_l2_dclustr_alea_shuffleMoy.png" />
-    <entry file="file://$PROJECT_DIR$/app/main/test">
-      <provider selected="true" editor-type-id="text-editor">
-        <state relative-caret-position="528">
-          <caret line="24" column="14" lean-forward="true" selection-start-line="24" selection-start-column="14" selection-end-line="24" selection-end-column="14" />
-        </state>
-      </provider>
-    </entry>
     <entry file="file://$PROJECT_DIR$/app/main/frag.py">
       <provider selected="true" editor-type-id="text-editor">
         <state relative-caret-position="-66">
           <caret line="27" column="4" lean-forward="true" selection-start-line="27" selection-start-column="4" selection-end-line="28" selection-end-column="17" />
           <folding>
             <element signature="e#0#14#0" expanded="true" />
-          </folding>
-        </state>
-      </provider>
-    </entry>
-    <entry file="file://$PROJECT_DIR$/app/main/ioMelodie.py">
-      <provider selected="true" editor-type-id="text-editor">
-        <state relative-caret-position="2926">
-          <caret line="172" column="36" selection-start-line="172" selection-start-column="36" selection-end-line="172" selection-end-column="36" />
-          <folding>
-            <element signature="e#0#21#0" expanded="true" />
-            <element signature="e#79#509#0" />
-            <element signature="e#544#962#0" />
           </folding>
         </state>
       </provider>
@@ -411,9 +374,6 @@
     <entry file="file://$PROJECT_DIR$/app/data/output/metriques_cluster/mozart_l1_connx_thq_shuffleMoy.png">
       <provider selected="true" editor-type-id="images" />
     </entry>
-    <entry file="file://$PROJECT_DIR$/app/data/output/metriques_cluster/mozart_l1_connx_thq_init.png">
-      <provider selected="true" editor-type-id="images" />
-    </entry>
     <entry file="file://$PROJECT_DIR$/app/data/output/metriques_cluster/mozart_l1_connx_alea_shuffleMoy.png">
       <provider selected="true" editor-type-id="images" />
     </entry>
@@ -438,10 +398,72 @@
     <entry file="file://$PROJECT_DIR$/app/data/output/metriques_cluster/mozart_l2_dclustr_thq_init.png">
       <provider selected="true" editor-type-id="images" />
     </entry>
+    <entry file="file://$PROJECT_DIR$/app/main/test">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="528">
+          <caret line="24" column="14" selection-start-line="24" selection-start-column="14" selection-end-line="24" selection-end-column="14" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/app/data/output/metriques_cluster/mozart_l1_connx_thq_init.png">
+      <provider selected="true" editor-type-id="images" />
+    </entry>
+    <entry file="file://$PROJECT_DIR$/app/main/main.py">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="1342">
+          <caret line="70" column="38" selection-start-line="70" selection-end-line="71" />
+          <folding>
+            <element signature="e#0#17#0" expanded="true" />
+          </folding>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/app/data/output/metriques_cluster/Mozart_Theme/Pourcentage_mutation_0/Sigma_taille_2/mozart_l1_dclustr_alea_0_init.png">
+      <provider selected="true" editor-type-id="images" />
+    </entry>
+    <entry file="file://$PROJECT_DIR$/app/data/output/metriques_cluster/Mozart_Theme/Pourcentage_mutation_0/Sigma_taille_2/mozart_l1_dclustr_alea_1_init.png">
+      <provider selected="true" editor-type-id="images" />
+    </entry>
+    <entry file="file://$PROJECT_DIR$/app/data/output/metriques_cluster/Mozart_Theme/Pourcentage_mutation_0/Sigma_taille_2/mozart_l1_dclustr_alea_2_init.png">
+      <provider selected="true" editor-type-id="images" />
+    </entry>
+    <entry file="file://$PROJECT_DIR$/app/data/output/metriques_cluster/Mozart_Theme/Pourcentage_mutation_0/Sigma_taille_2/mozart_l1_dclustr_alea_2_shuffleMoy.png">
+      <provider selected="true" editor-type-id="images" />
+    </entry>
+    <entry file="file://$PROJECT_DIR$/app/data/output/metriques_cluster/Mozart_Theme/Pourcentage_mutation_0/Sigma_taille_2/mozart_l1_dclustr_thq_init.png">
+      <provider selected="true" editor-type-id="images" />
+    </entry>
+    <entry file="file://$PROJECT_DIR$/app/data/output/metriques_cluster/Mozart_Theme/Pourcentage_mutation_1/Sigma_taille_1/mozart_l1_dclustr_thq_init.png">
+      <provider selected="true" editor-type-id="images" />
+    </entry>
+    <entry file="file://$PROJECT_DIR$/app/data/output/metriques_cluster/Mozart_Theme/Pourcentage_mutation_1/Sigma_taille_1/mozart_l1_dclustr_alea_0_init.png">
+      <provider selected="true" editor-type-id="images" />
+    </entry>
+    <entry file="file://$PROJECT_DIR$/app/data/output/metriques_cluster/Mozart_Theme/Pourcentage_mutation_1/Sigma_taille_1/mozart_l2_dclustr_thq_shuffleMoy.png">
+      <provider selected="true" editor-type-id="images" />
+    </entry>
+    <entry file="file://$PROJECT_DIR$/app/data/output/metriques_cluster/Mozart_Theme/Pourcentage_mutation_1/Sigma_taille_1/mozart_l2_dclustr_thq_init.png">
+      <provider selected="true" editor-type-id="images" />
+    </entry>
+    <entry file="file://$PROJECT_DIR$/app/data/output/metriques_cluster/Mozart_Theme/Pourcentage_mutation_1/Sigma_taille_1/mozart_l2_connx_thq_shuffleMoy.png">
+      <provider selected="true" editor-type-id="images" />
+    </entry>
+    <entry file="file://$PROJECT_DIR$/app/main/ioMelodie.py">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="-2560">
+          <caret line="62" column="30" selection-start-line="62" selection-start-column="30" selection-end-line="62" selection-end-column="30" />
+          <folding>
+            <element signature="e#0#21#0" expanded="true" />
+            <element signature="e#79#509#0" />
+            <element signature="e#544#962#0" />
+          </folding>
+        </state>
+      </provider>
+    </entry>
     <entry file="file://$PROJECT_DIR$/app/main/metriques_cluster.py">
       <provider selected="true" editor-type-id="text-editor">
-        <state relative-caret-position="274">
-          <caret line="672" selection-start-line="672" selection-end-line="672" />
+        <state relative-caret-position="22">
+          <caret line="718" column="12" selection-start-line="718" selection-start-column="12" selection-end-line="718" selection-end-column="12" />
           <folding>
             <element signature="e#0#18#0" expanded="true" />
             <element signature="e#259#460#0" />
@@ -458,16 +480,15 @@
             <element signature="e#8707#9458#0" />
             <element signature="e#9525#10269#0" />
             <element signature="e#10326#10991#0" />
-            <element signature="e#11072#11582#0" />
-            <element signature="e#11920#16283#0" />
-            <element signature="e#14077#20399#0" />
-            <element signature="e#16553#16754#0" />
-            <element signature="e#22323#22830#0" />
-            <element signature="e#22896#23296#0" />
-            <element signature="e#23380#23818#0" />
-            <element signature="e#23861#24391#0" />
-            <element signature="e#24429#25108#0" />
-            <element signature="e#25763#26685#0" />
+            <element signature="e#11072#11796#0" />
+            <element signature="e#11920#14017#0" />
+            <element signature="e#14119#14360#0" />
+            <element signature="e#20463#20970#0" />
+            <element signature="e#21036#21436#0" />
+            <element signature="e#21520#21958#0" />
+            <element signature="e#22001#22531#0" />
+            <element signature="e#22569#23248#0" />
+            <element signature="e#23309#24224#0" />
           </folding>
         </state>
       </provider>
