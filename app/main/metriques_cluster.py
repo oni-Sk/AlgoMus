@@ -767,7 +767,41 @@ def main():
                 metriques_mozart_alea(hauteurs, durees, duree_tot, output_final_path, nb_seuils, i_var_taille)
 
 
+def peak_frag_alea(nb_exp):
+
+    input_init = "/home/user/Documents/Stage-AlgoMus/app/data/input/"
+    output_init = "/home/user/Documents/Stage-AlgoMus/app/data/output/metriques_cluster/"
+
+    if os.path.isdir(output_init):
+        shutil.rmtree(output_init)
+
+    data = ["Mozart_Theme_4Variantes", "Mozart_Variante1", "Mozart_Theme"]
+    reps = {
+        "Mozart_Theme_4Variantes": 3,
+        "Mozart_Theme": 15,
+        "Mozart_Variante1": 15
+    }
+
+    nb_seuils = 100
+
+    for i_data in data:
+
+        for i_exp in range(nb_exp):
+
+            input_path = os.path.join(input_init, i_data)
+            input_path += ".mxl"
+            output_data_path = os.path.join(output_init, i_data)
+
+            melodie = music21.converter.parse(input_path)
+            hauteurs, durees, duree_tot = ioMelodie.sequence_notes_and_rests(melodie, 0)
+
+            hauteurs, durees, duree_tot, fragmentation = repetitions_melodie(hauteurs, durees, duree_tot, list(), reps[i_data])
+            fragmentation = fragmentation_aleatoire_2(16, 1, durees, duree_tot)
+
+            if not os.path.isdir(output_data_path):
+                os.makedirs(output_data_path)
+
 if __name__ == "__main__":
 
-    main()
-
+    #main()
+    #peak_frag_alea()
