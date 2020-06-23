@@ -16,8 +16,8 @@
       <file pinned="false" current-in-tab="true">
         <entry file="file://$PROJECT_DIR$/app/main/metriques_cluster.py">
           <provider selected="true" editor-type-id="text-editor">
-            <state relative-caret-position="287">
-              <caret line="781" column="30" lean-forward="true" selection-start-line="781" selection-start-column="30" selection-end-line="781" selection-end-column="30" />
+            <state relative-caret-position="334">
+              <caret line="690" column="40" selection-start-line="690" selection-start-column="40" selection-end-line="690" selection-end-column="40" />
               <folding>
                 <element signature="e#0#18#0" expanded="true" />
               </folding>
@@ -52,6 +52,7 @@
         <option value="$PROJECT_DIR$/app/main/cluster.py" />
         <option value="$PROJECT_DIR$/app/main/ioMelodie.py" />
         <option value="$PROJECT_DIR$/app/main/main.py" />
+        <option value="$PROJECT_DIR$/app/main/peak_detection.py" />
         <option value="$PROJECT_DIR$/app/main/metriques_cluster.py" />
       </list>
     </option>
@@ -67,7 +68,6 @@
       <foldersAlwaysOnTop value="true" />
     </navigator>
     <panes>
-      <pane id="Scope" />
       <pane id="ProjectPane">
         <subPane>
           <expand>
@@ -97,12 +97,59 @@
               <item name="Stage-AlgoMus" type="b2602c69:ProjectViewProjectNode" />
               <item name="Stage-AlgoMus" type="462c0819:PsiDirectoryNode" />
               <item name="app" type="462c0819:PsiDirectoryNode" />
+              <item name="data" type="462c0819:PsiDirectoryNode" />
+              <item name="output" type="462c0819:PsiDirectoryNode" />
+              <item name="peak_detection" type="462c0819:PsiDirectoryNode" />
+            </path>
+            <path>
+              <item name="Stage-AlgoMus" type="b2602c69:ProjectViewProjectNode" />
+              <item name="Stage-AlgoMus" type="462c0819:PsiDirectoryNode" />
+              <item name="app" type="462c0819:PsiDirectoryNode" />
+              <item name="data" type="462c0819:PsiDirectoryNode" />
+              <item name="output" type="462c0819:PsiDirectoryNode" />
+              <item name="peak_detection" type="462c0819:PsiDirectoryNode" />
+              <item name="Mozart_Theme" type="462c0819:PsiDirectoryNode" />
+            </path>
+            <path>
+              <item name="Stage-AlgoMus" type="b2602c69:ProjectViewProjectNode" />
+              <item name="Stage-AlgoMus" type="462c0819:PsiDirectoryNode" />
+              <item name="app" type="462c0819:PsiDirectoryNode" />
+              <item name="data" type="462c0819:PsiDirectoryNode" />
+              <item name="output" type="462c0819:PsiDirectoryNode" />
+              <item name="peak_detection" type="462c0819:PsiDirectoryNode" />
+              <item name="Mozart_Theme" type="462c0819:PsiDirectoryNode" />
+              <item name="frag_1" type="462c0819:PsiDirectoryNode" />
+            </path>
+            <path>
+              <item name="Stage-AlgoMus" type="b2602c69:ProjectViewProjectNode" />
+              <item name="Stage-AlgoMus" type="462c0819:PsiDirectoryNode" />
+              <item name="app" type="462c0819:PsiDirectoryNode" />
+              <item name="data" type="462c0819:PsiDirectoryNode" />
+              <item name="output" type="462c0819:PsiDirectoryNode" />
+              <item name="peak_detection" type="462c0819:PsiDirectoryNode" />
+              <item name="Mozart_Theme_4Variantes" type="462c0819:PsiDirectoryNode" />
+            </path>
+            <path>
+              <item name="Stage-AlgoMus" type="b2602c69:ProjectViewProjectNode" />
+              <item name="Stage-AlgoMus" type="462c0819:PsiDirectoryNode" />
+              <item name="app" type="462c0819:PsiDirectoryNode" />
+              <item name="data" type="462c0819:PsiDirectoryNode" />
+              <item name="output" type="462c0819:PsiDirectoryNode" />
+              <item name="peak_detection" type="462c0819:PsiDirectoryNode" />
+              <item name="Mozart_Theme_4Variantes" type="462c0819:PsiDirectoryNode" />
+              <item name="frag_1" type="462c0819:PsiDirectoryNode" />
+            </path>
+            <path>
+              <item name="Stage-AlgoMus" type="b2602c69:ProjectViewProjectNode" />
+              <item name="Stage-AlgoMus" type="462c0819:PsiDirectoryNode" />
+              <item name="app" type="462c0819:PsiDirectoryNode" />
               <item name="main" type="462c0819:PsiDirectoryNode" />
             </path>
           </expand>
           <select />
         </subPane>
       </pane>
+      <pane id="Scope" />
     </panes>
   </component>
   <component name="PropertiesComponent">
@@ -121,7 +168,7 @@
       </list>
     </option>
   </component>
-  <component name="RunManager" selected="Python.metriques_cluster">
+  <component name="RunManager" selected="Python.peak_detection">
     <configuration name="cluster" type="PythonConfigurationType" factoryName="Python" temporary="true">
       <module name="Stage-AlgoMus" />
       <option name="INTERPRETER_OPTIONS" value="" />
@@ -164,6 +211,27 @@
       <option name="INPUT_FILE" value="" />
       <method v="2" />
     </configuration>
+    <configuration name="peak_detection" type="PythonConfigurationType" factoryName="Python" temporary="true">
+      <module name="Stage-AlgoMus" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/app/main" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/app/main/peak_detection.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
     <configuration name="simil_eval" type="PythonConfigurationType" factoryName="Python" temporary="true">
       <module name="Stage-AlgoMus" />
       <option name="INTERPRETER_OPTIONS" value="" />
@@ -187,6 +255,7 @@
     </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="Python.peak_detection" />
         <item itemvalue="Python.metriques_cluster" />
         <item itemvalue="Python.cluster" />
         <item itemvalue="Python.simil_eval" />
@@ -216,9 +285,9 @@
     </todo-panel>
   </component>
   <component name="ToolWindowManager">
-    <frame x="-3" y="31" width="1926" height="1052" extended-state="6" />
+    <frame x="-3" y="31" width="1926" height="897" extended-state="6" />
     <layout>
-      <window_info active="true" content_ui="combo" id="Project" order="0" visible="true" weight="0.14783527" />
+      <window_info active="true" content_ui="combo" id="Project" order="0" visible="true" weight="0.19539614" />
       <window_info id="Structure" order="1" side_tool="true" weight="0.25" />
       <window_info id="Favorites" order="2" side_tool="true" />
       <window_info anchor="bottom" id="Version Control" order="0" />
@@ -234,74 +303,10 @@
       <window_info anchor="right" id="Commander" internal_type="SLIDING" order="0" type="SLIDING" weight="0.4" />
       <window_info anchor="right" id="Ant Build" order="1" weight="0.25" />
       <window_info anchor="right" content_ui="combo" id="Hierarchy" order="2" weight="0.25" />
-      <window_info active="true" anchor="right" id="Run" order="3" visible="true" weight="0.248394" />
+      <window_info anchor="right" id="Run" order="3" weight="0.1627409" />
     </layout>
-    <layout-to-restore>
-      <window_info active="true" content_ui="combo" id="Project" order="0" visible="true" weight="0.24549311" />
-      <window_info id="Structure" order="1" side_tool="true" weight="0.25" />
-      <window_info id="Favorites" order="2" side_tool="true" />
-      <window_info anchor="bottom" id="Version Control" order="0" />
-      <window_info anchor="bottom" id="Python Console" order="1" weight="0.32928178" />
-      <window_info anchor="bottom" id="Terminal" order="2" weight="0.32928178" />
-      <window_info anchor="bottom" id="Event Log" order="3" side_tool="true" />
-      <window_info anchor="bottom" id="Message" order="4" />
-      <window_info anchor="bottom" id="Find" order="5" weight="0.32928178" />
-      <window_info anchor="bottom" id="Debug" order="6" weight="0.4" />
-      <window_info anchor="bottom" id="Cvs" order="7" weight="0.25" />
-      <window_info anchor="bottom" id="Inspection" order="8" weight="0.4" />
-      <window_info anchor="bottom" id="TODO" order="9" weight="0.32928178" />
-      <window_info anchor="right" id="Commander" internal_type="SLIDING" order="0" type="SLIDING" weight="0.4" />
-      <window_info anchor="right" id="Ant Build" order="1" weight="0.25" />
-      <window_info anchor="right" content_ui="combo" id="Hierarchy" order="2" weight="0.25" />
-      <window_info anchor="right" id="Run" order="3" weight="0.24357602" />
-    </layout-to-restore>
   </component>
   <component name="editorHistoryManager">
-    <entry file="file://$PROJECT_DIR$/app/data/output/metriques_cluster/mozart_l2_connx_distrib.png" />
-    <entry file="file://$PROJECT_DIR$/app/data/output/metriques_cluster/mozart_l2_connx_shuffleMoy.png" />
-    <entry file="file://$PROJECT_DIR$/app/data/output/metriques_cluster/mozart_l2_dclustr_distrib.png" />
-    <entry file="file://$PROJECT_DIR$/app/data/output/metriques_cluster/mozart_l2_dclustr_shuffleMoy.png" />
-    <entry file="file://$PROJECT_DIR$/app/data/output/metriques_cluster/mozart_l2_dclustr_init.png" />
-    <entry file="file://$PROJECT_DIR$/app/data/output/metriques_cluster/mozart_l1_connx_init.png" />
-    <entry file="file://$PROJECT_DIR$/app/data/output/metriques_cluster/mozart_l2_connx_init.png" />
-    <entry file="file://$PROJECT_DIR$/app/data/output/metriques_cluster/mozart_l1_dclustr_init.png" />
-    <entry file="file://$PROJECT_DIR$/app/main/cluster.py">
-      <provider selected="true" editor-type-id="text-editor">
-        <state relative-caret-position="538">
-          <caret line="137" column="14" selection-start-line="124" selection-start-column="4" selection-end-line="137" selection-end-column="14" />
-          <folding>
-            <element signature="e#0#18#0" expanded="true" />
-          </folding>
-        </state>
-      </provider>
-    </entry>
-    <entry file="file://$PROJECT_DIR$/app/main/distance.py">
-      <provider selected="true" editor-type-id="text-editor">
-        <state relative-caret-position="2046">
-          <caret line="93" lean-forward="true" selection-start-line="93" selection-end-line="93" />
-          <folding>
-            <element signature="e#0#14#0" expanded="true" />
-          </folding>
-        </state>
-      </provider>
-    </entry>
-    <entry file="file://$PROJECT_DIR$/app/data/output/metriques_cluster/mozart_l1_thq_distrib.png" />
-    <entry file="file://$PROJECT_DIR$/app/data/output/metriques_cluster/mozart_l1_alea_distrib.png" />
-    <entry file="file://$PROJECT_DIR$/app/main/simil_eval.py">
-      <provider selected="true" editor-type-id="text-editor">
-        <state relative-caret-position="169">
-          <caret line="170" column="4" selection-start-line="170" selection-start-column="4" selection-end-line="171" selection-end-column="25" />
-          <folding>
-            <element signature="e#0#9#0" expanded="true" />
-          </folding>
-        </state>
-      </provider>
-    </entry>
-    <entry file="file://$PROJECT_DIR$/app/data/output/metriques_cluster/mozart_l1_distrib_alea_connx.png" />
-    <entry file="file://$PROJECT_DIR$/app/data/output/metriques_cluster/mozart_l2_distrib_alea_connx.png" />
-    <entry file="file://$PROJECT_DIR$/app/data/output/metriques_cluster/mozart_l2_distrib_alea_dclustr.png" />
-    <entry file="file://$PROJECT_DIR$/app/data/output/metriques_cluster/mozart_l2_distrib_thq.png" />
-    <entry file="file://$PROJECT_DIR$/app/data/output/metriques_cluster/mozart_l2_dclustr_alea_shuffleMoy.png" />
     <entry file="file://$PROJECT_DIR$/app/main/frag.py">
       <provider selected="true" editor-type-id="text-editor">
         <state relative-caret-position="-66">
@@ -363,10 +368,87 @@
         </state>
       </provider>
     </entry>
+    <entry file="file://$PROJECT_DIR$/app/data/output/peak_detection/Mozart_Theme_4Variantes/fragmentation">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="440">
+          <caret line="23" column="17" lean-forward="true" selection-end-line="5411" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/app/data/output/peak_detection/Mozart_Theme_4Variantes/metriques.png">
+      <provider selected="true" editor-type-id="images" />
+    </entry>
+    <entry file="file://$PROJECT_DIR$/app/data/output/peak_detection/Mozart_Theme_4Variantes/graphe_2.png">
+      <provider selected="true" editor-type-id="images" />
+    </entry>
+    <entry file="file://$PROJECT_DIR$/app/data/output/peak_detection/Mozart_Theme_4Variantes/graphe_1.png">
+      <provider selected="true" editor-type-id="images" />
+    </entry>
+    <entry file="file://$PROJECT_DIR$/app/data/output/simil_eval/A_variation1.png">
+      <provider selected="true" editor-type-id="images" />
+    </entry>
+    <entry file="file://$PROJECT_DIR$/app/data/output/peak_detection/Mozart_Theme_4Variantes/frag_1/l1_graphe_2.png">
+      <provider selected="true" editor-type-id="images" />
+    </entry>
+    <entry file="file://$PROJECT_DIR$/app/data/output/peak_detection/Mozart_Theme_4Variantes/frag_1/l1_fragmentation">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="660">
+          <caret line="30" column="36" lean-forward="true" selection-start-line="30" selection-start-column="36" selection-end-line="30" selection-end-column="36" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/app/data/output/peak_detection/Mozart_Theme_4Variantes/frag_1/l1_metriques.png">
+      <provider selected="true" editor-type-id="images" />
+    </entry>
+    <entry file="file://$PROJECT_DIR$/app/data/output/peak_detection/Mozart_Theme_4Variantes/frag_1/l1_graphe_1.png">
+      <provider selected="true" editor-type-id="images" />
+    </entry>
+    <entry file="file://$PROJECT_DIR$/app/main/peak_detection.py">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="1136">
+          <caret line="120" selection-start-line="120" selection-end-line="120" />
+          <folding>
+            <element signature="e#0#17#0" expanded="true" />
+          </folding>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/app/data/output/peak_detection/Mozart_Variante1/frag_1/l1_graphe_2.png">
+      <provider selected="true" editor-type-id="images" />
+    </entry>
+    <entry file="file://$PROJECT_DIR$/app/data/output/peak_detection/Mozart_Variante1/frag_1/l1_metriques.png">
+      <provider selected="true" editor-type-id="images" />
+    </entry>
+    <entry file="file://$PROJECT_DIR$/app/data/output/peak_detection/Mozart_Variante1/frag_1/l1_fragmentation">
+      <provider selected="true" editor-type-id="text-editor">
+        <state>
+          <caret selection-end-line="19423" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/app/data/output/peak_detection/Mozart_Variante1/frag_1/l1_graphe_1.png">
+      <provider selected="true" editor-type-id="images" />
+    </entry>
+    <entry file="file://$PROJECT_DIR$/app/data/output/peak_detection/Mozart_Theme/frag_1/l1_graphe_1.png">
+      <provider selected="true" editor-type-id="images" />
+    </entry>
+    <entry file="file://$PROJECT_DIR$/app/data/output/peak_detection/Mozart_Theme/frag_1/l1_fragmentation">
+      <provider selected="true" editor-type-id="text-editor">
+        <state>
+          <caret selection-end-line="5086" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/app/data/output/peak_detection/Mozart_Theme/frag_1/l1_graphe_2.png">
+      <provider selected="true" editor-type-id="images" />
+    </entry>
+    <entry file="file://$PROJECT_DIR$/app/data/output/peak_detection/Mozart_Theme/frag_1/l1_metriques.png">
+      <provider selected="true" editor-type-id="images" />
+    </entry>
     <entry file="file://$PROJECT_DIR$/app/main/metriques_cluster.py">
       <provider selected="true" editor-type-id="text-editor">
-        <state relative-caret-position="287">
-          <caret line="781" column="30" lean-forward="true" selection-start-line="781" selection-start-column="30" selection-end-line="781" selection-end-column="30" />
+        <state relative-caret-position="334">
+          <caret line="690" column="40" selection-start-line="690" selection-start-column="40" selection-end-line="690" selection-end-column="40" />
           <folding>
             <element signature="e#0#18#0" expanded="true" />
           </folding>

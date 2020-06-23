@@ -1,7 +1,7 @@
 import numpy as np
 import networkx as nx
 import music21
-import random
+import random, math
 import os, shutil
 
 
@@ -50,7 +50,7 @@ def init_L1(hauteurs, durees, points_coupe):
 
     a = np.zeros((taille, taille))
 
-    epsilon = 0.00001
+    epsilon = 0.0001
 
     for i in range(len(points_coupe) - 1):
         for j in range(i + 1, len(points_coupe) - 1):
@@ -80,7 +80,7 @@ def init_L2(hauteurs, durees, points_coupe):
 
     a = np.zeros((taille, taille))
 
-    epsilon = 0.00001
+    epsilon = 0.0001
 
     for i in range(len(points_coupe) - 1):
         for j in range(i + 1, len(points_coupe) - 1):
@@ -513,7 +513,7 @@ def metriques_mozart_thq(hauteurs, durees, duree_tot, fragmentation, output_path
            liste_densite_moy)
 
 
-def metriques_mozart_alea(hauteurs, durees, duree_tot, output_path, nb_seuils, sigma_taille_frag):
+def metriques_mozart_alea(hauteurs, durees, duree_tot, output_path, nb_exp, nb_seuils, sigma_taille_frag):
     """
     Thème et variantes, 2 motifs A et B
 
@@ -524,7 +524,7 @@ def metriques_mozart_alea(hauteurs, durees, duree_tot, output_path, nb_seuils, s
     """
     nb_shuf = 25
 
-    for i_frag_alea in range(5):
+    for i_frag_alea in range(nb_exp):
 
         frag_alea = fragmentation_aleatoire_2(16, sigma_taille_frag, durees, duree_tot)
         plot_fragmentation_partition(hauteurs, durees, output_path + "fragmentation_alea_" + str(i_frag_alea), frag_alea)
@@ -615,23 +615,28 @@ def plot_2(path, maxi, nb_seuils, nbs_clusters, tailles_moy, densites_moy):
     plt.close(fig)
 
 
-def plot_graphe_seuil(mat, seuil):
+def plot_graphe_seuil(output, mat, seuil):
 
     g_cut = (mat <= seuil) * mat
     G = nx.Graph(g_cut)
-    pos = nx.spring_layout(G)
+    to_remove = [k for k,v in G.degree() if v == 0]
+    for node in to_remove:
+        G.remove_node(node)
+    pos = nx.spring_layout(G, k=5/math.sqrt(G.order()), scale=5)
 
-    nx.draw_networkx_nodes(G, pos, node_size=700)
+    nx.draw_networkx_nodes(G, pos, node_size=500)
     nx.draw_networkx_edges(G, pos, edgelist=G.edges(), width=2)
-    nx.draw_networkx_labels(G, pos, font_size=20, font_family="sans-serif")
+    nx.draw_networkx_labels(G, pos, font_size=15, font_family="sans-serif")
 
-    #labels = nx.get_edge_attributes(G, 'weight')
-    #for k in labels.keys():
-    #    labels[k] = str(labels[k])[:4]
-    #nx.draw_networkx_edge_labels(G, pos, edge_labels=labels, font_size=8, font_family="sans-serif")
+    labels = nx.get_edge_attributes(G, 'weight')
+    for k in labels.keys():
+        labels[k] = str(labels[k])[:4]
+    nx.draw_networkx_edge_labels(G, pos, edge_labels=labels, font_size=8, font_family="sans-serif")
 
-    plt.axis("off")
-    plt.show()
+    plt.title("sommets : " + str(np.shape(mat)[0]) + " / seuil : " + str(seuil)[0:4])
+    plt.autoscale()
+    plt.savefig(output)
+    plt.close()
 
 
 def plot_mozart_seuil(seuil):
@@ -682,6 +687,8 @@ def plot_fragmentation_partition(hauteurs, durees, titre, frag):
             n = music21.note.Rest()
             n.style.color = couleurs[i_couleur]
             n.duration.quarterLength = durees[i]
+            if i == frag[i_frag - 1]:
+                n.lyric = str(i_frag - 1)
             melodie.append(n)
 
         elif durees[i] != 0:
@@ -689,7 +696,11 @@ def plot_fragmentation_partition(hauteurs, durees, titre, frag):
             n.style.color = couleurs[i_couleur]
             n.pitch.midi = hauteurs[i]
             n.duration.quarterLength = durees[i]
+            if i == frag[i_frag - 1]:
+                n.lyric = str(i_frag - 1)
             melodie.append(n)
+
+
 
     melodie.write("musicxml", titre)
 
@@ -764,44 +775,9 @@ def main():
                 if not os.path.isdir(output_final_path):
                     os.makedirs(output_final_path)
 
-                metriques_mozart_alea(hauteurs, durees, duree_tot, output_final_path, nb_seuils, i_var_taille)
+                metriques_mozart_alea(hauteurs, durees, duree_tot, output_final_path, 5, nb_seuils, i_var_taille)
 
-
-def peak_frag_alea(nb_exp):
-
-    input_init = "/home/user/Documents/Stage-AlgoMus/app/data/input/"
-    output_init = "/home/user/Documents/Stage-AlgoMus/app/data/output/metriques_cluster/"
-
-    if os.path.isdir(output_init):
-        shutil.rmtree(output_init)
-
-    data = ["Mozart_Theme_4Variantes", "Mozart_Variante1", "Mozart_Theme"]
-    reps = {
-        "Mozart_Theme_4Variantes": 3,
-        "Mozart_Theme": 15,
-        "Mozart_Variante1": 15
-    }
-
-    nb_seuils = 100
-
-    for i_data in data:
-
-        for i_exp in range(nb_exp):
-
-            input_path = os.path.join(input_init, i_data)
-            input_path += ".mxl"
-            output_data_path = os.path.join(output_init, i_data)
-
-            melodie = music21.converter.parse(input_path)
-            hauteurs, durees, duree_tot = ioMelodie.sequence_notes_and_rests(melodie, 0)
-
-            hauteurs, durees, duree_tot, fragmentation = repetitions_melodie(hauteurs, durees, duree_tot, list(), reps[i_data])
-            fragmentation = fragmentation_aleatoire_2(16, 1, durees, duree_tot)
-
-            if not os.path.isdir(output_data_path):
-                os.makedirs(output_data_path)
 
 if __name__ == "__main__":
 
-    #main()
-    #peak_frag_alea()
+    main()
