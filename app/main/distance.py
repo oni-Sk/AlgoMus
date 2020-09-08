@@ -367,7 +367,5 @@ if __name__ == '__main__':
 
     print(
         distance_L1(hauteurs[0:11], norm(durees[0:11], 16),
-                                  hauteurs[11:22], norm(durees[11:22], 16)),
-        distance_L2(hauteurs[0:11], norm(durees[0:11], 16),
                                   hauteurs[11:22], norm(durees[11:22], 16))
     )

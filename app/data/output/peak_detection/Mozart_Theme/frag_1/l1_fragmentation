@@ -2,13 +2,13 @@
 <!DOCTYPE score-partwise  PUBLIC "-//Recordare//DTD MusicXML 3.0 Partwise//EN" "http://www.musicxml.org/dtds/partwise.dtd">
 <score-partwise version="3.0">
   <work>
-    <work-title>[0, 17, 38, 54, 75, 91, 111, 127, 148, 164, 185, 201, 222, 238, 257, 275, 294, 312, 333, 352, 372, 389, 409, 425, 448, 469, 485, 504, 520, 540]</work-title>
+    <work-title>[0, 16, 36, 52, 73, 90, 110, 126, 145, 161, 182, 198, 219, 235, 255, 272, 292, 309, 329, 346, 366, 382, 403, 420, 441, 457, 477, 493, 514, 530, 540]</work-title>
   </work>
-  <movement-title>[0, 17, 38, 54, 75, 91, 111, 127, 148, 164, 185, 201, 222, 238, 257, 275, 294, 312, 333, 352, 372, 389, 409, 425, 448, 469, 485, 504, 520, 540]</movement-title>
+  <movement-title>[0, 16, 36, 52, 73, 90, 110, 126, 145, 161, 182, 198, 219, 235, 255, 272, 292, 309, 329, 346, 366, 382, 403, 420, 441, 457, 477, 493, 514, 530, 540]</movement-title>
   <identification>
     <creator type="composer">Music21</creator>
     <encoding>
-      <encoding-date>2020-06-24</encoding-date>
+      <encoding-date>2020-07-01</encoding-date>
       <software>music21 v.5.7.2</software>
     </encoding>
   </identification>
@@ -19,12 +19,12 @@
     </scaling>
   </defaults>
   <part-list>
-    <score-part id="Pc293950771c2411541941677bb059e5a">
+    <score-part id="P64e966ab3fc0e101083eee5b69d6b9f0">
       <part-name />
     </score-part>
   </part-list>
   <!--=========================== Part 1 ===========================-->
-  <part id="Pc293950771c2411541941677bb059e5a">
+  <part id="P64e966ab3fc0e101083eee5b69d6b9f0">
     <!--========================= Measure 1 ==========================-->
     <measure number="1">
       <attributes>
@@ -48,7 +48,7 @@
         <notehead color="#000000" parentheses="no">normal</notehead>
         <lyric name="1" number="1">
           <syllabic>single</syllabic>
-          <text>1</text>
+          <text>0</text>
         </lyric>
       </note>
       <note color="#000000">
@@ -202,15 +202,6 @@
     </measure>
     <!--========================= Measure 5 ==========================-->
     <measure number="5">
-      <note color="#000000">
-        <pitch>
-          <step>G</step>
-          <octave>5</octave>
-        </pitch>
-        <duration>10080</duration>
-        <type>quarter</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
-      </note>
       <note color="#0000FF">
         <pitch>
           <step>G</step>
@@ -221,8 +212,17 @@
         <notehead color="#0000FF" parentheses="no">normal</notehead>
         <lyric name="1" number="1">
           <syllabic>single</syllabic>
-          <text>2</text>
+          <text>1</text>
         </lyric>
+      </note>
+      <note color="#0000FF">
+        <pitch>
+          <step>G</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>10080</duration>
+        <type>quarter</type>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
       </note>
       <note color="#0000FF">
         <pitch>
@@ -375,23 +375,27 @@
     </measure>
     <!--========================= Measure 9 ==========================-->
     <measure number="9">
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>C</step>
           <octave>5</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
+        <lyric name="1" number="1">
+          <syllabic>single</syllabic>
+          <text>2</text>
+        </lyric>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>C</step>
           <octave>5</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
       </note>
       <note color="#000000">
         <pitch>
@@ -401,10 +405,6 @@
         <duration>10080</duration>
         <type>quarter</type>
         <notehead color="#000000" parentheses="no">normal</notehead>
-        <lyric name="1" number="1">
-          <syllabic>single</syllabic>
-          <text>3</text>
-        </lyric>
       </note>
       <note color="#000000">
         <pitch>
@@ -539,23 +539,27 @@
     </measure>
     <!--========================= Measure 13 =========================-->
     <measure number="13">
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>G</step>
           <octave>5</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <lyric name="1" number="1">
+          <syllabic>single</syllabic>
+          <text>3</text>
+        </lyric>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>G</step>
           <octave>5</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
       </note>
       <note color="#0000FF">
         <pitch>
@@ -565,10 +569,6 @@
         <duration>10080</duration>
         <type>quarter</type>
         <notehead color="#0000FF" parentheses="no">normal</notehead>
-        <lyric name="1" number="1">
-          <syllabic>single</syllabic>
-          <text>4</text>
-        </lyric>
       </note>
       <note color="#0000FF">
         <pitch>
@@ -721,23 +721,18 @@
         <type>quarter</type>
         <notehead color="#0000FF" parentheses="no">normal</notehead>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>C</step>
           <octave>5</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
-      </note>
-      <note color="#0000FF">
-        <pitch>
-          <step>G</step>
-          <octave>5</octave>
-        </pitch>
-        <duration>10080</duration>
-        <type>quarter</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
+        <lyric name="1" number="1">
+          <syllabic>single</syllabic>
+          <text>4</text>
+        </lyric>
       </note>
       <note color="#000000">
         <pitch>
@@ -747,10 +742,15 @@
         <duration>10080</duration>
         <type>quarter</type>
         <notehead color="#000000" parentheses="no">normal</notehead>
-        <lyric name="1" number="1">
-          <syllabic>single</syllabic>
-          <text>5</text>
-        </lyric>
+      </note>
+      <note color="#000000">
+        <pitch>
+          <step>G</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>10080</duration>
+        <type>quarter</type>
+        <notehead color="#000000" parentheses="no">normal</notehead>
       </note>
     </measure>
     <!--========================= Measure 18 =========================-->
@@ -894,15 +894,6 @@
         <type>quarter</type>
         <notehead color="#000000" parentheses="no">normal</notehead>
       </note>
-      <note color="#000000">
-        <pitch>
-          <step>F</step>
-          <octave>5</octave>
-        </pitch>
-        <duration>10080</duration>
-        <type>quarter</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
-      </note>
       <note color="#0000FF">
         <pitch>
           <step>F</step>
@@ -913,8 +904,17 @@
         <notehead color="#0000FF" parentheses="no">normal</notehead>
         <lyric name="1" number="1">
           <syllabic>single</syllabic>
-          <text>6</text>
+          <text>5</text>
         </lyric>
+      </note>
+      <note color="#0000FF">
+        <pitch>
+          <step>F</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>10080</duration>
+        <type>quarter</type>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
       </note>
     </measure>
     <!--========================= Measure 22 =========================-->
@@ -1067,15 +1067,6 @@
         <type>quarter</type>
         <notehead color="#0000FF" parentheses="no">normal</notehead>
       </note>
-      <note color="#0000FF">
-        <pitch>
-          <step>G</step>
-          <octave>5</octave>
-        </pitch>
-        <duration>10080</duration>
-        <type>quarter</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
-      </note>
       <note color="#000000">
         <pitch>
           <step>G</step>
@@ -1086,8 +1077,17 @@
         <notehead color="#000000" parentheses="no">normal</notehead>
         <lyric name="1" number="1">
           <syllabic>single</syllabic>
-          <text>7</text>
+          <text>6</text>
         </lyric>
+      </note>
+      <note color="#000000">
+        <pitch>
+          <step>G</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>10080</duration>
+        <type>quarter</type>
+        <notehead color="#000000" parentheses="no">normal</notehead>
       </note>
     </measure>
     <!--========================= Measure 26 =========================-->
@@ -1231,15 +1231,6 @@
         <type>quarter</type>
         <notehead color="#000000" parentheses="no">normal</notehead>
       </note>
-      <note color="#000000">
-        <pitch>
-          <step>F</step>
-          <octave>5</octave>
-        </pitch>
-        <duration>10080</duration>
-        <type>quarter</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
-      </note>
       <note color="#0000FF">
         <pitch>
           <step>F</step>
@@ -1250,8 +1241,17 @@
         <notehead color="#0000FF" parentheses="no">normal</notehead>
         <lyric name="1" number="1">
           <syllabic>single</syllabic>
-          <text>8</text>
+          <text>7</text>
         </lyric>
+      </note>
+      <note color="#0000FF">
+        <pitch>
+          <step>F</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>10080</duration>
+        <type>quarter</type>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
       </note>
     </measure>
     <!--========================= Measure 30 =========================-->
@@ -1395,32 +1395,36 @@
         <type>quarter</type>
         <notehead color="#0000FF" parentheses="no">normal</notehead>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>C</step>
           <octave>5</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
+        <lyric name="1" number="1">
+          <syllabic>single</syllabic>
+          <text>8</text>
+        </lyric>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>G</step>
           <octave>5</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>G</step>
           <octave>5</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
       </note>
     </measure>
     <!--========================= Measure 34 =========================-->
@@ -1433,10 +1437,6 @@
         <duration>10080</duration>
         <type>quarter</type>
         <notehead color="#000000" parentheses="no">normal</notehead>
-        <lyric name="1" number="1">
-          <syllabic>single</syllabic>
-          <text>9</text>
-        </lyric>
       </note>
       <note color="#000000">
         <pitch>
@@ -1559,32 +1559,36 @@
         <type>quarter</type>
         <notehead color="#000000" parentheses="no">normal</notehead>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>G</step>
           <octave>5</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <lyric name="1" number="1">
+          <syllabic>single</syllabic>
+          <text>9</text>
+        </lyric>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>F</step>
           <octave>5</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>F</step>
           <octave>5</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
       </note>
     </measure>
     <!--========================= Measure 38 =========================-->
@@ -1597,10 +1601,6 @@
         <duration>10080</duration>
         <type>quarter</type>
         <notehead color="#0000FF" parentheses="no">normal</notehead>
-        <lyric name="1" number="1">
-          <syllabic>single</syllabic>
-          <text>10</text>
-        </lyric>
       </note>
       <note color="#0000FF">
         <pitch>
@@ -1741,35 +1741,39 @@
         <type>quarter</type>
         <notehead color="#0000FF" parentheses="no">normal</notehead>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>G</step>
           <octave>5</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
+        <lyric name="1" number="1">
+          <syllabic>single</syllabic>
+          <text>10</text>
+        </lyric>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>G</step>
           <octave>5</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
       </note>
     </measure>
     <!--========================= Measure 42 =========================-->
     <measure number="42">
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>A</step>
           <octave>5</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
       </note>
       <note color="#000000">
         <pitch>
@@ -1779,10 +1783,6 @@
         <duration>10080</duration>
         <type>quarter</type>
         <notehead color="#000000" parentheses="no">normal</notehead>
-        <lyric name="1" number="1">
-          <syllabic>single</syllabic>
-          <text>11</text>
-        </lyric>
       </note>
       <note color="#000000">
         <pitch>
@@ -1905,35 +1905,39 @@
         <type>quarter</type>
         <notehead color="#000000" parentheses="no">normal</notehead>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>F</step>
           <octave>5</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <lyric name="1" number="1">
+          <syllabic>single</syllabic>
+          <text>11</text>
+        </lyric>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>F</step>
           <octave>5</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
       </note>
     </measure>
     <!--========================= Measure 46 =========================-->
     <measure number="46">
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>E</step>
           <octave>5</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
       </note>
       <note color="#0000FF">
         <pitch>
@@ -1943,10 +1947,6 @@
         <duration>10080</duration>
         <type>quarter</type>
         <notehead color="#0000FF" parentheses="no">normal</notehead>
-        <lyric name="1" number="1">
-          <syllabic>single</syllabic>
-          <text>12</text>
-        </lyric>
       </note>
       <note color="#0000FF">
         <pitch>
@@ -2087,36 +2087,6 @@
         <type>quarter</type>
         <notehead color="#0000FF" parentheses="no">normal</notehead>
       </note>
-      <note color="#0000FF">
-        <pitch>
-          <step>G</step>
-          <octave>5</octave>
-        </pitch>
-        <duration>10080</duration>
-        <type>quarter</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
-      </note>
-    </measure>
-    <!--========================= Measure 50 =========================-->
-    <measure number="50">
-      <note color="#0000FF">
-        <pitch>
-          <step>A</step>
-          <octave>5</octave>
-        </pitch>
-        <duration>10080</duration>
-        <type>quarter</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
-      </note>
-      <note color="#0000FF">
-        <pitch>
-          <step>A</step>
-          <octave>5</octave>
-        </pitch>
-        <duration>10080</duration>
-        <type>quarter</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
-      </note>
       <note color="#000000">
         <pitch>
           <step>G</step>
@@ -2127,8 +2097,38 @@
         <notehead color="#000000" parentheses="no">normal</notehead>
         <lyric name="1" number="1">
           <syllabic>single</syllabic>
-          <text>13</text>
+          <text>12</text>
         </lyric>
+      </note>
+    </measure>
+    <!--========================= Measure 50 =========================-->
+    <measure number="50">
+      <note color="#000000">
+        <pitch>
+          <step>A</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>10080</duration>
+        <type>quarter</type>
+        <notehead color="#000000" parentheses="no">normal</notehead>
+      </note>
+      <note color="#000000">
+        <pitch>
+          <step>A</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>10080</duration>
+        <type>quarter</type>
+        <notehead color="#000000" parentheses="no">normal</notehead>
+      </note>
+      <note color="#000000">
+        <pitch>
+          <step>G</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>10080</duration>
+        <type>quarter</type>
+        <notehead color="#000000" parentheses="no">normal</notehead>
       </note>
       <note color="#000000">
         <pitch>
@@ -2251,35 +2251,39 @@
         <type>quarter</type>
         <notehead color="#000000" parentheses="no">normal</notehead>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>F</step>
           <octave>5</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <lyric name="1" number="1">
+          <syllabic>single</syllabic>
+          <text>13</text>
+        </lyric>
       </note>
     </measure>
     <!--========================= Measure 54 =========================-->
     <measure number="54">
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>E</step>
           <octave>5</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>E</step>
           <octave>5</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
       </note>
       <note color="#0000FF">
         <pitch>
@@ -2289,10 +2293,6 @@
         <duration>10080</duration>
         <type>quarter</type>
         <notehead color="#0000FF" parentheses="no">normal</notehead>
-        <lyric name="1" number="1">
-          <syllabic>single</syllabic>
-          <text>14</text>
-        </lyric>
       </note>
       <note color="#0000FF">
         <pitch>
@@ -2424,26 +2424,30 @@
         <type>quarter</type>
         <notehead color="#0000FF" parentheses="no">normal</notehead>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>G</step>
           <octave>5</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
+        <lyric name="1" number="1">
+          <syllabic>single</syllabic>
+          <text>14</text>
+        </lyric>
       </note>
     </measure>
     <!--========================= Measure 58 =========================-->
     <measure number="58">
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>A</step>
           <octave>5</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
       </note>
       <note color="#000000">
         <pitch>
@@ -2453,10 +2457,6 @@
         <duration>10080</duration>
         <type>quarter</type>
         <notehead color="#000000" parentheses="no">normal</notehead>
-        <lyric name="1" number="1">
-          <syllabic>single</syllabic>
-          <text>15</text>
-        </lyric>
       </note>
       <note color="#000000">
         <pitch>
@@ -2600,32 +2600,27 @@
     </measure>
     <!--========================= Measure 62 =========================-->
     <measure number="62">
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>E</step>
           <octave>5</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <lyric name="1" number="1">
+          <syllabic>single</syllabic>
+          <text>15</text>
+        </lyric>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>E</step>
           <octave>5</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
-      </note>
-      <note color="#000000">
-        <pitch>
-          <step>D</step>
-          <octave>5</octave>
-        </pitch>
-        <duration>10080</duration>
-        <type>quarter</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
       </note>
       <note color="#0000FF">
         <pitch>
@@ -2635,10 +2630,15 @@
         <duration>10080</duration>
         <type>quarter</type>
         <notehead color="#0000FF" parentheses="no">normal</notehead>
-        <lyric name="1" number="1">
-          <syllabic>single</syllabic>
-          <text>16</text>
-        </lyric>
+      </note>
+      <note color="#0000FF">
+        <pitch>
+          <step>D</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>10080</duration>
+        <type>quarter</type>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
       </note>
     </measure>
     <!--========================= Measure 63 =========================-->
@@ -2773,23 +2773,27 @@
     </measure>
     <!--========================= Measure 66 =========================-->
     <measure number="66">
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>A</step>
           <octave>5</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
+        <lyric name="1" number="1">
+          <syllabic>single</syllabic>
+          <text>16</text>
+        </lyric>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>A</step>
           <octave>5</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
       </note>
       <note color="#000000">
         <pitch>
@@ -2799,10 +2803,6 @@
         <duration>10080</duration>
         <type>quarter</type>
         <notehead color="#000000" parentheses="no">normal</notehead>
-        <lyric name="1" number="1">
-          <syllabic>single</syllabic>
-          <text>17</text>
-        </lyric>
       </note>
       <note color="#000000">
         <pitch>
@@ -2946,32 +2946,36 @@
         <type>quarter</type>
         <notehead color="#000000" parentheses="no">normal</notehead>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>E</step>
           <octave>5</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <lyric name="1" number="1">
+          <syllabic>single</syllabic>
+          <text>17</text>
+        </lyric>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>D</step>
           <octave>5</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>D</step>
           <octave>5</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
       </note>
     </measure>
     <!--========================= Measure 71 =========================-->
@@ -2984,10 +2988,6 @@
         <duration>10080</duration>
         <type>quarter</type>
         <notehead color="#0000FF" parentheses="no">normal</notehead>
-        <lyric name="1" number="1">
-          <syllabic>single</syllabic>
-          <text>18</text>
-        </lyric>
       </note>
       <note color="#0000FF">
         <pitch>
@@ -3119,44 +3119,48 @@
         <type>quarter</type>
         <notehead color="#0000FF" parentheses="no">normal</notehead>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>A</step>
           <octave>5</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
+        <lyric name="1" number="1">
+          <syllabic>single</syllabic>
+          <text>18</text>
+        </lyric>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>G</step>
           <octave>5</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>G</step>
           <octave>5</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
       </note>
     </measure>
     <!--========================= Measure 75 =========================-->
     <measure number="75">
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>F</step>
           <octave>5</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
       </note>
       <note color="#000000">
         <pitch>
@@ -3166,10 +3170,6 @@
         <duration>10080</duration>
         <type>quarter</type>
         <notehead color="#000000" parentheses="no">normal</notehead>
-        <lyric name="1" number="1">
-          <syllabic>single</syllabic>
-          <text>19</text>
-        </lyric>
       </note>
       <note color="#000000">
         <pitch>
@@ -3292,62 +3292,66 @@
         <type>quarter</type>
         <notehead color="#000000" parentheses="no">normal</notehead>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>D</step>
           <octave>5</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <lyric name="1" number="1">
+          <syllabic>single</syllabic>
+          <text>19</text>
+        </lyric>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>D</step>
           <octave>5</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
       </note>
     </measure>
     <!--========================= Measure 79 =========================-->
     <measure number="79">
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>G</step>
           <octave>5</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>G</step>
           <octave>5</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>F</step>
           <octave>5</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>F</step>
           <octave>5</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
       </note>
     </measure>
     <!--========================= Measure 80 =========================-->
@@ -3360,10 +3364,6 @@
         <duration>10080</duration>
         <type>quarter</type>
         <notehead color="#0000FF" parentheses="no">normal</notehead>
-        <lyric name="1" number="1">
-          <syllabic>single</syllabic>
-          <text>20</text>
-        </lyric>
       </note>
       <note color="#0000FF">
         <pitch>
@@ -3465,62 +3465,66 @@
         <type>quarter</type>
         <notehead color="#0000FF" parentheses="no">normal</notehead>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>G</step>
           <octave>5</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
+        <lyric name="1" number="1">
+          <syllabic>single</syllabic>
+          <text>20</text>
+        </lyric>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>G</step>
           <octave>5</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
       </note>
     </measure>
     <!--========================= Measure 83 =========================-->
     <measure number="83">
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>F</step>
           <octave>5</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>F</step>
           <octave>5</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>E</step>
           <octave>5</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>E</step>
           <octave>5</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
       </note>
     </measure>
     <!--========================= Measure 84 =========================-->
@@ -3533,10 +3537,6 @@
         <duration>10080</duration>
         <type>quarter</type>
         <notehead color="#000000" parentheses="no">normal</notehead>
-        <lyric name="1" number="1">
-          <syllabic>single</syllabic>
-          <text>21</text>
-        </lyric>
       </note>
       <note color="#000000">
         <pitch>
@@ -3629,74 +3629,78 @@
         <type>quarter</type>
         <notehead color="#000000" parentheses="no">normal</notehead>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>D</step>
           <octave>5</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <lyric name="1" number="1">
+          <syllabic>single</syllabic>
+          <text>21</text>
+        </lyric>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>D</step>
           <octave>5</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
       </note>
     </measure>
     <!--========================= Measure 87 =========================-->
     <measure number="87">
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>G</step>
           <octave>5</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>G</step>
           <octave>5</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>F</step>
           <octave>5</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>F</step>
           <octave>5</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
       </note>
     </measure>
     <!--========================= Measure 88 =========================-->
     <measure number="88">
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>E</step>
           <octave>5</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
       </note>
       <note color="#0000FF">
         <pitch>
@@ -3807,65 +3811,69 @@
         <type>quarter</type>
         <notehead color="#0000FF" parentheses="no">normal</notehead>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>G</step>
           <octave>5</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
+        <lyric name="1" number="1">
+          <syllabic>single</syllabic>
+          <text>22</text>
+        </lyric>
       </note>
     </measure>
     <!--========================= Measure 91 =========================-->
     <measure number="91">
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>F</step>
           <octave>5</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>F</step>
           <octave>5</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>E</step>
           <octave>5</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>E</step>
           <octave>5</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
       </note>
     </measure>
     <!--========================= Measure 92 =========================-->
     <measure number="92">
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>D</step>
           <octave>5</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
       </note>
       <note color="#000000">
         <pitch>
@@ -3877,10 +3885,6 @@
         <dot />
         <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">begin</beam>
-        <lyric name="1" number="1">
-          <syllabic>single</syllabic>
-          <text>23</text>
-        </lyric>
       </note>
       <note color="#000000">
         <pitch>
@@ -3983,53 +3987,57 @@
     </measure>
     <!--========================= Measure 95 =========================-->
     <measure number="95">
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>G</step>
           <octave>5</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <lyric name="1" number="1">
+          <syllabic>single</syllabic>
+          <text>23</text>
+        </lyric>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>G</step>
           <octave>5</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>F</step>
           <octave>5</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>F</step>
           <octave>5</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
       </note>
     </measure>
     <!--========================= Measure 96 =========================-->
     <measure number="96">
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>E</step>
           <octave>5</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
       </note>
       <note color="#0000FF">
         <pitch>
@@ -4161,46 +4169,50 @@
         <type>quarter</type>
         <notehead color="#0000FF" parentheses="no">normal</notehead>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>F</step>
           <octave>5</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
+        <lyric name="1" number="1">
+          <syllabic>single</syllabic>
+          <text>24</text>
+        </lyric>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>E</step>
           <octave>5</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>E</step>
           <octave>5</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
       </note>
     </measure>
     <!--======================== Measure 100 =========================-->
     <measure number="100">
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>D</step>
           <octave>5</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>D</step>
           <octave>5</octave>
@@ -4208,28 +4220,28 @@
         <duration>7560</duration>
         <type>eighth</type>
         <dot />
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">begin</beam>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>E</step>
           <octave>5</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">end</beam>
         <beam number="2">backward hook</beam>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>C</step>
           <octave>5</octave>
         </pitch>
         <duration>20160</duration>
         <type>half</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
       </note>
     </measure>
     <!--======================== Measure 101 =========================-->
@@ -4242,10 +4254,6 @@
         <duration>10080</duration>
         <type>quarter</type>
         <notehead color="#000000" parentheses="no">normal</notehead>
-        <lyric name="1" number="1">
-          <syllabic>single</syllabic>
-          <text>25</text>
-        </lyric>
       </note>
       <note color="#000000">
         <pitch>
@@ -4325,46 +4333,50 @@
         <type>quarter</type>
         <notehead color="#000000" parentheses="no">normal</notehead>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>G</step>
           <octave>5</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <lyric name="1" number="1">
+          <syllabic>single</syllabic>
+          <text>25</text>
+        </lyric>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>F</step>
           <octave>5</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>F</step>
           <octave>5</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
       </note>
     </measure>
     <!--======================== Measure 104 =========================-->
     <measure number="104">
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>E</step>
           <octave>5</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>E</step>
           <octave>5</octave>
@@ -4372,49 +4384,49 @@
         <duration>7560</duration>
         <type>eighth</type>
         <dot />
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">begin</beam>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>F</step>
           <octave>5</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">end</beam>
         <beam number="2">backward hook</beam>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>E</step>
           <octave>5</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>D</step>
           <octave>5</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
       </note>
     </measure>
     <!--======================== Measure 105 =========================-->
     <measure number="105">
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>C</step>
           <octave>5</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
       </note>
       <note color="#0000FF">
         <pitch>
@@ -4424,10 +4436,6 @@
         <duration>10080</duration>
         <type>quarter</type>
         <notehead color="#0000FF" parentheses="no">normal</notehead>
-        <lyric name="1" number="1">
-          <syllabic>single</syllabic>
-          <text>26</text>
-        </lyric>
       </note>
       <note color="#0000FF">
         <pitch>
@@ -4498,46 +4506,50 @@
         <type>quarter</type>
         <notehead color="#0000FF" parentheses="no">normal</notehead>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>F</step>
           <octave>5</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
+        <lyric name="1" number="1">
+          <syllabic>single</syllabic>
+          <text>26</text>
+        </lyric>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>E</step>
           <octave>5</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>E</step>
           <octave>5</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
       </note>
     </measure>
     <!--======================== Measure 108 =========================-->
     <measure number="108">
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>D</step>
           <octave>5</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>D</step>
           <octave>5</octave>
@@ -4545,40 +4557,40 @@
         <duration>7560</duration>
         <type>eighth</type>
         <dot />
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">begin</beam>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>E</step>
           <octave>5</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">end</beam>
         <beam number="2">backward hook</beam>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>C</step>
           <octave>5</octave>
         </pitch>
         <duration>20160</duration>
         <type>half</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
       </note>
     </measure>
     <!--======================== Measure 109 =========================-->
     <measure number="109">
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>G</step>
           <octave>5</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
       </note>
       <note color="#000000">
         <pitch>
@@ -4588,10 +4600,6 @@
         <duration>10080</duration>
         <type>quarter</type>
         <notehead color="#000000" parentheses="no">normal</notehead>
-        <lyric name="1" number="1">
-          <syllabic>single</syllabic>
-          <text>27</text>
-        </lyric>
       </note>
       <note color="#000000">
         <pitch>
@@ -4662,46 +4670,50 @@
         <type>quarter</type>
         <notehead color="#000000" parentheses="no">normal</notehead>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>G</step>
           <octave>5</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <lyric name="1" number="1">
+          <syllabic>single</syllabic>
+          <text>27</text>
+        </lyric>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>F</step>
           <octave>5</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>F</step>
           <octave>5</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
       </note>
     </measure>
     <!--======================== Measure 112 =========================-->
     <measure number="112">
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>E</step>
           <octave>5</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>E</step>
           <octave>5</octave>
@@ -4709,37 +4721,37 @@
         <duration>7560</duration>
         <type>eighth</type>
         <dot />
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">begin</beam>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>F</step>
           <octave>5</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">end</beam>
         <beam number="2">backward hook</beam>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>E</step>
           <octave>5</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>D</step>
           <octave>5</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
       </note>
     </measure>
     <!--======================== Measure 113 =========================-->
@@ -4752,10 +4764,6 @@
         <duration>10080</duration>
         <type>quarter</type>
         <notehead color="#0000FF" parentheses="no">normal</notehead>
-        <lyric name="1" number="1">
-          <syllabic>single</syllabic>
-          <text>28</text>
-        </lyric>
       </note>
       <note color="#0000FF">
         <pitch>
@@ -4844,37 +4852,41 @@
         <type>quarter</type>
         <notehead color="#0000FF" parentheses="no">normal</notehead>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>E</step>
           <octave>5</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
+        <lyric name="1" number="1">
+          <syllabic>single</syllabic>
+          <text>28</text>
+        </lyric>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>E</step>
           <octave>5</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
       </note>
     </measure>
     <!--======================== Measure 116 =========================-->
     <measure number="116">
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>D</step>
           <octave>5</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>D</step>
           <octave>5</octave>
@@ -4882,28 +4894,28 @@
         <duration>7560</duration>
         <type>eighth</type>
         <dot />
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">begin</beam>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>E</step>
           <octave>5</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">end</beam>
         <beam number="2">backward hook</beam>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>C</step>
           <octave>5</octave>
         </pitch>
         <duration>20160</duration>
         <type>half</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
       </note>
     </measure>
     <!--======================== Measure 117 =========================-->
@@ -4916,10 +4928,6 @@
         <duration>10080</duration>
         <type>quarter</type>
         <notehead color="#000000" parentheses="no">normal</notehead>
-        <lyric name="1" number="1">
-          <syllabic>single</syllabic>
-          <text>29</text>
-        </lyric>
       </note>
       <note color="#000000">
         <pitch>
@@ -5008,37 +5016,41 @@
         <type>quarter</type>
         <notehead color="#000000" parentheses="no">normal</notehead>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>F</step>
           <octave>5</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <lyric name="1" number="1">
+          <syllabic>single</syllabic>
+          <text>29</text>
+        </lyric>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>F</step>
           <octave>5</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
       </note>
     </measure>
     <!--======================== Measure 120 =========================-->
     <measure number="120">
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>E</step>
           <octave>5</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>E</step>
           <octave>5</octave>
@@ -5046,37 +5058,37 @@
         <duration>7560</duration>
         <type>eighth</type>
         <dot />
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">begin</beam>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>F</step>
           <octave>5</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">end</beam>
         <beam number="2">backward hook</beam>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>E</step>
           <octave>5</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>D</step>
           <octave>5</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
       </note>
       <barline location="right">
         <bar-style>light-heavy</bar-style>

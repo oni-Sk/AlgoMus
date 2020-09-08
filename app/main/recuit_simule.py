@@ -1,4 +1,4 @@
-import os, shutil
+import os, shutil, random
 import music21
 import networkx as nx
 import numpy as np
@@ -69,7 +69,7 @@ def plot_metriques_frags_graphes(output, matrice, nb_seuils, densites, hauteurs,
     #Avoir le même identifiant pour les pics de densité et nom fichier graphes
 
 
-def peak_frag_alea(nb_exp):
+def peak_frag_alea(nb_exp, taille_moy, var_alea):
 
     input_init = "/home/user/Documents/Stage-AlgoMus/app/data/input/"
     output_init = "/home/user/Documents/Stage-AlgoMus/app/data/output/peak_detection/"
@@ -77,7 +77,7 @@ def peak_frag_alea(nb_exp):
     if os.path.isdir(output_init):
         shutil.rmtree(output_init)
 
-    data = ["Mozart_Theme_4Variantes", "Mozart_Variante1", "Mozart_Theme"]
+    data = ["Mozart_Variante1", "Mozart_Theme"]#, "Mozart_Theme_4Variantes"]
     reps = {
         "Mozart_Theme_4Variantes": 3,
         "Mozart_Theme": 15,
@@ -104,7 +104,7 @@ def peak_frag_alea(nb_exp):
             if not os.path.isdir(output_frag_path):
                 os.makedirs(output_frag_path)
 
-            frag = metriques_cluster.fragmentation_aleatoire_2(16, 1, durees, duree_tot)
+            frag = metriques_cluster.fragmentation_aleatoire_2(taille_moy, var_alea, durees, duree_tot)
             matrice_l1 = metriques_cluster.init_L1(hauteurs, durees, frag)
             matrice_l2 = metriques_cluster.init_L2(hauteurs, durees, frag)
 
@@ -117,9 +117,105 @@ def peak_frag_alea(nb_exp):
             #plot_metriques_frags_graphes(output_final_path)
 
 
+def heuristique_fragmentation_initiale(hauteurs, durees, duree_tot):
+    pass
+
+
+def seuil_remarquable(matrice, nb_seuils):
+    """
+    Distribution et densité examinées pour détecter un seuil particulier à partir duquel les clusters sont bien délimités
+
+    Retourne (seuils, clusters) la valeur du seuil et les clusters non-isolés
+    Retourne (-1, None) si aucun seuil identifié
+    """
+    #_, _, densites, _ = metriques_cluster.metriques_seuil_progressif_dclustr(matrice, nb_seuils)
+    #seuils = np.linspace(np.amax(matrice), 0, nb_seuils)
+    #indices_pic_densite = seuil_dist_absolu(densites, 0.9)
+    #seuils_pics = [seuils[i] for i in indices_pic_densite]
+    pass
+
+
+def metriques_fragmentation(matrice):
+    pass
+
+
+def choix_voisin_alea(frag):
+    pass
+
+
+def proba_recalcul_matrice():
+    """
+        Proba de recalculer la matrice de distance / densité à l'étape i.
+        Clusters et Métriques disponibles pour la solution i - 1 ?
+            2 cas :
+        _ Oui
+        _ Non
+    """
+    pass
+
+
+def proba_garder_voisin():
+    """
+        Proba de conserver la solution voisine choisie à l'étape i.
+        Clusters et Métriques disponibles pour la solution i - 1 ?
+        Clusters et Métriques disponibles pour la solution i ?
+            4 cas :
+        _ i - 1 : Oui // i : Oui
+        _ i - 1 : Oui // i : Non
+        _ i - 1 : Non // i : Oui
+        _ i - 1 : Non // i : Non
+    """
+    pass
+
+
+def recuit_simule(input_data, nb_iterations, p_metriques=1):
+
+    # Données initiales
+
+    temperatures = np.linspace(1, 0, nb_iterations)
+    nb_seuils = 100
+
+    melodie = music21.converter.parse(input_data)
+    hauteurs, durees, duree_tot = ioMelodie.sequence_notes_and_rests(melodie, 0)
+
+
+    # Solution initiale - Première itération // initialisation étape i - 1 et étape i
+
+    frag = heuristique_fragmentation_initiale(hauteurs, durees, duree_tot)
+    matrice_l1 = metriques_cluster.init_L1(hauteurs, durees, frag)
+
+    res_seuil, res_clusters = seuil_remarquable(matrice_l1, nb_seuils)
+    res_poids, res_taille = metriques_fragmentation(matrice_l1) if res_seuil != -1 else (-1, -1)
+
+
+    # Boucle du recuit simulé
+    # ajouter stabilité moy métriques à la condition d'arrêt / nb ité sans changer solution
+
+    i_temp = 0
+    while temperatures[i_temp] > 0:
+
+        frag_vois = choix_voisin_alea(frag)
+
+        # proba_recalcul_matrice fct de clusters dispos ou non étape i - 1 (res)
+        if random.uniform(0, 1) <= proba_recalcul_matrice():
+            matrice_vois = metriques_cluster.init_L1(hauteurs, durees, frag_vois)
+            vois_seuil, vois_clusters = seuil_remarquable(matrice_vois, nb_seuils)
+            vois_poids, vois_taille = metriques_fragmentation(matrice_vois) if res_seuil != -1 else (-1, -1)
+
+        # proba_garder_voisin fct de clusters dispos ou non étape i - 1 et i (res et vois)
+        if random.uniform(0, 1) <= proba_garder_voisin():
+            frag, matrice_l1 = frag_vois, matrice_vois
+            res_seuil, res_clusters, res_poids, res_taille = vois_seuil, vois_clusters, vois_poids, vois_taille
+
+    i_temp += 1
+
+
 if __name__ == "__main__":
 
-    peak_frag_alea(1)
+    peak_frag_alea(1, 16, 0.5)
+
+    #input_data = "/home/user/Documents/Stage-AlgoMus/app/data/input/Mozart_Theme.mxl"
+    #recuit_simule(input_data)
 
     # input = "/home/user/Documents/Stage-AlgoMus/app/data/input/Mozart_Theme_4Variantes.mxl"
     # output = "/home/user/Documents/Stage-AlgoMus/app/data/output/peak_detection/Mozart_Theme_4Variantes/"

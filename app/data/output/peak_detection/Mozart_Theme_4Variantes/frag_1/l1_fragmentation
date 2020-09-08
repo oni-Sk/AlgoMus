@@ -2,13 +2,13 @@
 <!DOCTYPE score-partwise  PUBLIC "-//Recordare//DTD MusicXML 3.0 Partwise//EN" "http://www.musicxml.org/dtds/partwise.dtd">
 <score-partwise version="3.0">
   <work>
-    <work-title>[0, 19, 44, 95, 153, 195, 243, 281, 318, 381, 418, 436, 486, 546, 596, 646, 679, 711, 772, 820, 841, 862, 915, 977, 1026, 1066, 1104, 1134, 1195, 1236]</work-title>
+    <work-title>[0, 17, 39, 92, 152, 199, 246, 283, 322, 379, 416, 433, 468, 521, 578, 623, 664, 701, 749, 802, 833, 849, 895, 949, 998, 1042, 1082, 1116, 1164, 1217, 1236]</work-title>
   </work>
-  <movement-title>[0, 19, 44, 95, 153, 195, 243, 281, 318, 381, 418, 436, 486, 546, 596, 646, 679, 711, 772, 820, 841, 862, 915, 977, 1026, 1066, 1104, 1134, 1195, 1236]</movement-title>
+  <movement-title>[0, 17, 39, 92, 152, 199, 246, 283, 322, 379, 416, 433, 468, 521, 578, 623, 664, 701, 749, 802, 833, 849, 895, 949, 998, 1042, 1082, 1116, 1164, 1217, 1236]</movement-title>
   <identification>
     <creator type="composer">Music21</creator>
     <encoding>
-      <encoding-date>2020-06-24</encoding-date>
+      <encoding-date>2020-07-01</encoding-date>
       <software>music21 v.5.7.2</software>
     </encoding>
   </identification>
@@ -19,12 +19,12 @@
     </scaling>
   </defaults>
   <part-list>
-    <score-part id="P8230e4ee984780427d49cff5282f6794">
+    <score-part id="P1a1fe2876d593936724920f9198396f5">
       <part-name />
     </score-part>
   </part-list>
   <!--=========================== Part 1 ===========================-->
-  <part id="P8230e4ee984780427d49cff5282f6794">
+  <part id="P1a1fe2876d593936724920f9198396f5">
     <!--========================= Measure 1 ==========================-->
     <measure number="1">
       <attributes>
@@ -48,7 +48,7 @@
         <notehead color="#000000" parentheses="no">normal</notehead>
         <lyric name="1" number="1">
           <syllabic>single</syllabic>
-          <text>1</text>
+          <text>0</text>
         </lyric>
       </note>
       <note color="#000000">
@@ -211,23 +211,18 @@
         <type>quarter</type>
         <notehead color="#000000" parentheses="no">normal</notehead>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>G</step>
           <octave>5</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
-      </note>
-      <note color="#000000">
-        <pitch>
-          <step>F</step>
-          <octave>5</octave>
-        </pitch>
-        <duration>10080</duration>
-        <type>quarter</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <lyric name="1" number="1">
+          <syllabic>single</syllabic>
+          <text>1</text>
+        </lyric>
       </note>
       <note color="#0000FF">
         <pitch>
@@ -237,10 +232,15 @@
         <duration>10080</duration>
         <type>quarter</type>
         <notehead color="#0000FF" parentheses="no">normal</notehead>
-        <lyric name="1" number="1">
-          <syllabic>single</syllabic>
-          <text>2</text>
-        </lyric>
+      </note>
+      <note color="#0000FF">
+        <pitch>
+          <step>F</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>10080</duration>
+        <type>quarter</type>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
       </note>
     </measure>
     <!--========================= Measure 6 ==========================-->
@@ -408,58 +408,62 @@
         <beam number="1">continue</beam>
         <beam number="2">begin</beam>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>C</step>
           <octave>5</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">end</beam>
         <beam number="2">end</beam>
+        <lyric name="1" number="1">
+          <syllabic>single</syllabic>
+          <text>2</text>
+        </lyric>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>B</step>
           <octave>4</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">begin</beam>
         <beam number="2">begin</beam>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>C</step>
           <octave>5</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">continue</beam>
         <beam number="2">end</beam>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>B</step>
           <octave>4</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">continue</beam>
         <beam number="2">begin</beam>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>C</step>
           <octave>5</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">end</beam>
         <beam number="2">end</beam>
       </note>
@@ -473,10 +477,6 @@
         <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">begin</beam>
         <beam number="2">begin</beam>
-        <lyric name="1" number="1">
-          <syllabic>single</syllabic>
-          <text>3</text>
-        </lyric>
       </note>
       <note color="#000000">
         <pitch>
@@ -1025,7 +1025,7 @@
         <beam number="1">end</beam>
         <beam number="2">end</beam>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>F</step>
           <alter>1</alter>
@@ -1034,29 +1034,33 @@
         <duration>2520</duration>
         <type>16th</type>
         <accidental>sharp</accidental>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">begin</beam>
         <beam number="2">begin</beam>
+        <lyric name="1" number="1">
+          <syllabic>single</syllabic>
+          <text>3</text>
+        </lyric>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>G</step>
           <octave>5</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">continue</beam>
         <beam number="2">end</beam>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>A</step>
           <octave>5</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">continue</beam>
         <beam number="2">begin</beam>
       </note>
@@ -1070,10 +1074,6 @@
         <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">end</beam>
         <beam number="2">end</beam>
-        <lyric name="1" number="1">
-          <syllabic>single</syllabic>
-          <text>4</text>
-        </lyric>
       </note>
       <note color="#0000FF">
         <pitch>
@@ -1762,7 +1762,7 @@
           </tuplet>
         </notations>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>E</step>
           <octave>5</octave>
@@ -1774,8 +1774,12 @@
           <normal-notes>2</normal-notes>
           <normal-type>eighth</normal-type>
         </time-modification>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">continue</beam>
+        <lyric name="1" number="1">
+          <syllabic>single</syllabic>
+          <text>4</text>
+        </lyric>
       </note>
       <note color="#000000">
         <pitch>
@@ -1794,10 +1798,6 @@
         <notations>
           <tuplet number="1" type="stop" />
         </notations>
-        <lyric name="1" number="1">
-          <syllabic>single</syllabic>
-          <text>5</text>
-        </lyric>
       </note>
       <note color="#000000">
         <pitch>
@@ -2630,7 +2630,7 @@
           </tuplet>
         </notations>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>F</step>
           <alter>1</alter>
@@ -2644,14 +2644,10 @@
           <normal-notes>2</normal-notes>
           <normal-type>eighth</normal-type>
         </time-modification>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">continue</beam>
-        <lyric name="1" number="1">
-          <syllabic>single</syllabic>
-          <text>6</text>
-        </lyric>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>G</step>
           <octave>5</octave>
@@ -2663,13 +2659,13 @@
           <normal-notes>2</normal-notes>
           <normal-type>eighth</normal-type>
         </time-modification>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">end</beam>
         <notations>
           <tuplet number="1" type="stop" />
         </notations>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>E</step>
           <octave>6</octave>
@@ -2681,7 +2677,7 @@
           <normal-notes>2</normal-notes>
           <normal-type>eighth</normal-type>
         </time-modification>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">begin</beam>
         <notations>
           <tuplet bracket="yes" number="1" placement="above" type="start">
@@ -2696,7 +2692,7 @@
           </tuplet>
         </notations>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>C</step>
           <octave>6</octave>
@@ -2708,7 +2704,7 @@
           <normal-notes>2</normal-notes>
           <normal-type>eighth</normal-type>
         </time-modification>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">continue</beam>
       </note>
       <note color="#0000FF">
@@ -2728,6 +2724,10 @@
         <notations>
           <tuplet number="1" type="stop" />
         </notations>
+        <lyric name="1" number="1">
+          <syllabic>single</syllabic>
+          <text>5</text>
+        </lyric>
       </note>
       <note color="#0000FF">
         <pitch>
@@ -3574,45 +3574,45 @@
         <duration>5040</duration>
         <type>eighth</type>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>C</step>
           <octave>5</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">begin</beam>
         <beam number="2">begin</beam>
-        <lyric name="1" number="1">
-          <syllabic>single</syllabic>
-          <text>7</text>
-        </lyric>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>E</step>
           <octave>5</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">end</beam>
         <beam number="2">end</beam>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>G</step>
           <octave>5</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
       </note>
       <note color="#000000">
         <rest />
         <duration>5040</duration>
         <type>eighth</type>
+        <lyric name="1" number="1">
+          <syllabic>single</syllabic>
+          <text>6</text>
+        </lyric>
       </note>
       <note color="#000000">
         <pitch>
@@ -3936,20 +3936,16 @@
         <duration>5040</duration>
         <type>eighth</type>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>G</step>
           <octave>5</octave>
         </pitch>
         <duration>5040</duration>
         <type>eighth</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
-        <lyric name="1" number="1">
-          <syllabic>single</syllabic>
-          <text>8</text>
-        </lyric>
+        <notehead color="#000000" parentheses="no">normal</notehead>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>F</step>
           <alter>1</alter>
@@ -3958,12 +3954,16 @@
         <duration>10080</duration>
         <type>quarter</type>
         <accidental>sharp</accidental>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
       </note>
       <note color="#0000FF">
         <rest />
         <duration>5040</duration>
         <type>eighth</type>
+        <lyric name="1" number="1">
+          <syllabic>single</syllabic>
+          <text>7</text>
+        </lyric>
       </note>
       <note color="#0000FF">
         <pitch>
@@ -4314,51 +4314,47 @@
         <beam number="1">end</beam>
         <beam number="2">end</beam>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>G</step>
           <octave>5</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">begin</beam>
         <beam number="2">begin</beam>
-        <lyric name="1" number="1">
-          <syllabic>single</syllabic>
-          <text>9</text>
-        </lyric>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>A</step>
           <octave>5</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">continue</beam>
         <beam number="2">end</beam>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>B</step>
           <octave>5</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">continue</beam>
         <beam number="2">begin</beam>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>C</step>
           <octave>6</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">end</beam>
         <beam number="2">end</beam>
       </note>
@@ -4375,6 +4371,10 @@
         <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">begin</beam>
         <beam number="2">begin</beam>
+        <lyric name="1" number="1">
+          <syllabic>single</syllabic>
+          <text>8</text>
+        </lyric>
       </note>
       <note color="#000000">
         <pitch>
@@ -4959,28 +4959,32 @@
         <beam number="1">continue</beam>
         <beam number="2">begin</beam>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>F</step>
           <octave>4</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">end</beam>
         <beam number="2">end</beam>
+        <lyric name="1" number="1">
+          <syllabic>single</syllabic>
+          <text>9</text>
+        </lyric>
       </note>
     </measure>
     <!--========================= Measure 38 =========================-->
     <measure number="38">
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>E</step>
           <octave>4</octave>
         </pitch>
         <duration>5040</duration>
         <type>eighth</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">begin</beam>
       </note>
       <note color="#0000FF">
@@ -4992,10 +4996,6 @@
         <type>eighth</type>
         <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">end</beam>
-        <lyric name="1" number="1">
-          <syllabic>single</syllabic>
-          <text>10</text>
-        </lyric>
       </note>
       <note color="#0000FF">
         <pitch>
@@ -5359,23 +5359,27 @@
     </measure>
     <!--========================= Measure 42 =========================-->
     <measure number="42">
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>A</step>
           <octave>5</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
+        <lyric name="1" number="1">
+          <syllabic>single</syllabic>
+          <text>10</text>
+        </lyric>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>A</step>
           <octave>5</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
       </note>
       <note color="#000000">
         <pitch>
@@ -5385,10 +5389,6 @@
         <duration>10080</duration>
         <type>quarter</type>
         <notehead color="#000000" parentheses="no">normal</notehead>
-        <lyric name="1" number="1">
-          <syllabic>single</syllabic>
-          <text>11</text>
-        </lyric>
       </note>
       <note color="#000000">
         <pitch>
@@ -5532,32 +5532,36 @@
         <type>quarter</type>
         <notehead color="#000000" parentheses="no">normal</notehead>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>E</step>
           <octave>5</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <lyric name="1" number="1">
+          <syllabic>single</syllabic>
+          <text>11</text>
+        </lyric>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>D</step>
           <octave>5</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>D</step>
           <octave>5</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
       </note>
     </measure>
     <!--========================= Measure 47 =========================-->
@@ -5570,10 +5574,6 @@
         <duration>10080</duration>
         <type>quarter</type>
         <notehead color="#0000FF" parentheses="no">normal</notehead>
-        <lyric name="1" number="1">
-          <syllabic>single</syllabic>
-          <text>12</text>
-        </lyric>
       </note>
       <note color="#0000FF">
         <pitch>
@@ -5888,62 +5888,66 @@
         <beam number="1">end</beam>
         <beam number="2">end</beam>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>D</step>
           <octave>6</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">begin</beam>
         <beam number="2">begin</beam>
+        <lyric name="1" number="1">
+          <syllabic>single</syllabic>
+          <text>12</text>
+        </lyric>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>C</step>
           <octave>6</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">continue</beam>
         <beam number="2">end</beam>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>B</step>
           <octave>5</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">continue</beam>
         <beam number="2">begin</beam>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>A</step>
           <octave>5</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">end</beam>
         <beam number="2">end</beam>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>A</step>
           <octave>5</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">begin</beam>
         <beam number="2">begin</beam>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>G</step>
           <alter>0</alter>
@@ -5952,66 +5956,66 @@
         <duration>2520</duration>
         <type>16th</type>
         <accidental>natural</accidental>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">continue</beam>
         <beam number="2">end</beam>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>E</step>
           <octave>6</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">continue</beam>
         <beam number="2">begin</beam>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>D</step>
           <octave>6</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">end</beam>
         <beam number="2">end</beam>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>C</step>
           <octave>6</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">begin</beam>
         <beam number="2">begin</beam>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>B</step>
           <octave>5</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">continue</beam>
         <beam number="2">end</beam>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>A</step>
           <octave>5</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">continue</beam>
         <beam number="2">begin</beam>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>G</step>
           <octave>5</octave>
@@ -6019,7 +6023,7 @@
         <duration>2520</duration>
         <tie type="start" />
         <type>16th</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">end</beam>
         <beam number="2">end</beam>
         <notations>
@@ -6029,7 +6033,7 @@
     </measure>
     <!--========================= Measure 51 =========================-->
     <measure number="51">
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>G</step>
           <octave>5</octave>
@@ -6037,76 +6041,76 @@
         <duration>2520</duration>
         <tie type="stop" />
         <type>16th</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">begin</beam>
         <beam number="2">begin</beam>
         <notations>
           <tied type="stop" />
         </notations>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>F</step>
           <octave>5</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">continue</beam>
         <beam number="2">end</beam>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>D</step>
           <octave>6</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">continue</beam>
         <beam number="2">begin</beam>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>C</step>
           <octave>6</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">end</beam>
         <beam number="2">end</beam>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>B</step>
           <octave>5</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">begin</beam>
         <beam number="2">begin</beam>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>A</step>
           <octave>5</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">continue</beam>
         <beam number="2">end</beam>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>G</step>
           <octave>5</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">continue</beam>
         <beam number="2">begin</beam>
       </note>
@@ -6119,10 +6123,6 @@
         <type>eighth</type>
         <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">end</beam>
-        <lyric name="1" number="1">
-          <syllabic>single</syllabic>
-          <text>13</text>
-        </lyric>
       </note>
       <note color="#000000">
         <pitch>
@@ -6507,7 +6507,7 @@
         <beam number="1">begin</beam>
         <beam number="2">begin</beam>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>E</step>
           <alter>0</alter>
@@ -6516,55 +6516,59 @@
         <duration>2520</duration>
         <type>16th</type>
         <accidental>natural</accidental>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">continue</beam>
         <beam number="2">end</beam>
+        <lyric name="1" number="1">
+          <syllabic>single</syllabic>
+          <text>13</text>
+        </lyric>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>F</step>
           <octave>5</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">continue</beam>
         <beam number="2">begin</beam>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>E</step>
           <octave>5</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">end</beam>
         <beam number="2">end</beam>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>E</step>
           <octave>5</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">begin</beam>
         <beam number="2">begin</beam>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>D</step>
           <octave>5</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">continue</beam>
         <beam number="2">end</beam>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>C</step>
           <alter>1</alter>
@@ -6573,22 +6577,22 @@
         <duration>2520</duration>
         <type>16th</type>
         <accidental>sharp</accidental>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">continue</beam>
         <beam number="2">begin</beam>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>D</step>
           <octave>5</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">end</beam>
         <beam number="2">end</beam>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>C</step>
           <alter>1</alter>
@@ -6597,69 +6601,69 @@
         <duration>2520</duration>
         <type>16th</type>
         <accidental>sharp</accidental>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">begin</beam>
         <beam number="2">begin</beam>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>D</step>
           <octave>5</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">continue</beam>
         <beam number="2">end</beam>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>E</step>
           <octave>5</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">continue</beam>
         <beam number="2">begin</beam>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>D</step>
           <octave>5</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">end</beam>
         <beam number="2">end</beam>
       </note>
     </measure>
     <!--========================= Measure 55 =========================-->
     <measure number="55">
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>A</step>
           <octave>5</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">begin</beam>
         <beam number="2">begin</beam>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>G</step>
           <octave>5</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">continue</beam>
         <beam number="2">end</beam>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>F</step>
           <alter>1</alter>
@@ -6668,33 +6672,33 @@
         <duration>2520</duration>
         <type>16th</type>
         <accidental>sharp</accidental>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">continue</beam>
         <beam number="2">begin</beam>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>G</step>
           <octave>5</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">end</beam>
         <beam number="2">end</beam>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>E</step>
           <octave>6</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">begin</beam>
         <beam number="2">begin</beam>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>C</step>
           <alter>0</alter>
@@ -6703,44 +6707,44 @@
         <duration>2520</duration>
         <type>16th</type>
         <accidental>natural</accidental>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">continue</beam>
         <beam number="2">end</beam>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>A</step>
           <octave>5</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">continue</beam>
         <beam number="2">begin</beam>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>G</step>
           <octave>5</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">end</beam>
         <beam number="2">end</beam>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>G</step>
           <octave>5</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">begin</beam>
         <beam number="2">begin</beam>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>F</step>
           <alter>0</alter>
@@ -6749,51 +6753,51 @@
         <duration>2520</duration>
         <type>16th</type>
         <accidental>natural</accidental>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">continue</beam>
         <beam number="2">end</beam>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>E</step>
           <octave>5</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">continue</beam>
         <beam number="2">begin</beam>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>F</step>
           <octave>5</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">end</beam>
         <beam number="2">end</beam>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>D</step>
           <octave>6</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">begin</beam>
         <beam number="2">begin</beam>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>B</step>
           <octave>5</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">continue</beam>
         <beam number="2">end</beam>
       </note>
@@ -6807,10 +6811,6 @@
         <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">continue</beam>
         <beam number="2">begin</beam>
-        <lyric name="1" number="1">
-          <syllabic>single</syllabic>
-          <text>14</text>
-        </lyric>
       </note>
       <note color="#0000FF">
         <pitch>
@@ -7339,7 +7339,7 @@
           </tuplet>
         </notations>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>B</step>
           <octave>5</octave>
@@ -7351,10 +7351,14 @@
           <normal-notes>2</normal-notes>
           <normal-type>eighth</normal-type>
         </time-modification>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">continue</beam>
+        <lyric name="1" number="1">
+          <syllabic>single</syllabic>
+          <text>14</text>
+        </lyric>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>A</step>
           <octave>5</octave>
@@ -7366,13 +7370,13 @@
           <normal-notes>2</normal-notes>
           <normal-type>eighth</normal-type>
         </time-modification>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">end</beam>
         <notations>
           <tuplet number="1" type="stop" />
         </notations>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>A</step>
           <octave>5</octave>
@@ -7384,7 +7388,7 @@
           <normal-notes>2</normal-notes>
           <normal-type>eighth</normal-type>
         </time-modification>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">begin</beam>
         <notations>
           <tuplet bracket="yes" number="1" placement="above" type="start">
@@ -7399,7 +7403,7 @@
           </tuplet>
         </notations>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>F</step>
           <alter>1</alter>
@@ -7413,10 +7417,10 @@
           <normal-notes>2</normal-notes>
           <normal-type>eighth</normal-type>
         </time-modification>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">continue</beam>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>G</step>
           <alter>0</alter>
@@ -7430,13 +7434,13 @@
           <normal-notes>2</normal-notes>
           <normal-type>eighth</normal-type>
         </time-modification>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">end</beam>
         <notations>
           <tuplet number="1" type="stop" />
         </notations>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>G</step>
           <octave>5</octave>
@@ -7448,7 +7452,7 @@
           <normal-notes>2</normal-notes>
           <normal-type>eighth</normal-type>
         </time-modification>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">begin</beam>
         <notations>
           <tuplet bracket="yes" number="1" placement="above" type="start">
@@ -7463,7 +7467,7 @@
           </tuplet>
         </notations>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>C</step>
           <octave>6</octave>
@@ -7475,10 +7479,10 @@
           <normal-notes>2</normal-notes>
           <normal-type>eighth</normal-type>
         </time-modification>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">continue</beam>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>E</step>
           <octave>6</octave>
@@ -7490,7 +7494,7 @@
           <normal-notes>2</normal-notes>
           <normal-type>eighth</normal-type>
         </time-modification>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">end</beam>
         <notations>
           <tuplet number="1" type="stop" />
@@ -7499,7 +7503,7 @@
     </measure>
     <!--========================= Measure 59 =========================-->
     <measure number="59">
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>E</step>
           <octave>6</octave>
@@ -7511,7 +7515,7 @@
           <normal-notes>2</normal-notes>
           <normal-type>eighth</normal-type>
         </time-modification>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">begin</beam>
         <notations>
           <tuplet bracket="yes" number="1" placement="above" type="start">
@@ -7526,7 +7530,7 @@
           </tuplet>
         </notations>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>F</step>
           <alter>0</alter>
@@ -7540,10 +7544,10 @@
           <normal-notes>2</normal-notes>
           <normal-type>eighth</normal-type>
         </time-modification>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">continue</beam>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>F</step>
           <octave>5</octave>
@@ -7555,13 +7559,13 @@
           <normal-notes>2</normal-notes>
           <normal-type>eighth</normal-type>
         </time-modification>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">end</beam>
         <notations>
           <tuplet number="1" type="stop" />
         </notations>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>F</step>
           <octave>5</octave>
@@ -7573,7 +7577,7 @@
           <normal-notes>2</normal-notes>
           <normal-type>eighth</normal-type>
         </time-modification>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">begin</beam>
         <notations>
           <tuplet bracket="yes" number="1" placement="above" type="start">
@@ -7588,7 +7592,7 @@
           </tuplet>
         </notations>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>B</step>
           <octave>5</octave>
@@ -7600,10 +7604,10 @@
           <normal-notes>2</normal-notes>
           <normal-type>eighth</normal-type>
         </time-modification>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">continue</beam>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>D</step>
           <octave>6</octave>
@@ -7615,13 +7619,13 @@
           <normal-notes>2</normal-notes>
           <normal-type>eighth</normal-type>
         </time-modification>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">end</beam>
         <notations>
           <tuplet number="1" type="stop" />
         </notations>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>D</step>
           <octave>6</octave>
@@ -7633,7 +7637,7 @@
           <normal-notes>2</normal-notes>
           <normal-type>eighth</normal-type>
         </time-modification>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">begin</beam>
         <notations>
           <tuplet bracket="yes" number="1" placement="above" type="start">
@@ -7648,7 +7652,7 @@
           </tuplet>
         </notations>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>E</step>
           <octave>5</octave>
@@ -7660,10 +7664,10 @@
           <normal-notes>2</normal-notes>
           <normal-type>eighth</normal-type>
         </time-modification>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">continue</beam>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>E</step>
           <octave>5</octave>
@@ -7675,13 +7679,13 @@
           <normal-notes>2</normal-notes>
           <normal-type>eighth</normal-type>
         </time-modification>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">end</beam>
         <notations>
           <tuplet number="1" type="stop" />
         </notations>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>E</step>
           <octave>5</octave>
@@ -7693,7 +7697,7 @@
           <normal-notes>2</normal-notes>
           <normal-type>eighth</normal-type>
         </time-modification>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">begin</beam>
         <notations>
           <tuplet bracket="yes" number="1" placement="above" type="start">
@@ -7722,10 +7726,6 @@
         </time-modification>
         <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">continue</beam>
-        <lyric name="1" number="1">
-          <syllabic>single</syllabic>
-          <text>15</text>
-        </lyric>
       </note>
       <note color="#000000">
         <pitch>
@@ -8238,7 +8238,7 @@
         <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">continue</beam>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>E</step>
           <octave>5</octave>
@@ -8250,13 +8250,17 @@
           <normal-notes>2</normal-notes>
           <normal-type>eighth</normal-type>
         </time-modification>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">end</beam>
         <notations>
           <tuplet number="1" type="stop" />
         </notations>
+        <lyric name="1" number="1">
+          <syllabic>single</syllabic>
+          <text>15</text>
+        </lyric>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>E</step>
           <octave>5</octave>
@@ -8268,7 +8272,7 @@
           <normal-notes>2</normal-notes>
           <normal-type>eighth</normal-type>
         </time-modification>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">begin</beam>
         <notations>
           <tuplet bracket="yes" number="1" placement="above" type="start">
@@ -8283,7 +8287,7 @@
           </tuplet>
         </notations>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>C</step>
           <alter>1</alter>
@@ -8297,10 +8301,10 @@
           <normal-notes>2</normal-notes>
           <normal-type>eighth</normal-type>
         </time-modification>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">continue</beam>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>D</step>
           <octave>5</octave>
@@ -8312,13 +8316,13 @@
           <normal-notes>2</normal-notes>
           <normal-type>eighth</normal-type>
         </time-modification>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">end</beam>
         <notations>
           <tuplet number="1" type="stop" />
         </notations>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>F</step>
           <octave>5</octave>
@@ -8330,7 +8334,7 @@
           <normal-notes>2</normal-notes>
           <normal-type>eighth</normal-type>
         </time-modification>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">begin</beam>
         <notations>
           <tuplet bracket="yes" number="1" placement="above" type="start">
@@ -8345,7 +8349,7 @@
           </tuplet>
         </notations>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>D</step>
           <octave>5</octave>
@@ -8357,10 +8361,10 @@
           <normal-notes>2</normal-notes>
           <normal-type>eighth</normal-type>
         </time-modification>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">continue</beam>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>B</step>
           <octave>4</octave>
@@ -8372,7 +8376,7 @@
           <normal-notes>2</normal-notes>
           <normal-type>eighth</normal-type>
         </time-modification>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">end</beam>
         <notations>
           <tuplet number="1" type="stop" />
@@ -8381,7 +8385,7 @@
     </measure>
     <!--========================= Measure 63 =========================-->
     <measure number="63">
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>G</step>
           <octave>5</octave>
@@ -8393,7 +8397,7 @@
           <normal-notes>2</normal-notes>
           <normal-type>32nd</normal-type>
         </time-modification>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">begin</beam>
         <beam number="2">begin</beam>
         <beam number="3">begin</beam>
@@ -8410,7 +8414,7 @@
           </tuplet>
         </notations>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>A</step>
           <octave>5</octave>
@@ -8422,12 +8426,12 @@
           <normal-notes>2</normal-notes>
           <normal-type>32nd</normal-type>
         </time-modification>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">continue</beam>
         <beam number="2">continue</beam>
         <beam number="3">end</beam>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>G</step>
           <octave>5</octave>
@@ -8439,14 +8443,14 @@
           <normal-notes>2</normal-notes>
           <normal-type>16th</normal-type>
         </time-modification>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">continue</beam>
         <beam number="2">end</beam>
         <notations>
           <tuplet number="1" type="stop" />
         </notations>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>F</step>
           <alter>1</alter>
@@ -8460,7 +8464,7 @@
           <normal-notes>2</normal-notes>
           <normal-type>eighth</normal-type>
         </time-modification>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">continue</beam>
         <notations>
           <tuplet bracket="yes" number="1" placement="above" type="start">
@@ -8475,7 +8479,7 @@
           </tuplet>
         </notations>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>G</step>
           <octave>5</octave>
@@ -8487,10 +8491,10 @@
           <normal-notes>2</normal-notes>
           <normal-type>eighth</normal-type>
         </time-modification>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">end</beam>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>E</step>
           <octave>6</octave>
@@ -8502,13 +8506,13 @@
           <normal-notes>2</normal-notes>
           <normal-type>eighth</normal-type>
         </time-modification>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">begin</beam>
         <notations>
           <tuplet number="1" type="stop" />
         </notations>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>C</step>
           <alter>0</alter>
@@ -8522,7 +8526,7 @@
           <normal-notes>2</normal-notes>
           <normal-type>eighth</normal-type>
         </time-modification>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">continue</beam>
         <notations>
           <tuplet bracket="yes" number="1" placement="above" type="start">
@@ -8537,7 +8541,7 @@
           </tuplet>
         </notations>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>G</step>
           <octave>5</octave>
@@ -8549,10 +8553,10 @@
           <normal-notes>2</normal-notes>
           <normal-type>eighth</normal-type>
         </time-modification>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">end</beam>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>G</step>
           <octave>5</octave>
@@ -8564,13 +8568,13 @@
           <normal-notes>2</normal-notes>
           <normal-type>eighth</normal-type>
         </time-modification>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">begin</beam>
         <notations>
           <tuplet number="1" type="stop" />
         </notations>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>E</step>
           <octave>5</octave>
@@ -8582,7 +8586,7 @@
           <normal-notes>2</normal-notes>
           <normal-type>eighth</normal-type>
         </time-modification>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">continue</beam>
         <notations>
           <tuplet bracket="yes" number="1" placement="above" type="start">
@@ -8597,7 +8601,7 @@
           </tuplet>
         </notations>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>F</step>
           <alter>0</alter>
@@ -8611,10 +8615,10 @@
           <normal-notes>2</normal-notes>
           <normal-type>eighth</normal-type>
         </time-modification>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">end</beam>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>D</step>
           <octave>6</octave>
@@ -8626,13 +8630,13 @@
           <normal-notes>2</normal-notes>
           <normal-type>eighth</normal-type>
         </time-modification>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">begin</beam>
         <notations>
           <tuplet number="1" type="stop" />
         </notations>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>G</step>
           <octave>5</octave>
@@ -8644,7 +8648,7 @@
           <normal-notes>2</normal-notes>
           <normal-type>eighth</normal-type>
         </time-modification>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">continue</beam>
         <notations>
           <tuplet bracket="yes" number="1" placement="above" type="start">
@@ -8659,7 +8663,7 @@
           </tuplet>
         </notations>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>F</step>
           <octave>5</octave>
@@ -8671,7 +8675,7 @@
           <normal-notes>2</normal-notes>
           <normal-type>eighth</normal-type>
         </time-modification>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">end</beam>
         <notations>
           <tuplet number="1" type="stop" />
@@ -8680,7 +8684,7 @@
     </measure>
     <!--========================= Measure 64 =========================-->
     <measure number="64">
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>F</step>
           <octave>5</octave>
@@ -8692,7 +8696,7 @@
           <normal-notes>2</normal-notes>
           <normal-type>eighth</normal-type>
         </time-modification>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">begin</beam>
         <notations>
           <tuplet bracket="yes" number="1" placement="above" type="start">
@@ -8707,7 +8711,7 @@
           </tuplet>
         </notations>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>E</step>
           <alter>-1</alter>
@@ -8721,7 +8725,7 @@
           <normal-notes>2</normal-notes>
           <normal-type>eighth</normal-type>
         </time-modification>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">continue</beam>
       </note>
       <note color="#0000FF">
@@ -8743,10 +8747,6 @@
         <notations>
           <tuplet number="1" type="stop" />
         </notations>
-        <lyric name="1" number="1">
-          <syllabic>single</syllabic>
-          <text>16</text>
-        </lyric>
       </note>
       <note color="#0000FF">
         <pitch>
@@ -8942,142 +8942,61 @@
         <beam number="1">begin</beam>
         <beam number="2">begin</beam>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>C</step>
           <octave>6</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">end</beam>
         <beam number="2">end</beam>
+        <lyric name="1" number="1">
+          <syllabic>single</syllabic>
+          <text>16</text>
+        </lyric>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>G</step>
           <octave>5</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <rest />
         <duration>5040</duration>
         <type>eighth</type>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>E</step>
           <octave>5</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">begin</beam>
         <beam number="2">begin</beam>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>G</step>
           <octave>5</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">end</beam>
         <beam number="2">end</beam>
       </note>
     </measure>
     <!--========================= Measure 67 =========================-->
     <measure number="67">
-      <note color="#0000FF">
-        <rest />
-        <duration>5040</duration>
-        <type>eighth</type>
-      </note>
-      <note color="#0000FF">
-        <pitch>
-          <step>G</step>
-          <octave>5</octave>
-        </pitch>
-        <duration>2520</duration>
-        <type>16th</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
-        <beam number="1">begin</beam>
-        <beam number="2">begin</beam>
-      </note>
-      <note color="#0000FF">
-        <pitch>
-          <step>F</step>
-          <alter>1</alter>
-          <octave>5</octave>
-        </pitch>
-        <duration>2520</duration>
-        <type>16th</type>
-        <accidental>sharp</accidental>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
-        <beam number="1">end</beam>
-        <beam number="2">end</beam>
-      </note>
-      <note color="#0000FF">
-        <rest />
-        <duration>5040</duration>
-        <type>eighth</type>
-      </note>
-      <note color="#0000FF">
-        <pitch>
-          <step>D</step>
-          <octave>5</octave>
-        </pitch>
-        <duration>2520</duration>
-        <type>16th</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
-        <beam number="1">begin</beam>
-        <beam number="2">begin</beam>
-      </note>
-      <note color="#0000FF">
-        <pitch>
-          <step>F</step>
-          <alter>0</alter>
-          <octave>5</octave>
-        </pitch>
-        <duration>2520</duration>
-        <type>16th</type>
-        <accidental>natural</accidental>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
-        <beam number="1">end</beam>
-        <beam number="2">end</beam>
-      </note>
-      <note color="#0000FF">
-        <rest />
-        <duration>5040</duration>
-        <type>eighth</type>
-      </note>
-      <note color="#0000FF">
-        <pitch>
-          <step>F</step>
-          <octave>5</octave>
-        </pitch>
-        <duration>2520</duration>
-        <type>16th</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
-        <beam number="1">begin</beam>
-        <beam number="2">begin</beam>
-      </note>
-      <note color="#0000FF">
-        <pitch>
-          <step>E</step>
-          <octave>5</octave>
-        </pitch>
-        <duration>2520</duration>
-        <type>16th</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
-        <beam number="1">end</beam>
-        <beam number="2">end</beam>
-      </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <rest />
         <duration>5040</duration>
         <type>eighth</type>
@@ -9092,10 +9011,91 @@
         <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">begin</beam>
         <beam number="2">begin</beam>
-        <lyric name="1" number="1">
-          <syllabic>single</syllabic>
-          <text>17</text>
-        </lyric>
+      </note>
+      <note color="#000000">
+        <pitch>
+          <step>F</step>
+          <alter>1</alter>
+          <octave>5</octave>
+        </pitch>
+        <duration>2520</duration>
+        <type>16th</type>
+        <accidental>sharp</accidental>
+        <notehead color="#000000" parentheses="no">normal</notehead>
+        <beam number="1">end</beam>
+        <beam number="2">end</beam>
+      </note>
+      <note color="#000000">
+        <rest />
+        <duration>5040</duration>
+        <type>eighth</type>
+      </note>
+      <note color="#000000">
+        <pitch>
+          <step>D</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>2520</duration>
+        <type>16th</type>
+        <notehead color="#000000" parentheses="no">normal</notehead>
+        <beam number="1">begin</beam>
+        <beam number="2">begin</beam>
+      </note>
+      <note color="#000000">
+        <pitch>
+          <step>F</step>
+          <alter>0</alter>
+          <octave>5</octave>
+        </pitch>
+        <duration>2520</duration>
+        <type>16th</type>
+        <accidental>natural</accidental>
+        <notehead color="#000000" parentheses="no">normal</notehead>
+        <beam number="1">end</beam>
+        <beam number="2">end</beam>
+      </note>
+      <note color="#000000">
+        <rest />
+        <duration>5040</duration>
+        <type>eighth</type>
+      </note>
+      <note color="#000000">
+        <pitch>
+          <step>F</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>2520</duration>
+        <type>16th</type>
+        <notehead color="#000000" parentheses="no">normal</notehead>
+        <beam number="1">begin</beam>
+        <beam number="2">begin</beam>
+      </note>
+      <note color="#000000">
+        <pitch>
+          <step>E</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>2520</duration>
+        <type>16th</type>
+        <notehead color="#000000" parentheses="no">normal</notehead>
+        <beam number="1">end</beam>
+        <beam number="2">end</beam>
+      </note>
+      <note color="#000000">
+        <rest />
+        <duration>5040</duration>
+        <type>eighth</type>
+      </note>
+      <note color="#000000">
+        <pitch>
+          <step>G</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>2520</duration>
+        <type>16th</type>
+        <notehead color="#000000" parentheses="no">normal</notehead>
+        <beam number="1">begin</beam>
+        <beam number="2">begin</beam>
       </note>
       <note color="#000000">
         <pitch>
@@ -9291,49 +9291,53 @@
         <type>quarter</type>
         <notehead color="#000000" parentheses="no">normal</notehead>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <rest />
         <duration>5040</duration>
         <type>eighth</type>
+        <lyric name="1" number="1">
+          <syllabic>single</syllabic>
+          <text>17</text>
+        </lyric>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>G</step>
           <octave>4</octave>
         </pitch>
         <duration>5040</duration>
         <type>eighth</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
       </note>
     </measure>
     <!--========================= Measure 71 =========================-->
     <measure number="71">
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>G</step>
           <octave>5</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <rest />
         <duration>5040</duration>
         <type>eighth</type>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>G</step>
           <octave>5</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">begin</beam>
         <beam number="2">begin</beam>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>F</step>
           <alter>1</alter>
@@ -9342,11 +9346,11 @@
         <duration>2520</duration>
         <type>16th</type>
         <accidental>sharp</accidental>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">end</beam>
         <beam number="2">end</beam>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>F</step>
           <alter>0</alter>
@@ -9355,25 +9359,25 @@
         <duration>10080</duration>
         <type>quarter</type>
         <accidental>natural</accidental>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <rest />
         <duration>5040</duration>
         <type>eighth</type>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>F</step>
           <octave>5</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">begin</beam>
         <beam number="2">begin</beam>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>E</step>
           <alter>0</alter>
@@ -9382,7 +9386,7 @@
         <duration>2520</duration>
         <type>16th</type>
         <accidental>natural</accidental>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">end</beam>
         <beam number="2">end</beam>
       </note>
@@ -9399,10 +9403,6 @@
         <type>quarter</type>
         <accidental>flat</accidental>
         <notehead color="#0000FF" parentheses="no">normal</notehead>
-        <lyric name="1" number="1">
-          <syllabic>single</syllabic>
-          <text>18</text>
-        </lyric>
       </note>
       <note color="#0000FF">
         <rest />
@@ -9808,26 +9808,30 @@
         <beam number="1">continue</beam>
         <beam number="2">continue</beam>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>G</step>
           <octave>5</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">end</beam>
         <beam number="2">end</beam>
+        <lyric name="1" number="1">
+          <syllabic>single</syllabic>
+          <text>18</text>
+        </lyric>
       </note>
     </measure>
     <!--========================= Measure 75 =========================-->
     <measure number="75">
-      <note color="#0000FF">
+      <note color="#000000">
         <rest />
         <duration>2520</duration>
         <type>16th</type>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>F</step>
           <alter>0</alter>
@@ -9836,200 +9840,200 @@
         <duration>2520</duration>
         <type>16th</type>
         <accidental>natural</accidental>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">begin</beam>
         <beam number="2">begin</beam>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>E</step>
           <octave>6</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">continue</beam>
         <beam number="2">continue</beam>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>F</step>
           <octave>5</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">end</beam>
         <beam number="2">end</beam>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <rest />
         <duration>2520</duration>
         <type>16th</type>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>F</step>
           <octave>5</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">begin</beam>
         <beam number="2">begin</beam>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>D</step>
           <octave>6</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">continue</beam>
         <beam number="2">continue</beam>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>F</step>
           <octave>5</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">end</beam>
         <beam number="2">end</beam>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <rest />
         <duration>2520</duration>
         <type>16th</type>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>E</step>
           <octave>5</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">begin</beam>
         <beam number="2">begin</beam>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>D</step>
           <octave>6</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">continue</beam>
         <beam number="2">continue</beam>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>E</step>
           <octave>5</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">end</beam>
         <beam number="2">end</beam>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <rest />
         <duration>2520</duration>
         <type>16th</type>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>E</step>
           <octave>5</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">begin</beam>
         <beam number="2">begin</beam>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>C</step>
           <octave>6</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">continue</beam>
         <beam number="2">continue</beam>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>E</step>
           <octave>5</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">end</beam>
         <beam number="2">end</beam>
       </note>
     </measure>
     <!--========================= Measure 76 =========================-->
     <measure number="76">
-      <note color="#0000FF">
+      <note color="#000000">
         <rest />
         <duration>2520</duration>
         <type>16th</type>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>D</step>
           <octave>5</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">begin</beam>
         <beam number="2">begin</beam>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>C</step>
           <octave>6</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">continue</beam>
         <beam number="2">continue</beam>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>D</step>
           <octave>5</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">end</beam>
         <beam number="2">end</beam>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <rest />
         <duration>2520</duration>
         <type>16th</type>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>D</step>
           <octave>5</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">begin</beam>
         <beam number="2">begin</beam>
       </note>
@@ -10043,10 +10047,6 @@
         <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">continue</beam>
         <beam number="2">continue</beam>
-        <lyric name="1" number="1">
-          <syllabic>single</syllabic>
-          <text>19</text>
-        </lyric>
       </note>
       <note color="#000000">
         <pitch>
@@ -10358,73 +10358,77 @@
         <beam number="1">continue</beam>
         <beam number="2">end</beam>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>E</step>
           <octave>6</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">continue</beam>
         <beam number="2">begin</beam>
+        <lyric name="1" number="1">
+          <syllabic>single</syllabic>
+          <text>19</text>
+        </lyric>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>D</step>
           <octave>6</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">end</beam>
         <beam number="2">end</beam>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>C</step>
           <octave>6</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">begin</beam>
         <beam number="2">begin</beam>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>B</step>
           <octave>5</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">continue</beam>
         <beam number="2">end</beam>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>A</step>
           <octave>5</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">continue</beam>
         <beam number="2">begin</beam>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>G</step>
           <octave>5</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">end</beam>
         <beam number="2">end</beam>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>F</step>
           <alter>0</alter>
@@ -10433,121 +10437,121 @@
         <duration>2520</duration>
         <type>16th</type>
         <accidental>natural</accidental>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">begin</beam>
         <beam number="2">begin</beam>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>E</step>
           <octave>5</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">continue</beam>
         <beam number="2">end</beam>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>D</step>
           <octave>5</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">continue</beam>
         <beam number="2">begin</beam>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>C</step>
           <octave>5</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">end</beam>
         <beam number="2">end</beam>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>B</step>
           <octave>4</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">begin</beam>
         <beam number="2">begin</beam>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>A</step>
           <octave>4</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">continue</beam>
         <beam number="2">end</beam>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>G</step>
           <octave>4</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">continue</beam>
         <beam number="2">begin</beam>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>F</step>
           <octave>4</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">end</beam>
         <beam number="2">end</beam>
       </note>
     </measure>
     <!--========================= Measure 80 =========================-->
     <measure number="80">
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>E</step>
           <octave>4</octave>
         </pitch>
         <duration>5040</duration>
         <type>eighth</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">begin</beam>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>E</step>
           <octave>5</octave>
         </pitch>
         <duration>5040</duration>
         <type>eighth</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">end</beam>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>F</step>
           <octave>5</octave>
         </pitch>
         <duration>5040</duration>
         <type>eighth</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">begin</beam>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>F</step>
           <alter>1</alter>
@@ -10556,7 +10560,7 @@
         <duration>5040</duration>
         <type>eighth</type>
         <accidental>sharp</accidental>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">end</beam>
       </note>
       <note color="#0000FF">
@@ -10569,10 +10573,6 @@
         <dot />
         <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">begin</beam>
-        <lyric name="1" number="1">
-          <syllabic>single</syllabic>
-          <text>20</text>
-        </lyric>
       </note>
       <note color="#0000FF">
         <pitch>
@@ -10689,46 +10689,50 @@
         <type>quarter</type>
         <notehead color="#0000FF" parentheses="no">normal</notehead>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>F</step>
           <octave>5</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
+        <lyric name="1" number="1">
+          <syllabic>single</syllabic>
+          <text>20</text>
+        </lyric>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>E</step>
           <octave>5</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>E</step>
           <octave>5</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
       </note>
     </measure>
     <!--========================= Measure 84 =========================-->
     <measure number="84">
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>D</step>
           <octave>5</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>D</step>
           <octave>5</octave>
@@ -10736,40 +10740,40 @@
         <duration>7560</duration>
         <type>eighth</type>
         <dot />
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">begin</beam>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>E</step>
           <octave>5</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">end</beam>
         <beam number="2">backward hook</beam>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>C</step>
           <octave>5</octave>
         </pitch>
         <duration>20160</duration>
         <type>half</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
       </note>
     </measure>
     <!--========================= Measure 85 =========================-->
     <measure number="85">
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>G</step>
           <octave>5</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
       </note>
       <note color="#000000">
         <pitch>
@@ -10779,10 +10783,6 @@
         <duration>10080</duration>
         <type>quarter</type>
         <notehead color="#000000" parentheses="no">normal</notehead>
-        <lyric name="1" number="1">
-          <syllabic>single</syllabic>
-          <text>21</text>
-        </lyric>
       </note>
       <note color="#000000">
         <pitch>
@@ -10853,46 +10853,50 @@
         <type>quarter</type>
         <notehead color="#000000" parentheses="no">normal</notehead>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>G</step>
           <octave>5</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <lyric name="1" number="1">
+          <syllabic>single</syllabic>
+          <text>21</text>
+        </lyric>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>F</step>
           <octave>5</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>F</step>
           <octave>5</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
       </note>
     </measure>
     <!--========================= Measure 88 =========================-->
     <measure number="88">
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>E</step>
           <octave>5</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>E</step>
           <octave>5</octave>
@@ -10900,60 +10904,60 @@
         <duration>7560</duration>
         <type>eighth</type>
         <dot />
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">begin</beam>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>F</step>
           <octave>5</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">end</beam>
         <beam number="2">backward hook</beam>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>E</step>
           <octave>5</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>D</step>
           <octave>5</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
       </note>
     </measure>
     <!--========================= Measure 89 =========================-->
     <measure number="89">
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>D</step>
           <octave>5</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">begin</beam>
         <beam number="2">begin</beam>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>C</step>
           <octave>5</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">continue</beam>
         <beam number="2">end</beam>
       </note>
@@ -10967,10 +10971,6 @@
         <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">continue</beam>
         <beam number="2">begin</beam>
-        <lyric name="1" number="1">
-          <syllabic>single</syllabic>
-          <text>22</text>
-        </lyric>
       </note>
       <note color="#0000FF">
         <pitch>
@@ -11359,179 +11359,183 @@
         <beam number="1">end</beam>
         <beam number="2">end</beam>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>B</step>
           <octave>5</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">begin</beam>
         <beam number="2">begin</beam>
+        <lyric name="1" number="1">
+          <syllabic>single</syllabic>
+          <text>22</text>
+        </lyric>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>A</step>
           <octave>5</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">continue</beam>
         <beam number="2">end</beam>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>G</step>
           <octave>5</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">continue</beam>
         <beam number="2">begin</beam>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>F</step>
           <octave>5</octave>
         </pitch>
         <duration>5040</duration>
         <type>eighth</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">end</beam>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>E</step>
           <octave>5</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">begin</beam>
         <beam number="2">begin</beam>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>C</step>
           <octave>6</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">continue</beam>
         <beam number="2">continue</beam>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>B</step>
           <octave>5</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">end</beam>
         <beam number="2">end</beam>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>A</step>
           <octave>5</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">begin</beam>
         <beam number="2">begin</beam>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>G</step>
           <octave>5</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">continue</beam>
         <beam number="2">end</beam>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>F</step>
           <octave>5</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">continue</beam>
         <beam number="2">begin</beam>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>E</step>
           <octave>5</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">end</beam>
         <beam number="2">end</beam>
       </note>
     </measure>
     <!--========================= Measure 92 =========================-->
     <measure number="92">
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>D</step>
           <octave>5</octave>
         </pitch>
         <duration>5040</duration>
         <type>eighth</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">begin</beam>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>A</step>
           <octave>5</octave>
         </pitch>
         <duration>5040</duration>
         <type>eighth</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">end</beam>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>G</step>
           <octave>5</octave>
         </pitch>
         <duration>5040</duration>
         <type>eighth</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">begin</beam>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>B</step>
           <octave>4</octave>
         </pitch>
         <duration>5040</duration>
         <type>eighth</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">end</beam>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>C</step>
           <octave>5</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <rest />
         <duration>10080</duration>
         <type>quarter</type>
@@ -11539,29 +11543,29 @@
     </measure>
     <!--========================= Measure 93 =========================-->
     <measure number="93">
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>A</step>
           <octave>5</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">begin</beam>
         <beam number="2">begin</beam>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>G</step>
           <octave>5</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">continue</beam>
         <beam number="2">end</beam>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>F</step>
           <alter>1</alter>
@@ -11570,7 +11574,7 @@
         <duration>2520</duration>
         <type>16th</type>
         <accidental>sharp</accidental>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">continue</beam>
         <beam number="2">begin</beam>
       </note>
@@ -11584,10 +11588,6 @@
         <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">end</beam>
         <beam number="2">end</beam>
-        <lyric name="1" number="1">
-          <syllabic>single</syllabic>
-          <text>23</text>
-        </lyric>
       </note>
       <note color="#000000">
         <pitch>
@@ -11976,7 +11976,7 @@
         <beam number="1">begin</beam>
         <beam number="2">begin</beam>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>C</step>
           <alter>0</alter>
@@ -11985,44 +11985,48 @@
         <duration>2520</duration>
         <type>16th</type>
         <accidental>natural</accidental>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">continue</beam>
         <beam number="2">end</beam>
+        <lyric name="1" number="1">
+          <syllabic>single</syllabic>
+          <text>23</text>
+        </lyric>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>A</step>
           <octave>5</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">continue</beam>
         <beam number="2">begin</beam>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>G</step>
           <octave>5</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">end</beam>
         <beam number="2">end</beam>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>G</step>
           <octave>5</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">begin</beam>
         <beam number="2">begin</beam>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>F</step>
           <alter>0</alter>
@@ -12031,102 +12035,102 @@
         <duration>2520</duration>
         <type>16th</type>
         <accidental>natural</accidental>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">continue</beam>
         <beam number="2">end</beam>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>E</step>
           <octave>5</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">continue</beam>
         <beam number="2">begin</beam>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>F</step>
           <octave>5</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">end</beam>
         <beam number="2">end</beam>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>D</step>
           <octave>6</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">begin</beam>
         <beam number="2">begin</beam>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>B</step>
           <octave>5</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">continue</beam>
         <beam number="2">end</beam>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>G</step>
           <octave>5</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">continue</beam>
         <beam number="2">begin</beam>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>F</step>
           <octave>5</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">end</beam>
         <beam number="2">end</beam>
       </note>
     </measure>
     <!--========================= Measure 96 =========================-->
     <measure number="96">
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>F</step>
           <octave>5</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">begin</beam>
         <beam number="2">begin</beam>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>E</step>
           <octave>5</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">continue</beam>
         <beam number="2">end</beam>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>E</step>
           <alter>-1</alter>
@@ -12135,11 +12139,11 @@
         <duration>2520</duration>
         <type>16th</type>
         <accidental>flat</accidental>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">continue</beam>
         <beam number="2">begin</beam>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>E</step>
           <alter>0</alter>
@@ -12148,55 +12152,55 @@
         <duration>2520</duration>
         <type>16th</type>
         <accidental>natural</accidental>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">end</beam>
         <beam number="2">end</beam>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>C</step>
           <octave>6</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">begin</beam>
         <beam number="2">begin</beam>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>G</step>
           <octave>5</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">continue</beam>
         <beam number="2">end</beam>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>F</step>
           <octave>5</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">continue</beam>
         <beam number="2">begin</beam>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>E</step>
           <octave>5</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">end</beam>
         <beam number="2">end</beam>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>G</step>
           <octave>5</octave>
@@ -12204,30 +12208,30 @@
         <duration>7560</duration>
         <type>eighth</type>
         <dot />
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">begin</beam>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>E</step>
           <octave>5</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">end</beam>
         <beam number="2">backward hook</beam>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>D</step>
           <octave>5</octave>
         </pitch>
         <duration>5040</duration>
         <type>eighth</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <rest />
         <duration>5040</duration>
         <type>eighth</type>
@@ -12235,7 +12239,7 @@
     </measure>
     <!--========================= Measure 97 =========================-->
     <measure number="97">
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>C</step>
           <octave>4</octave>
@@ -12247,7 +12251,7 @@
           <normal-notes>2</normal-notes>
           <normal-type>eighth</normal-type>
         </time-modification>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">begin</beam>
         <notations>
           <tuplet bracket="yes" number="1" placement="above" type="start">
@@ -12262,7 +12266,7 @@
           </tuplet>
         </notations>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>E</step>
           <octave>4</octave>
@@ -12274,10 +12278,10 @@
           <normal-notes>2</normal-notes>
           <normal-type>eighth</normal-type>
         </time-modification>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">continue</beam>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>G</step>
           <octave>4</octave>
@@ -12289,13 +12293,13 @@
           <normal-notes>2</normal-notes>
           <normal-type>eighth</normal-type>
         </time-modification>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">end</beam>
         <notations>
           <tuplet number="1" type="stop" />
         </notations>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>C</step>
           <octave>5</octave>
@@ -12307,7 +12311,7 @@
           <normal-notes>2</normal-notes>
           <normal-type>eighth</normal-type>
         </time-modification>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">begin</beam>
         <notations>
           <tuplet bracket="yes" number="1" placement="above" type="start">
@@ -12322,7 +12326,7 @@
           </tuplet>
         </notations>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>E</step>
           <octave>5</octave>
@@ -12334,7 +12338,7 @@
           <normal-notes>2</normal-notes>
           <normal-type>eighth</normal-type>
         </time-modification>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">continue</beam>
       </note>
       <note color="#0000FF">
@@ -12354,10 +12358,6 @@
         <notations>
           <tuplet number="1" type="stop" />
         </notations>
-        <lyric name="1" number="1">
-          <syllabic>single</syllabic>
-          <text>24</text>
-        </lyric>
       </note>
       <note color="#0000FF">
         <pitch>
@@ -12781,7 +12781,7 @@
     </measure>
     <!--========================= Measure 99 =========================-->
     <measure number="99">
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>E</step>
           <octave>6</octave>
@@ -12793,7 +12793,7 @@
           <normal-notes>2</normal-notes>
           <normal-type>eighth</normal-type>
         </time-modification>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">begin</beam>
         <notations>
           <tuplet bracket="yes" number="1" placement="above" type="start">
@@ -12807,8 +12807,12 @@
             </tuplet-normal>
           </tuplet>
         </notations>
+        <lyric name="1" number="1">
+          <syllabic>single</syllabic>
+          <text>24</text>
+        </lyric>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>F</step>
           <alter>0</alter>
@@ -12822,10 +12826,10 @@
           <normal-notes>2</normal-notes>
           <normal-type>eighth</normal-type>
         </time-modification>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">continue</beam>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>F</step>
           <octave>5</octave>
@@ -12837,13 +12841,13 @@
           <normal-notes>2</normal-notes>
           <normal-type>eighth</normal-type>
         </time-modification>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">end</beam>
         <notations>
           <tuplet number="1" type="stop" />
         </notations>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>F</step>
           <octave>5</octave>
@@ -12855,7 +12859,7 @@
           <normal-notes>2</normal-notes>
           <normal-type>eighth</normal-type>
         </time-modification>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">begin</beam>
         <notations>
           <tuplet bracket="yes" number="1" placement="above" type="start">
@@ -12870,7 +12874,7 @@
           </tuplet>
         </notations>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>B</step>
           <octave>5</octave>
@@ -12882,10 +12886,10 @@
           <normal-notes>2</normal-notes>
           <normal-type>eighth</normal-type>
         </time-modification>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">continue</beam>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>D</step>
           <octave>6</octave>
@@ -12897,13 +12901,13 @@
           <normal-notes>2</normal-notes>
           <normal-type>eighth</normal-type>
         </time-modification>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">end</beam>
         <notations>
           <tuplet number="1" type="stop" />
         </notations>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>D</step>
           <octave>6</octave>
@@ -12915,7 +12919,7 @@
           <normal-notes>2</normal-notes>
           <normal-type>eighth</normal-type>
         </time-modification>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">begin</beam>
         <notations>
           <tuplet bracket="yes" number="1" placement="above" type="start">
@@ -12930,7 +12934,7 @@
           </tuplet>
         </notations>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>E</step>
           <octave>5</octave>
@@ -12942,10 +12946,10 @@
           <normal-notes>2</normal-notes>
           <normal-type>eighth</normal-type>
         </time-modification>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">continue</beam>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>E</step>
           <octave>5</octave>
@@ -12957,13 +12961,13 @@
           <normal-notes>2</normal-notes>
           <normal-type>eighth</normal-type>
         </time-modification>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">end</beam>
         <notations>
           <tuplet number="1" type="stop" />
         </notations>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>E</step>
           <octave>5</octave>
@@ -12975,7 +12979,7 @@
           <normal-notes>2</normal-notes>
           <normal-type>eighth</normal-type>
         </time-modification>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">begin</beam>
         <notations>
           <tuplet bracket="yes" number="1" placement="above" type="start">
@@ -12990,7 +12994,7 @@
           </tuplet>
         </notations>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>A</step>
           <octave>5</octave>
@@ -13002,10 +13006,10 @@
           <normal-notes>2</normal-notes>
           <normal-type>eighth</normal-type>
         </time-modification>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">continue</beam>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>C</step>
           <octave>6</octave>
@@ -13017,7 +13021,7 @@
           <normal-notes>2</normal-notes>
           <normal-type>eighth</normal-type>
         </time-modification>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">end</beam>
         <notations>
           <tuplet number="1" type="stop" />
@@ -13026,7 +13030,7 @@
     </measure>
     <!--======================== Measure 100 =========================-->
     <measure number="100">
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>C</step>
           <octave>6</octave>
@@ -13038,7 +13042,7 @@
           <normal-notes>2</normal-notes>
           <normal-type>eighth</normal-type>
         </time-modification>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">begin</beam>
         <notations>
           <tuplet bracket="yes" number="1" placement="above" type="start">
@@ -13053,7 +13057,7 @@
           </tuplet>
         </notations>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>D</step>
           <octave>5</octave>
@@ -13065,10 +13069,10 @@
           <normal-notes>2</normal-notes>
           <normal-type>eighth</normal-type>
         </time-modification>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">continue</beam>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>A</step>
           <octave>5</octave>
@@ -13080,13 +13084,13 @@
           <normal-notes>2</normal-notes>
           <normal-type>eighth</normal-type>
         </time-modification>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">end</beam>
         <notations>
           <tuplet number="1" type="stop" />
         </notations>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>A</step>
           <octave>5</octave>
@@ -13098,7 +13102,7 @@
           <normal-notes>2</normal-notes>
           <normal-type>eighth</normal-type>
         </time-modification>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">begin</beam>
         <notations>
           <tuplet bracket="yes" number="1" placement="above" type="start">
@@ -13113,7 +13117,7 @@
           </tuplet>
         </notations>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>G</step>
           <octave>5</octave>
@@ -13125,10 +13129,10 @@
           <normal-notes>2</normal-notes>
           <normal-type>eighth</normal-type>
         </time-modification>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">continue</beam>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>B</step>
           <octave>4</octave>
@@ -13140,22 +13144,22 @@
           <normal-notes>2</normal-notes>
           <normal-type>eighth</normal-type>
         </time-modification>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">end</beam>
         <notations>
           <tuplet number="1" type="stop" />
         </notations>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>C</step>
           <octave>5</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <rest />
         <duration>10080</duration>
         <type>quarter</type>
@@ -13163,7 +13167,7 @@
     </measure>
     <!--======================== Measure 101 =========================-->
     <measure number="101">
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>G</step>
           <octave>5</octave>
@@ -13175,7 +13179,7 @@
           <normal-notes>2</normal-notes>
           <normal-type>eighth</normal-type>
         </time-modification>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">begin</beam>
         <notations>
           <tuplet bracket="yes" number="1" placement="above" type="start">
@@ -13190,7 +13194,7 @@
           </tuplet>
         </notations>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>F</step>
           <alter>1</alter>
@@ -13204,10 +13208,10 @@
           <normal-notes>2</normal-notes>
           <normal-type>eighth</normal-type>
         </time-modification>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">continue</beam>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>G</step>
           <octave>5</octave>
@@ -13219,13 +13223,13 @@
           <normal-notes>2</normal-notes>
           <normal-type>eighth</normal-type>
         </time-modification>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">end</beam>
         <notations>
           <tuplet number="1" type="stop" />
         </notations>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>E</step>
           <octave>6</octave>
@@ -13237,7 +13241,7 @@
           <normal-notes>2</normal-notes>
           <normal-type>eighth</normal-type>
         </time-modification>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">begin</beam>
         <notations>
           <tuplet bracket="yes" number="1" placement="above" type="start">
@@ -13252,7 +13256,7 @@
           </tuplet>
         </notations>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>C</step>
           <octave>6</octave>
@@ -13264,10 +13268,10 @@
           <normal-notes>2</normal-notes>
           <normal-type>eighth</normal-type>
         </time-modification>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">continue</beam>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>G</step>
           <octave>5</octave>
@@ -13279,13 +13283,13 @@
           <normal-notes>2</normal-notes>
           <normal-type>eighth</normal-type>
         </time-modification>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">end</beam>
         <notations>
           <tuplet number="1" type="stop" />
         </notations>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>G</step>
           <octave>5</octave>
@@ -13297,7 +13301,7 @@
           <normal-notes>2</normal-notes>
           <normal-type>eighth</normal-type>
         </time-modification>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">begin</beam>
         <notations>
           <tuplet bracket="yes" number="1" placement="above" type="start">
@@ -13312,7 +13316,7 @@
           </tuplet>
         </notations>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>E</step>
           <octave>5</octave>
@@ -13324,7 +13328,7 @@
           <normal-notes>2</normal-notes>
           <normal-type>eighth</normal-type>
         </time-modification>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">continue</beam>
       </note>
       <note color="#000000">
@@ -13346,10 +13350,6 @@
         <notations>
           <tuplet number="1" type="stop" />
         </notations>
-        <lyric name="1" number="1">
-          <syllabic>single</syllabic>
-          <text>25</text>
-        </lyric>
       </note>
       <note color="#000000">
         <pitch>
@@ -13663,7 +13663,7 @@
     </measure>
     <!--======================== Measure 103 =========================-->
     <measure number="103">
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>G</step>
           <octave>5</octave>
@@ -13675,7 +13675,7 @@
           <normal-notes>2</normal-notes>
           <normal-type>32nd</normal-type>
         </time-modification>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">begin</beam>
         <beam number="2">begin</beam>
         <beam number="3">begin</beam>
@@ -13691,8 +13691,12 @@
             </tuplet-normal>
           </tuplet>
         </notations>
+        <lyric name="1" number="1">
+          <syllabic>single</syllabic>
+          <text>25</text>
+        </lyric>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>A</step>
           <octave>5</octave>
@@ -13704,12 +13708,12 @@
           <normal-notes>2</normal-notes>
           <normal-type>32nd</normal-type>
         </time-modification>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">continue</beam>
         <beam number="2">continue</beam>
         <beam number="3">end</beam>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>G</step>
           <octave>5</octave>
@@ -13721,14 +13725,14 @@
           <normal-notes>2</normal-notes>
           <normal-type>16th</normal-type>
         </time-modification>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">continue</beam>
         <beam number="2">end</beam>
         <notations>
           <tuplet number="1" type="stop" />
         </notations>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>F</step>
           <alter>1</alter>
@@ -13742,7 +13746,7 @@
           <normal-notes>2</normal-notes>
           <normal-type>eighth</normal-type>
         </time-modification>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">continue</beam>
         <notations>
           <tuplet bracket="yes" number="1" placement="above" type="start">
@@ -13757,7 +13761,7 @@
           </tuplet>
         </notations>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>G</step>
           <octave>5</octave>
@@ -13769,10 +13773,10 @@
           <normal-notes>2</normal-notes>
           <normal-type>eighth</normal-type>
         </time-modification>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">end</beam>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>E</step>
           <octave>6</octave>
@@ -13784,13 +13788,13 @@
           <normal-notes>2</normal-notes>
           <normal-type>eighth</normal-type>
         </time-modification>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">begin</beam>
         <notations>
           <tuplet number="1" type="stop" />
         </notations>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>C</step>
           <alter>0</alter>
@@ -13804,7 +13808,7 @@
           <normal-notes>2</normal-notes>
           <normal-type>eighth</normal-type>
         </time-modification>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">continue</beam>
         <notations>
           <tuplet bracket="yes" number="1" placement="above" type="start">
@@ -13819,7 +13823,7 @@
           </tuplet>
         </notations>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>G</step>
           <octave>5</octave>
@@ -13831,10 +13835,10 @@
           <normal-notes>2</normal-notes>
           <normal-type>eighth</normal-type>
         </time-modification>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">end</beam>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>G</step>
           <octave>5</octave>
@@ -13846,13 +13850,13 @@
           <normal-notes>2</normal-notes>
           <normal-type>eighth</normal-type>
         </time-modification>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">begin</beam>
         <notations>
           <tuplet number="1" type="stop" />
         </notations>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>E</step>
           <octave>5</octave>
@@ -13864,7 +13868,7 @@
           <normal-notes>2</normal-notes>
           <normal-type>eighth</normal-type>
         </time-modification>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">continue</beam>
         <notations>
           <tuplet bracket="yes" number="1" placement="above" type="start">
@@ -13879,7 +13883,7 @@
           </tuplet>
         </notations>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>F</step>
           <alter>0</alter>
@@ -13893,10 +13897,10 @@
           <normal-notes>2</normal-notes>
           <normal-type>eighth</normal-type>
         </time-modification>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">end</beam>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>D</step>
           <octave>6</octave>
@@ -13908,13 +13912,13 @@
           <normal-notes>2</normal-notes>
           <normal-type>eighth</normal-type>
         </time-modification>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">begin</beam>
         <notations>
           <tuplet number="1" type="stop" />
         </notations>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>G</step>
           <octave>5</octave>
@@ -13926,7 +13930,7 @@
           <normal-notes>2</normal-notes>
           <normal-type>eighth</normal-type>
         </time-modification>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">continue</beam>
         <notations>
           <tuplet bracket="yes" number="1" placement="above" type="start">
@@ -13941,7 +13945,7 @@
           </tuplet>
         </notations>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>F</step>
           <octave>5</octave>
@@ -13953,7 +13957,7 @@
           <normal-notes>2</normal-notes>
           <normal-type>eighth</normal-type>
         </time-modification>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">end</beam>
         <notations>
           <tuplet number="1" type="stop" />
@@ -13962,7 +13966,7 @@
     </measure>
     <!--======================== Measure 104 =========================-->
     <measure number="104">
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>F</step>
           <octave>5</octave>
@@ -13974,7 +13978,7 @@
           <normal-notes>2</normal-notes>
           <normal-type>eighth</normal-type>
         </time-modification>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">begin</beam>
         <notations>
           <tuplet bracket="yes" number="1" placement="above" type="start">
@@ -13989,7 +13993,7 @@
           </tuplet>
         </notations>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>E</step>
           <alter>-1</alter>
@@ -14003,10 +14007,10 @@
           <normal-notes>2</normal-notes>
           <normal-type>eighth</normal-type>
         </time-modification>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">continue</beam>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>E</step>
           <alter>0</alter>
@@ -14020,13 +14024,13 @@
           <normal-notes>2</normal-notes>
           <normal-type>eighth</normal-type>
         </time-modification>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">end</beam>
         <notations>
           <tuplet number="1" type="stop" />
         </notations>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>C</step>
           <octave>6</octave>
@@ -14038,7 +14042,7 @@
           <normal-notes>2</normal-notes>
           <normal-type>eighth</normal-type>
         </time-modification>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">begin</beam>
         <notations>
           <tuplet bracket="yes" number="1" placement="above" type="start">
@@ -14053,7 +14057,7 @@
           </tuplet>
         </notations>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>A</step>
           <octave>5</octave>
@@ -14065,10 +14069,10 @@
           <normal-notes>2</normal-notes>
           <normal-type>eighth</normal-type>
         </time-modification>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">continue</beam>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>E</step>
           <octave>5</octave>
@@ -14080,13 +14084,13 @@
           <normal-notes>2</normal-notes>
           <normal-type>eighth</normal-type>
         </time-modification>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">end</beam>
         <notations>
           <tuplet number="1" type="stop" />
         </notations>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>G</step>
           <octave>5</octave>
@@ -14094,49 +14098,45 @@
         <duration>7560</duration>
         <type>eighth</type>
         <dot />
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">begin</beam>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>E</step>
           <octave>5</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">end</beam>
         <beam number="2">backward hook</beam>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>D</step>
           <octave>5</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
       </note>
     </measure>
     <!--======================== Measure 105 =========================-->
     <measure number="105">
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>C</step>
           <octave>5</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
       </note>
       <note color="#0000FF">
         <rest />
         <duration>5040</duration>
         <type>eighth</type>
-        <lyric name="1" number="1">
-          <syllabic>single</syllabic>
-          <text>26</text>
-        </lyric>
       </note>
       <note color="#0000FF">
         <pitch>
@@ -14279,18 +14279,22 @@
         <duration>5040</duration>
         <type>eighth</type>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>G</step>
           <octave>5</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">begin</beam>
         <beam number="2">begin</beam>
+        <lyric name="1" number="1">
+          <syllabic>single</syllabic>
+          <text>26</text>
+        </lyric>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>F</step>
           <alter>1</alter>
@@ -14299,27 +14303,27 @@
         <duration>2520</duration>
         <type>16th</type>
         <accidental>sharp</accidental>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">end</beam>
         <beam number="2">end</beam>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <rest />
         <duration>5040</duration>
         <type>eighth</type>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>D</step>
           <octave>5</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">begin</beam>
         <beam number="2">begin</beam>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>F</step>
           <alter>0</alter>
@@ -14328,73 +14332,73 @@
         <duration>2520</duration>
         <type>16th</type>
         <accidental>natural</accidental>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">end</beam>
         <beam number="2">end</beam>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <rest />
         <duration>5040</duration>
         <type>eighth</type>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>F</step>
           <octave>5</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">begin</beam>
         <beam number="2">begin</beam>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>E</step>
           <octave>5</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">end</beam>
         <beam number="2">end</beam>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <rest />
         <duration>5040</duration>
         <type>eighth</type>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>G</step>
           <octave>5</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">begin</beam>
         <beam number="2">begin</beam>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>E</step>
           <octave>5</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">end</beam>
         <beam number="2">end</beam>
       </note>
     </measure>
     <!--======================== Measure 108 =========================-->
     <measure number="108">
-      <note color="#0000FF">
+      <note color="#000000">
         <rest />
         <duration>5040</duration>
         <type>eighth</type>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>C</step>
           <alter>1</alter>
@@ -14403,65 +14407,65 @@
         <duration>2520</duration>
         <type>16th</type>
         <accidental>sharp</accidental>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">begin</beam>
         <beam number="2">begin</beam>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>D</step>
           <octave>5</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">end</beam>
         <beam number="2">end</beam>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <rest />
         <duration>5040</duration>
         <type>eighth</type>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>F</step>
           <octave>5</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">begin</beam>
         <beam number="2">begin</beam>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>D</step>
           <octave>5</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">end</beam>
         <beam number="2">end</beam>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <rest />
         <duration>5040</duration>
         <type>eighth</type>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>B</step>
           <octave>4</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">begin</beam>
         <beam number="2">begin</beam>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>C</step>
           <alter>0</alter>
@@ -14470,11 +14474,11 @@
         <duration>2520</duration>
         <type>16th</type>
         <accidental>natural</accidental>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">end</beam>
         <beam number="2">end</beam>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <rest />
         <duration>10080</duration>
         <type>quarter</type>
@@ -14482,23 +14486,19 @@
     </measure>
     <!--======================== Measure 109 =========================-->
     <measure number="109">
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>G</step>
           <octave>5</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
       </note>
       <note color="#000000">
         <rest />
         <duration>5040</duration>
         <type>eighth</type>
-        <lyric name="1" number="1">
-          <syllabic>single</syllabic>
-          <text>27</text>
-        </lyric>
       </note>
       <note color="#000000">
         <pitch>
@@ -14599,23 +14599,27 @@
         <type>quarter</type>
         <notehead color="#000000" parentheses="no">normal</notehead>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <rest />
         <duration>5040</duration>
         <type>eighth</type>
+        <lyric name="1" number="1">
+          <syllabic>single</syllabic>
+          <text>27</text>
+        </lyric>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>G</step>
           <octave>5</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">begin</beam>
         <beam number="2">begin</beam>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>F</step>
           <alter>1</alter>
@@ -14624,11 +14628,11 @@
         <duration>2520</duration>
         <type>16th</type>
         <accidental>sharp</accidental>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">end</beam>
         <beam number="2">end</beam>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>F</step>
           <alter>0</alter>
@@ -14637,25 +14641,25 @@
         <duration>10080</duration>
         <type>quarter</type>
         <accidental>natural</accidental>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <rest />
         <duration>5040</duration>
         <type>eighth</type>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>F</step>
           <octave>5</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">begin</beam>
         <beam number="2">begin</beam>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>E</step>
           <alter>0</alter>
@@ -14664,14 +14668,14 @@
         <duration>2520</duration>
         <type>16th</type>
         <accidental>natural</accidental>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">end</beam>
         <beam number="2">end</beam>
       </note>
     </measure>
     <!--======================== Measure 112 =========================-->
     <measure number="112">
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>E</step>
           <alter>-1</alter>
@@ -14680,14 +14684,14 @@
         <duration>10080</duration>
         <type>quarter</type>
         <accidental>flat</accidental>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <rest />
         <duration>5040</duration>
         <type>eighth</type>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>F</step>
           <alter>1</alter>
@@ -14696,36 +14700,36 @@
         <duration>2520</duration>
         <type>16th</type>
         <accidental>sharp</accidental>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">begin</beam>
         <beam number="2">begin</beam>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>G</step>
           <octave>5</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">end</beam>
         <beam number="2">end</beam>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>D</step>
           <octave>5</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <rest />
         <duration>5040</duration>
         <type>eighth</type>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>F</step>
           <alter>0</alter>
@@ -14734,46 +14738,46 @@
         <duration>2520</duration>
         <type>16th</type>
         <accidental>natural</accidental>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">begin</beam>
         <beam number="2">begin</beam>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>D</step>
           <octave>5</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">end</beam>
         <beam number="2">end</beam>
       </note>
     </measure>
     <!--======================== Measure 113 =========================-->
     <measure number="113">
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>C</step>
           <octave>4</octave>
         </pitch>
         <duration>5040</duration>
         <type>eighth</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">begin</beam>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>D</step>
           <octave>4</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">continue</beam>
         <beam number="2">begin</beam>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>E</step>
           <alter>0</alter>
@@ -14782,7 +14786,7 @@
         <duration>2520</duration>
         <type>16th</type>
         <accidental>natural</accidental>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">end</beam>
         <beam number="2">end</beam>
       </note>
@@ -14796,10 +14800,6 @@
         <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">begin</beam>
         <beam number="2">begin</beam>
-        <lyric name="1" number="1">
-          <syllabic>single</syllabic>
-          <text>28</text>
-        </lyric>
       </note>
       <note color="#0000FF">
         <pitch>
@@ -15122,231 +15122,235 @@
         <beam number="1">begin</beam>
         <beam number="2">begin</beam>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>E</step>
           <octave>6</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">continue</beam>
         <beam number="2">continue</beam>
+        <lyric name="1" number="1">
+          <syllabic>single</syllabic>
+          <text>28</text>
+        </lyric>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>F</step>
           <octave>5</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">end</beam>
         <beam number="2">end</beam>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <rest />
         <duration>2520</duration>
         <type>16th</type>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>F</step>
           <octave>5</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">begin</beam>
         <beam number="2">begin</beam>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>D</step>
           <octave>6</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">continue</beam>
         <beam number="2">continue</beam>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>F</step>
           <octave>5</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">end</beam>
         <beam number="2">end</beam>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <rest />
         <duration>2520</duration>
         <type>16th</type>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>E</step>
           <octave>5</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">begin</beam>
         <beam number="2">begin</beam>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>D</step>
           <octave>6</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">continue</beam>
         <beam number="2">continue</beam>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>E</step>
           <octave>5</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">end</beam>
         <beam number="2">end</beam>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <rest />
         <duration>2520</duration>
         <type>16th</type>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>E</step>
           <octave>5</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">begin</beam>
         <beam number="2">begin</beam>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>C</step>
           <octave>6</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">continue</beam>
         <beam number="2">continue</beam>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>E</step>
           <octave>5</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">end</beam>
         <beam number="2">end</beam>
       </note>
     </measure>
     <!--======================== Measure 116 =========================-->
     <measure number="116">
-      <note color="#0000FF">
+      <note color="#000000">
         <rest />
         <duration>2520</duration>
         <type>16th</type>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>D</step>
           <octave>5</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">begin</beam>
         <beam number="2">begin</beam>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>C</step>
           <octave>6</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">continue</beam>
         <beam number="2">continue</beam>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>D</step>
           <octave>5</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">end</beam>
         <beam number="2">end</beam>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <rest />
         <duration>2520</duration>
         <type>16th</type>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>D</step>
           <octave>5</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">begin</beam>
         <beam number="2">begin</beam>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>B</step>
           <octave>5</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">continue</beam>
         <beam number="2">continue</beam>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>D</step>
           <octave>5</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">end</beam>
         <beam number="2">end</beam>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>C</step>
           <octave>6</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <rest />
         <duration>10080</duration>
         <type>quarter</type>
@@ -15354,80 +15358,80 @@
     </measure>
     <!--======================== Measure 117 =========================-->
     <measure number="117">
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>G</step>
           <octave>5</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">begin</beam>
         <beam number="2">begin</beam>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>C</step>
           <octave>6</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">continue</beam>
         <beam number="2">end</beam>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>E</step>
           <octave>6</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">continue</beam>
         <beam number="2">begin</beam>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>D</step>
           <octave>6</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">end</beam>
         <beam number="2">end</beam>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>C</step>
           <octave>6</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">begin</beam>
         <beam number="2">begin</beam>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>B</step>
           <octave>5</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">continue</beam>
         <beam number="2">end</beam>
       </note>
-      <note color="#0000FF">
+      <note color="#000000">
         <pitch>
           <step>A</step>
           <octave>5</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#0000FF" parentheses="no">normal</notehead>
+        <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">continue</beam>
         <beam number="2">begin</beam>
       </note>
@@ -15441,10 +15445,6 @@
         <notehead color="#000000" parentheses="no">normal</notehead>
         <beam number="1">end</beam>
         <beam number="2">end</beam>
-        <lyric name="1" number="1">
-          <syllabic>single</syllabic>
-          <text>29</text>
-        </lyric>
       </note>
       <note color="#000000">
         <pitch>
@@ -15673,40 +15673,44 @@
         <beam number="1">begin</beam>
         <beam number="2">begin</beam>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>B</step>
           <octave>5</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">continue</beam>
         <beam number="2">end</beam>
+        <lyric name="1" number="1">
+          <syllabic>single</syllabic>
+          <text>29</text>
+        </lyric>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>A</step>
           <octave>5</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">continue</beam>
         <beam number="2">begin</beam>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>G</step>
           <octave>5</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">end</beam>
         <beam number="2">end</beam>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>F</step>
           <alter>0</alter>
@@ -15715,121 +15719,121 @@
         <duration>2520</duration>
         <type>16th</type>
         <accidental>natural</accidental>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">begin</beam>
         <beam number="2">begin</beam>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>E</step>
           <octave>5</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">continue</beam>
         <beam number="2">end</beam>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>D</step>
           <octave>5</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">continue</beam>
         <beam number="2">begin</beam>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>C</step>
           <octave>5</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">end</beam>
         <beam number="2">end</beam>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>B</step>
           <octave>4</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">begin</beam>
         <beam number="2">begin</beam>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>A</step>
           <octave>4</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">continue</beam>
         <beam number="2">end</beam>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>G</step>
           <octave>4</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">continue</beam>
         <beam number="2">begin</beam>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>F</step>
           <octave>4</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">end</beam>
         <beam number="2">end</beam>
       </note>
     </measure>
     <!--======================== Measure 120 =========================-->
     <measure number="120">
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>E</step>
           <octave>4</octave>
         </pitch>
         <duration>5040</duration>
         <type>eighth</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">begin</beam>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>E</step>
           <octave>5</octave>
         </pitch>
         <duration>5040</duration>
         <type>eighth</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">end</beam>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>F</step>
           <octave>5</octave>
         </pitch>
         <duration>5040</duration>
         <type>eighth</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">begin</beam>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>F</step>
           <alter>1</alter>
@@ -15838,10 +15842,10 @@
         <duration>5040</duration>
         <type>eighth</type>
         <accidental>sharp</accidental>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">end</beam>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>G</step>
           <octave>5</octave>
@@ -15849,30 +15853,30 @@
         <duration>7560</duration>
         <type>eighth</type>
         <dot />
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">begin</beam>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>E</step>
           <octave>5</octave>
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
         <beam number="1">end</beam>
         <beam number="2">backward hook</beam>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <pitch>
           <step>D</step>
           <octave>5</octave>
         </pitch>
         <duration>5040</duration>
         <type>eighth</type>
-        <notehead color="#000000" parentheses="no">normal</notehead>
+        <notehead color="#0000FF" parentheses="no">normal</notehead>
       </note>
-      <note color="#000000">
+      <note color="#0000FF">
         <rest />
         <duration>5040</duration>
         <type>eighth</type>
